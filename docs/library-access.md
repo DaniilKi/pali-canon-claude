@@ -1,0 +1,25 @@
+# Pāli Library: how access should work
+
+Status: product and architecture brief, not a shipped feature list. The accepted development reader is the starting point. Keep the library free to read, usable without AI or an account, and independently runnable. No outreach or partnerships for this phase.
+
+## Product shape
+
+- **Home / Library:** one prominent Find box that accepts a reference or title, a clear route to browse, and a lightweight way back to Saved. Start with the Canon. Offer clearly separate sections for traditional commentary, later Pāli works, and related Theravāda reading. Do not present the latter sections as scripture. Related Reading is a proposed catalogue surface, not a claim of existing new coverage.
+- **Results / source choices:** distinguish exact reference, title match, Pāli text match and related suggestion. Show language, source/translator, edition, and one plain access label: **Included**, **Loads online**, or **Open publisher site**. An ambiguous or missing source gets an explanation, not substitute wording.
+- **Reader:** open directly at an exact passage. Focus the first screen on reading. Put original Pāli, available translations, edition and citations within easy reach. Keep source apparatus optional; on wide screens offer side-by-side, on phones use a simple toggle or stacking rather than forcing sideways scroll. Make share/save reopen the exact passage revision. Keep study notes local and separate from source text.
+- **Language access:** separate interface language, Pāli script, and translation language. Make the existing draft guides findable in their own names; label review status. Localize the few high-value reader labels before multiplying generated documentation. Mark interface elements and passages with the right language/script hints where supported.
+
+## One engine, two surfaces
+
+Reader and MCP use the same exact source identities, citation resolver and rights registry. A hosted HTTPS reader and a locally run reader are deployment modes, not separate libraries; mobile offline downloads, account sync and exhaustive browser/MCP feature parity are later decisions. No rewrite merely to change the transport. If needed, separate browser capabilities from model-facing MCP so reader-only content cannot escape through an AI endpoint, a full-text export or an embedding job.
+
+Each edition record needs creator/translator and publisher credit, exact revision and upstream URL, explicit evidence and terms, and individual capability flags for linking, fetch/display, cache, bundle, adaptation, search/indexing and AI processing. Unclear permission defaults to permitted metadata and a source link, not body fetching. Keep canonical text, commentary and AI explanation visibly distinct; no generated passages or exact-source substitutions. Respect SuttaCentral's request not to scrape and not to use content for generative AI datasets. The software license never overrides a text's license. If later adding a carefully reviewed text pack, keep it separately licensed and optional.
+
+## Build order and evidence
+
+1. **First walkthrough:** use the current corpus. Verify Home → open MN 10 (or another verified passage) → original Pāli → select a credited English source → inspect the source → copy/save → reopen the same passage. Observe what is hard before redesigning. Give Daniil an actual runnable link or local run, independent of any public launch.
+2. **Make the three access modes obvious:** pick one current bundled Pāli source, one approved live translation, and one existing link-only work. Add labels to the relevant results and reader source surfaces. Verify a blocked provider is reported honestly, a source-only link does not copy the body, and the saved reference stays exact. No new content rehosting in this slice.
+3. **Reading experience:** improve navigation, typography, script handling, and translations chooser based on that walkthrough. Make the opening screen useful on a narrow phone. Avoid hydration/framework churn, eager dictionary downloads, and prefetching unrelated translations. Keep passage pagination and lazy source retrieval; compare initial requests and interaction latency before/after instead of inventing performance wins.
+4. **Release and expand:** review exact branch and rights, test the journey across Chromium, Firefox and WebKit, and distinguish emulation/automated checks from real phones and human assistive-technology checks. Add explicit keyboard/focus, 200% reflow, slow network and provider-offline coverage. Do not claim physical testing, offline packs or a hosted release until actually verified. Once the first reading loop works, expand print/edition comparison, native-language paths, related reading, and practice/study features. AI discovery comes after exact search is a good baseline.
+
+Report in user terms: what changed, where to try it, what passed, and what is not available yet. Preserve current source branches and isolate work while unrelated release validation is blocked.
