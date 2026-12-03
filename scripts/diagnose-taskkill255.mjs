@@ -209,8 +209,11 @@ finally{
   }
  }
  // Remove only the unique tree after a complete positive ownership check.
- if(report.status==='PASS'&&owned){try{await rm(owned,{recursive:true,force:false});}
+ if(report.status==='PASS'&&owned){try{
+   report.owned_tree_cleanup_retry_limit=3;report.owned_tree_cleanup_retry_delay_ms=100;
+   await rm(owned,{recursive:true,force:false,maxRetries:3,retryDelay:100});}
   catch(error){report.status='FAIL';process.exitCode=1;report.owned_tree_cleanup_error={name:error.name,code:error.code??null};}}
+ report.seconds=(performance.now()-started)/1000;
  report.owned_tree_retained_on_failure=report.status==='FAIL'&&owned!==null;
  console.log('TASKKILL255_DIAGNOSTIC:'+JSON.stringify(report));
 }
