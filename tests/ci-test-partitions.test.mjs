@@ -11,6 +11,7 @@ import {digest,inventory,loadBaseline,makeContext,nodeArguments,eventCollector,a
 import {assertCurrentSourceClosure,currentContext,CURRENT_SOURCE_FILE,CURRENT_WIDGET_VERSION,CURRENT_WIDGET_URI} from './helpers/current-apadana.mjs';
 import {CURRENT_WIDGET_VERSION as HISTORICAL382_WIDGET_VERSION} from './helpers/intake382-metadata.mjs';
 import {prepareHistoricalHSourceInputs} from './helpers/historical-h-inputs.mjs';
+import {verifyCurrentV5PartitionSupports} from '../scripts/ci-test-partitions.mjs';
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..'), COMMIT='0123456789abcdef0123456789abcdef01234567';
 const clone=x=>JSON.parse(JSON.stringify(x));
 function fixture(){const root=realpathSync(mkdtempSync(join(tmpdir(),'ci-partitions-')));mkdirSync(join(root,'scripts'));mkdirSync(join(root,'tests'));for(const file of ['test.mjs','ci-test-partitions.mjs','ci-test-reporter.mjs'])copyFileSync(join(ROOT,'scripts',file),join(root,'scripts',file));const files={
@@ -183,7 +184,7 @@ const MAC22_REFUSAL_REPLACEMENTS=[["if [ \"${{ matrix.node }}\" = \"22\" ]; then
 function assertSuccessorBaselineFixtures(){
   const current=assertCurrent380CIBaseline();assertCurrent380CIFixtureRefusals(current);
   const historical=prepareHistoricalHSourceInputs(ROOT);
-  try{assert.equal(Object.isFrozen(historical),true);assert.deepEqual(Object.keys(historical),['root','index','workflow','close']);assert.equal(typeof historical.root,'string');assert.notEqual(historical.root,ROOT);assert.equal(realpathSync(historical.root),historical.root);assert.equal(typeof historical.close,'function');return assertOwnedHSuccessorBaselineFixtures(historical);}
+  try{assert.equal(Object.isFrozen(historical),true);assert.deepEqual(Object.keys(historical),['root','index','workflow','close']);assert.equal(typeof historical.root,'string');assert.notEqual(historical.root,ROOT);assert.equal(realpathSync(historical.root),historical.root);assert.equal(typeof historical.close,'function');assertCurrentV5ProtocolSupportRepairControls(current,historical);return assertOwnedHSuccessorBaselineFixtures(historical);}
   finally{historical.close();}
 }
 function assertOwnedHSuccessorBaselineFixtures(historical){
@@ -552,6 +553,76 @@ function assertCurrent380CIBaseline(){
   const actual=loadBaseline(ROOT,join(ROOT,CURRENT380_CI_INDEX),pin);assert.equal(actual.baseline.schema,'reviewed-ci-test-baseline-v5');assert.equal(actual.baseline.legacy_test_count,2092);assert.ok(actual.baseline.added_test_count>0);assert.ok(actual.inventory.length>345);
   assertCurrentV5PartitionAssignments(actual);
   return actual;
+}
+function assertCurrentV5ProtocolSupportRepairControls(actual,historical){
+  const repaired=['scripts/check-python-partitions.mjs','tests/helpers/partitioned-python.mjs'];
+  const oldRaw=readFileSync(historical.index.path);assert.equal(digest(oldRaw),actual.baseline.predecessor.index.sha256);
+  const old=JSON.parse(oldRaw).supporting_sources;
+  verifyCurrentV5PartitionSupports(actual.baseline.supporting_sources,old);
+  const mapRefusals=[
+    c=>delete c[repaired[0]],c=>delete c[repaired[1]],
+    c=>c['scripts/unreviewed-support.mjs']='a'.repeat(64),
+    c=>c[repaired[0]]=old[repaired[0]],c=>c[repaired[1]]=old[repaired[1]],
+    c=>{for(const p of repaired)c[p]=old[p];},
+    c=>{[c[repaired[0]],c[repaired[1]]]=[c[repaired[1]],c[repaired[0]]];},
+    c=>c[repaired[0]]='0'.repeat(64),c=>c[repaired[1]]='0'.repeat(64),
+    c=>c['scripts/ci-python-partition-driver.py']='0'.repeat(64),
+  ];
+  for(const mutate of mapRefusals){const current=clone(actual.baseline.supporting_sources);mutate(current);assert.throws(()=>verifyCurrentV5PartitionSupports(current,old));}
+  for(const path of Object.keys(old)){
+    const changed=clone(old);changed[path]='0'.repeat(64);
+    assert.throws(()=>verifyCurrentV5PartitionSupports(actual.baseline.supporting_sources,changed));
+  }
+  const extra=clone(old);extra['scripts/unknown-historical.mjs']='0'.repeat(64);
+  assert.throws(()=>verifyCurrentV5PartitionSupports(actual.baseline.supporting_sources,extra));
+  const f=fixture();
+  try{
+    const b=clone(actual.baseline),reviewPath=b.case_inventory.path,r=JSON.parse(readFileSync(join(ROOT,reviewPath)));
+    const paths=new Set([...actual.inventory.map(x=>x.path),b.driver.path,...Object.keys(b.additions),...Object.keys(b.supporting_sources),...Object.keys(b.python_sources),b.predecessor.index.path,b.predecessor.review.path,reviewPath,CURRENT380_CI_INDEX,...r.evidence.map(x=>x.path)]);
+    rmSync(join(f.root,'tests'),{recursive:true});mkdirSync(join(f.root,'tests'));
+    for(const path of paths){mkdirSync(dirname(join(f.root,path)),{recursive:true});copyFileSync(join(ROOT,path),join(f.root,path));}
+    const index=join(f.root,CURRENT380_CI_INDEX);
+    const publish=(candidate=b,proof=r)=>{
+      writeFileSync(join(f.root,reviewPath),JSON.stringify(proof));candidate.case_inventory.sha256=digest(readFileSync(join(f.root,reviewPath)));
+      writeFileSync(index,JSON.stringify(candidate));return digest(readFileSync(index));
+    };
+    const positive=()=>assert.deepEqual(loadBaseline(f.root,index,publish()).inventory,actual.inventory);
+    const replaceAndRefuse=(path,bytes,reseal)=>{
+      const file=join(f.root,path),saved=readFileSync(file);
+      try{
+        writeFileSync(file,bytes);const candidate=clone(b),proof=clone(r);
+        if(reseal){candidate.supporting_sources[path]=digest(bytes);proof.supporting_sources[path]=digest(bytes);}
+        assert.throws(()=>loadBaseline(f.root,index,publish(candidate,proof)),path+' current source cannot self-approve');
+      }finally{writeFileSync(file,saved);publish();}
+      positive();
+    };
+    positive();
+    for(const path of repaired){
+      const file=join(f.root,path),saved=readFileSync(file),before=readFileSync(join(historical.root,path));
+      assert.equal(digest(before),old[path],'Genuine materialized H beforeimage');assert.notEqual(digest(saved),old[path]);
+      replaceAndRefuse(path,Buffer.concat([saved,Buffer.from('\n// unapproved self-consistent support mutation\n')]),false);
+      replaceAndRefuse(path,Buffer.concat([saved,Buffer.from('\n// unapproved self-consistent support mutation\n')]),true);
+      replaceAndRefuse(path,before,true);
+      try{rmSync(file);assert.throws(()=>loadBaseline(f.root,index,publish()));}
+      finally{writeFileSync(file,saved);publish();}
+      if(process.platform!=='win32'){
+        const target=join(f.root,'owned-symlink-source.mjs');writeFileSync(target,saved);rmSync(file);
+        try{symlinkSync(target,file);assert.throws(()=>loadBaseline(f.root,index,publish()));}
+        finally{rmSync(file);writeFileSync(file,saved);rmSync(target);publish();}
+      }
+      positive();
+    }
+    const driver='scripts/ci-python-partition-driver.py';
+    replaceAndRefuse(driver,Buffer.concat([readFileSync(join(f.root,driver)),Buffer.from('\n# unapproved third support repair\n')]),true);
+    const saved=Object.fromEntries(repaired.map(path=>[path,readFileSync(join(f.root,path))]));
+    try{
+      const candidate=clone(b),proof=clone(r);
+      for(const path of repaired){const raw=readFileSync(join(historical.root,path));writeFileSync(join(f.root,path),raw);candidate.supporting_sources[path]=old[path];proof.supporting_sources[path]=old[path];}
+      assert.throws(()=>loadBaseline(f.root,index,publish(candidate,proof)),'old paired sources and matching old pins are not current approval');
+      assert.throws(()=>loadBaseline(f.root,join(f.root,b.predecessor.index.path),b.predecessor.index.sha256),'a current359 tree cannot impersonate H345');
+    }finally{for(const [path,raw] of Object.entries(saved))writeFileSync(join(f.root,path),raw);publish();}
+    positive();
+  }finally{f.cleanup();}
 }
 // Additive current V5 refusals inside the existing complete-inventory scenario.
 function assertCurrent380CIFixtureRefusals(actual){

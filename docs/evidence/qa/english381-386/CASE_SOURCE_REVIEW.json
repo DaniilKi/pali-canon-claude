@@ -148,7 +148,7 @@
     },
     "tests/ci-test-partitions.test.mjs": {
       "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-      "after_sha256": "8b61f5e12da044f7bd1dd55f0aa4409d5abd2a8df473537ff167c253fac39bfc"
+      "after_sha256": "fd9351d7e31a9eed73b347517e989fde4d87748a3585a7925aaa31ba51769ff3"
     },
     "tests/current333-uri-bindings.test.mjs": {
       "before_sha256": "9c63b6bed7aa68d7407fb089f91488b31a670619ae38faaf91667c8f59e2cac1",
@@ -424,14 +424,14 @@
     "tests/verse-scope-python.test.mjs": "98e3fa0fee077e7e885a4ffd66b2c9baf0582823d69213927d73317bc2b37d19"
   },
   "additions": {
-    "scripts/ci-test-partitions.mjs": "4ccf28f75604d9a092d422b8de1de98410c9cdbc177fe08143246d107847c673",
+    "scripts/ci-test-partitions.mjs": "2a75b1b89a78a1eb5cdde8b9638a440b2ea7958684f26c8d8341937e3d6721fc",
     "scripts/ci-test-reporter.mjs": "eeb87f9b07015eb9cf3cd220efb5aafb9a5e8cdb4cd62282ff89c45985f59515"
   },
   "supporting_sources": {
     "docs/evidence/apadana/current/CURRENT_SOURCE_INPUTS.json": "87d282357ba831fcbdce0e72d6c944b5d1a6232df9edacaea3fada7b34f3ba73",
     "docs/evidence/apadana/english401-402-pair/CURRENT_SOURCE_INPUTS.json": "4c3cf4df171873477757e158736a842903770c35e824df5ab0f820ecc566c425",
     "docs/evidence/apadana/thera389-390/CURRENT_SOURCE_INPUTS.json": "db3e46646b405dc0e18c7c10c4d79fa1ea9515803b2826d01f6fb33512b387d5",
-    "scripts/check-python-partitions.mjs": "4ef5df2648ef909b4270413b9162a802db20d71d8f6e2b34d90f9d336980e2a0",
+    "scripts/check-python-partitions.mjs": "6eb749b6c405b024c38cdafbd8bfd090a8695b43d4b304ce763196bb21c51739",
     "scripts/ci-python-partition-driver.py": "e8b89a5aed517be5c1303ca135f9a4964ee58d451444e2e83090a4f363b128f3",
     "tests/helpers/current-apadana.mjs": "6b28573ced049164c406734b8f40c6f2e6cffe8ab015812cd6db6754f6d2357b",
     "tests/helpers/current389390-metadata.mjs": "74e8b7daf92ccb377ae0ad10d8d0378adb07ac54e39bb599f19aed6d95d6c1e6",
@@ -439,7 +439,7 @@
     "tests/helpers/intake375-metadata.mjs": "ee77c32767be7713ef383c835b44ce942e510008da2c057bcd42380368edbf3d",
     "tests/helpers/intake380-metadata.mjs": "66919b4e77dee5c2aabc44c9d2ed5ce46050a758279348d0063c429e983c5127",
     "tests/helpers/intake382-metadata.mjs": "c63a5965ed821ecc6af3a43c5ec34d28be0108b4c3c8a240a65b83ef79e27f5f",
-    "tests/helpers/partitioned-python.mjs": "31b57009d667c0d88dfd73b849f0e9506e39ae9e26ab11b27b01cf0a3f9066f3",
+    "tests/helpers/partitioned-python.mjs": "f695f70ca22ecaa07a1e0c8c7451b6339c803cddd25086127a32a0a132ffb1b0",
     "tests/helpers/verse-scope-python.mjs": "c7faa723fe1938850fabf85dea9665bddae77bd668092ec075592cd172ec3f1f",
     "tests/materialize_h_history.py": "013259555dbd6018a0b797ad6a5ba928d1936402e4f44afce517369579c99f43"
   },
@@ -447,7 +447,7 @@
     "tests/six_boundary_history_acceptance.py": "1d360d565fc9f534fe27bca1dee6388f8faad516ff0ae57803aee6a23162aa55",
     "tests/six_operation_scope_controls.py": "e4bc5488f629b6637a0adec4daf719134abe97ca123897f906da0ac8176ab570"
   },
-  "inventory_sha256": "b7e85c8c187fb2876090279a4498ed7b86ff4e9234597d2fd6dee41f1efac286",
+  "inventory_sha256": "e78afb3690a0f9427f825c5e766b55d3e7dbee614df7fe78ac6f8696d24cafa0",
   "counts": {
     "baseline_files": 345,
     "preserved_cases": 2092,
@@ -3608,7 +3608,7 @@
       },
       "tests/ci-test-partitions.test.mjs": {
         "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-        "after_sha256": "8b61f5e12da044f7bd1dd55f0aa4409d5abd2a8df473537ff167c253fac39bfc",
+        "after_sha256": "fd9351d7e31a9eed73b347517e989fde4d87748a3585a7925aaa31ba51769ff3",
         "before": [
           {
             "name": "complete sorted discovery and finite additions reject omissions substitution and nonregular files",
@@ -3687,7 +3687,7 @@
           {
             "name": "complete sorted discovery and finite additions reject omissions substitution and nonregular files",
             "name_expression": "'complete sorted discovery and finite additions reject omissions substitution and nonregular files'",
-            "line": 26,
+            "line": 27,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,
@@ -3696,7 +3696,7 @@
           {
             "name": "real full and four partition children preserve the same nested Unicode duplicate skip and TODO cases",
             "name_expression": "'real full and four partition children preserve the same nested Unicode duplicate skip and TODO cases'",
-            "line": 28,
+            "line": 29,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3705,7 +3705,7 @@
           {
             "name": "terminal event accounting rejects missing summaries cancellations failures and duplicate summary events",
             "name_expression": "'terminal event accounting rejects missing summaries cancellations failures and duplicate summary events'",
-            "line": 30,
+            "line": 31,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,
@@ -3714,7 +3714,7 @@
           {
             "name": "aggregate refuses corrupt identity cover source hashes statuses counts and duplicated terminal cases",
             "name_expression": "'aggregate refuses corrupt identity cover source hashes statuses counts and duplicated terminal cases'",
-            "line": 32,
+            "line": 33,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,
@@ -3723,7 +3723,7 @@
           {
             "name": "a real failing child cannot seal an approving execution receipt",
             "name_expression": "'a real failing child cannot seal an approving execution receipt'",
-            "line": 34,
+            "line": 35,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3732,7 +3732,7 @@
           {
             "name": "a bounded hung child fails closed without an approving complete receipt",
             "name_expression": "'a bounded hung child fails closed without an approving complete receipt'",
-            "line": 36,
+            "line": 37,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3741,7 +3741,7 @@
           {
             "name": "the real CLI activates its reporter before unchanged complete-file argv",
             "name_expression": "'the real CLI activates its reporter before unchanged complete-file argv'",
-            "line": 38,
+            "line": 39,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3750,7 +3750,7 @@
           {
             "name": "raw CI workflow keeps the full reference and four bounded Windows partitions",
             "name_expression": "'raw CI workflow keeps the full reference and four bounded Windows partitions'",
-            "line": 121,
+            "line": 122,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,
@@ -10426,7 +10426,7 @@
   "evidence": [
     {
       "path": "docs/evidence/qa/english381-386/CASE_SOURCE_AUDIT.json",
-      "sha256": "55a7e16501d42fe0f6bf9fd73a91ae3973e078271a6257032637c0ad4bf9de32"
+      "sha256": "6dae1e70fad5415f18e389e3869730b284be75340927285cea2c4d3d8d03a554"
     }
   ],
   "partition_suites": [

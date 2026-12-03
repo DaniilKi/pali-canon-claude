@@ -133,7 +133,7 @@
     },
     "tests/ci-test-partitions.test.mjs": {
       "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-      "after_sha256": "8b61f5e12da044f7bd1dd55f0aa4409d5abd2a8df473537ff167c253fac39bfc"
+      "after_sha256": "fd9351d7e31a9eed73b347517e989fde4d87748a3585a7925aaa31ba51769ff3"
     },
     "tests/current333-uri-bindings.test.mjs": {
       "before_sha256": "9c63b6bed7aa68d7407fb089f91488b31a670619ae38faaf91667c8f59e2cac1",
@@ -3560,7 +3560,7 @@
       },
       "tests/ci-test-partitions.test.mjs": {
         "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-        "after_sha256": "8b61f5e12da044f7bd1dd55f0aa4409d5abd2a8df473537ff167c253fac39bfc",
+        "after_sha256": "fd9351d7e31a9eed73b347517e989fde4d87748a3585a7925aaa31ba51769ff3",
         "before": [
           {
             "name": "complete sorted discovery and finite additions reject omissions substitution and nonregular files",
@@ -3639,7 +3639,7 @@
           {
             "name": "complete sorted discovery and finite additions reject omissions substitution and nonregular files",
             "name_expression": "'complete sorted discovery and finite additions reject omissions substitution and nonregular files'",
-            "line": 26,
+            "line": 27,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,
@@ -3648,7 +3648,7 @@
           {
             "name": "real full and four partition children preserve the same nested Unicode duplicate skip and TODO cases",
             "name_expression": "'real full and four partition children preserve the same nested Unicode duplicate skip and TODO cases'",
-            "line": 28,
+            "line": 29,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3657,7 +3657,7 @@
           {
             "name": "terminal event accounting rejects missing summaries cancellations failures and duplicate summary events",
             "name_expression": "'terminal event accounting rejects missing summaries cancellations failures and duplicate summary events'",
-            "line": 30,
+            "line": 31,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,
@@ -3666,7 +3666,7 @@
           {
             "name": "aggregate refuses corrupt identity cover source hashes statuses counts and duplicated terminal cases",
             "name_expression": "'aggregate refuses corrupt identity cover source hashes statuses counts and duplicated terminal cases'",
-            "line": 32,
+            "line": 33,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,
@@ -3675,7 +3675,7 @@
           {
             "name": "a real failing child cannot seal an approving execution receipt",
             "name_expression": "'a real failing child cannot seal an approving execution receipt'",
-            "line": 34,
+            "line": 35,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3684,7 +3684,7 @@
           {
             "name": "a bounded hung child fails closed without an approving complete receipt",
             "name_expression": "'a bounded hung child fails closed without an approving complete receipt'",
-            "line": 36,
+            "line": 37,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3693,7 +3693,7 @@
           {
             "name": "the real CLI activates its reporter before unchanged complete-file argv",
             "name_expression": "'the real CLI activates its reporter before unchanged complete-file argv'",
-            "line": 38,
+            "line": 39,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 3,
@@ -3702,7 +3702,7 @@
           {
             "name": "raw CI workflow keeps the full reference and four bounded Windows partitions",
             "name_expression": "'raw CI workflow keeps the full reference and four bounded Windows partitions'",
-            "line": 121,
+            "line": 122,
             "column": 1,
             "registration_ancestors": [],
             "argument_count": 2,

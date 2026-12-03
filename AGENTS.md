@@ -68,6 +68,30 @@ reads that trusted workflow-global digest and verifies the fixed index path.
 Review the full Mac case oracle when the registered test inventory changes.
 One native-leg completion record never approves the whole 75-job release.
 
+### Windows owned-child cleanup and historical support roles
+
+Taskkill exit 128 or 255 only makes the existing owned-exit proof eligible.
+Neither code establishes absence or tool success. Require the original owned
+ChildProcess identity, an authentic terminal event already observed at tool
+close, the actual child close and matching terminal values, a fresh read-only
+PID probe returning ESRCH, and the unchanged cleanup deadline. Record the actual
+tool code. Unknown codes, a live/reused PID, permission errors, missed events or
+expired budgets refuse. The proof covers the direct child, not a descendant
+tree, and never converts the original inventory/protocol failure to success.
+
+The current V5 index permits exactly two reviewed support transitions: the
+helper's historical `31b57009` to current `f695f70c`, and the conformance checker's
+historical `4ef5df26` to current `6eb749b6`. The fixed H metadata and materialized
+H sources keep their original identities. V1–V4 loaders and the Python driver
+stay unchanged; all fourteen current physical supports are still authenticated.
+Do not reseal arbitrary new support hashes or substitute repaired current files
+into a historical fixture. Preserve the eight complete QA callbacks and all
+359 registered files / 2,123 cases. The separate conformance gate adds two
+positive and 31 negative synthetic proof-metadata controls alongside its
+unchanged 82 runtime and 26 prelaunch controls; metadata objects cannot establish
+native process behavior. Source review, controlled-tool native diagnostics and
+all 75 exact-candidate checks remain separate acceptance claims.
+
 ### Historical native-conformance observation (November 28)
 
 Candidate `421f453` passed 74 of 75 required jobs: all eight Windows partitions and

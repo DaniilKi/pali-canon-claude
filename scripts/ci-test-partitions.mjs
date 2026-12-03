@@ -455,6 +455,28 @@ function v5PreservedRegistrations(path,before,after){
  }
  if(path==='tests/verse-scope-review.test.mjs')assert.deepEqual(exceptions,[...V5_VERSE_OPTION_CASES],'Both reviewed finite125s ceilings must actually occur');else assert.deepEqual(exceptions,V5_BOUNDARY_OPTION_CASES.filter(row=>row.path===path).map(row=>row.name),'All exact reviewed boundary ceilings and no other option exception must actually occur');
 }
+// Exactly two reviewed current repairs. The authenticated H metadata and its
+// materialized helper/checker remain historical beforeimages, never fallbacks.
+const V5_PROTOCOL_REPAIRS=Object.freeze({
+ 'scripts/check-python-partitions.mjs':Object.freeze({before:'4ef5df2648ef909b4270413b9162a802db20d71d8f6e2b34d90f9d336980e2a0',after:'6eb749b6c405b024c38cdafbd8bfd090a8695b43d4b304ce763196bb21c51739'}),
+ 'tests/helpers/partitioned-python.mjs':Object.freeze({before:'31b57009d667c0d88dfd73b849f0e9506e39ae9e26ab11b27b01cf0a3f9066f3',after:'f695f70ca22ecaa07a1e0c8c7451b6339c803cddd25086127a32a0a132ffb1b0'})
+});
+export function verifyCurrentV5PartitionSupports(current,historical){
+ exactKeys(current,V5_SUPPORT);exactKeys(historical,V3_SUPPORT);
+ exactKeys(V5_PROTOCOL_REPAIRS,['scripts/check-python-partitions.mjs','tests/helpers/partitioned-python.mjs']);
+ for(const path of V3_SUPPORT){
+  if(Object.hasOwn(V5_PROTOCOL_REPAIRS,path)){
+   const row=V5_PROTOCOL_REPAIRS[path];exactKeys(row,['before','after']);
+   assert.ok(hex(row.before,64)&&hex(row.after,64));assert.notEqual(row.before,row.after);
+   assert.equal(historical[path],row.before,'Immutable H support beforeimage');
+   assert.equal(current[path],row.after,'Only the exact reviewed current support repair');
+  }else{
+   assert.equal(path,'scripts/ci-python-partition-driver.py');
+   assert.equal(historical[path],'e8b89a5aed517be5c1303ca135f9a4964ee58d451444e2e83090a4f363b128f3');
+   assert.equal(current[path],historical[path],'Original Python partition driver stays exact H');
+  }
+ }
+}
 function loadBaselineV5(root,b,pin){
  v5Configuration();
  exactKeys(b,['schema','commit','legacy_test_count','added_test_count','driver','predecessor','changed_files','added_files','additions','supporting_sources','python_sources','files','case_inventory']);
@@ -464,7 +486,7 @@ function loadBaselineV5(root,b,pin){
  for(const path of V5_CHANGED_PATHS){assert.ok(Object.hasOwn(prior.files,path));const row=b.changed_files[path];exactKeys(row,['before_sha256','after_sha256']);assert.equal(row.before_sha256,prior.files[path]);assert.ok(hex(row.after_sha256,64));assert.notEqual(row.after_sha256,row.before_sha256);expected[path]=row.after_sha256;}
  assert.deepEqual(literalTestMap(b.added_files),[...V5_ADDED_PATHS]);for(const path of V5_ADDED_PATHS){assert.ok(!Object.hasOwn(prior.files,path));expected[path]=b.added_files[path];}
  const rows=Object.keys(expected).sort().map(path=>({path,sha256:expected[path]}));assert.equal(rows.length,V5_FILE_COUNT);assert.deepEqual(literalTestMap(b.files),rows.map(x=>x.path));assert.deepEqual(b.files,Object.fromEntries(rows.map(x=>[x.path,x.sha256])));
- sourcePins(root,b.additions,V2_TOOLS);assert.equal(b.additions['scripts/ci-test-reporter.mjs'],prior.additions['scripts/ci-test-reporter.mjs']);sourcePins(root,b.supporting_sources,V5_SUPPORT);for(const path of V3_SUPPORT)assert.equal(b.supporting_sources[path],prior.supporting_sources[path],'Existing H Python partition protocol source stays exact');sourcePins(root,b.python_sources,Object.keys(V3_PYTHON));assert.deepEqual(b.python_sources,V3_PYTHON,'Original fourteen Python method sources remain exact H');
+ sourcePins(root,b.additions,V2_TOOLS);assert.equal(b.additions['scripts/ci-test-reporter.mjs'],prior.additions['scripts/ci-test-reporter.mjs']);sourcePins(root,b.supporting_sources,V5_SUPPORT);verifyCurrentV5PartitionSupports(b.supporting_sources,prior.supporting_sources);sourcePins(root,b.python_sources,Object.keys(V3_PYTHON));assert.deepEqual(b.python_sources,V3_PYTHON,'Original fourteen Python method sources remain exact H');
  const current=inventory(root);assert.deepEqual(current,rows,'Independent flat H plus finite380 delta must match every actual source');
  exactKeys(b.case_inventory,['path','sha256']);assert.equal(b.case_inventory.path,V5_REVIEW);assert.ok(hex(b.case_inventory.sha256,64));const raw=regular(root,V5_REVIEW);assert.equal(digest(raw),b.case_inventory.sha256);const r=JSON.parse(raw);
  exactKeys(r,['schema','status','baseline_commit','predecessor','driver','changed_files','added_files','additions','supporting_sources','python_sources','inventory_sha256','counts','registrations','added_cases_by_file','evidence','partition_suites','partition_platforms','conformance_is_separate_gate','behavioral_or_release_approval']);
