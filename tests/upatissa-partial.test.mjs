@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
-import {spawnSync} from 'node:child_process';
+import {findPython,runPython} from './helpers/bounded-python.mjs';
 import * as canon from '../src/canon.mjs';
 import * as english from '../src/english.mjs';
 import {atiPartialExcerpt} from '../src/ati-excerpt.mjs';
@@ -104,12 +104,12 @@ test('mixed retrieval requires exact consent and keeps finite continuation, sour
  for(const replacement of [fixture.replace('amber','changed'),fixture.replace('Synthetic notice only','Changed notice'),fixture.replace('Synthetic attribution only','Changed attribution')]){liveCache.clear();globalThis.fetch=async()=>new Response(replacement,{status:200});await assert.rejects(english.translation(unit,id,args),/changed/);}
 });
 
-const python=['python3','python'].find(cmd=>spawnSync(cmd,['--version']).status===0);
+const python=findPython({label:'Upatissa build'});
 test('Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift',{skip:!python},()=>{
  const unit=canon.resolve(row.unit_id).unit,books=Array(unit.book+1).fill(null);books[unit.book]=canon.load().canon.books[unit.book];
  const synthetic=structuredClone(row);synthetic.source_html_sha256=hash(fixture);synthetic.partial_scope.text_sha256=scopeHash(expected);synthetic.partial_scope.notice_sha256=scopeHash(english.atiNotice(fixture));
  const single={...manifest,links:[synthetic]};
- const result=spawnSync(python,['-c',`import sys,json,tempfile,pathlib,copy
+ const result=runPython(python,['-c',`import sys,json,tempfile,pathlib,copy
 sys.path.insert(0,'scripts/canon')
 from reviewed_partial_pages import manifest_rows,reviewed_partial_links,withhold_partial_page_proposals
 x=json.load(sys.stdin)
@@ -138,7 +138,7 @@ with tempfile.TemporaryDirectory() as tmp:
   except ValueError:pass
   else:raise AssertionError(kind)
   source.write_bytes(x['html'].encode('utf-8'))
-print('Upatissa build gates verified')`],{input:JSON.stringify({manifest:single,html:fixture,canon:{source:canon.source(),units:[unit],books}}),encoding:'utf8',env:{...process.env,PYTHONUTF8:'1'},maxBuffer:2*1024*1024});
+print('Upatissa build gates verified')`],{input:JSON.stringify({manifest:single,html:fixture,canon:{source:canon.source(),units:[unit],books}}),encoding:'utf8',env:{...process.env,PYTHONUTF8:'1'},maxBuffer:2*1024*1024},'Upatissa build');
  assert.equal(result.status,0,result.stderr);assert.match(result.stdout,/Upatissa build gates verified/);
 });
 
