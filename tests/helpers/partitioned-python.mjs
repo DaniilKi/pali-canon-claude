@@ -208,8 +208,10 @@ async function engine({root,suiteKey,signal,commands,childMs,globalMs,production
  function verifyExitedTaskkillRace(child){
   if(!child.exitRaceEligible)return;
   // Eligibility was captured at tool close. Never promote a still-live fallback.
+  // Neither observed nonzero tool code proves absence; the owned terminal,
+  // close, unchanged deadline and fresh ESRCH observation below remain required.
   if(done||!ownedProcess(child)||!child.exitObserved||child.cleanupToolDeadline||
-     child.cleanupTool?.exit!==128||child.cleanupTool.signal!==null||child.cleanupTool.error!==null||
+     ![128,255].includes(child.cleanupTool?.exit)||child.cleanupTool.signal!==null||child.cleanupTool.error!==null||
      !child.cleanupToolClosed||remaining()<=0){
    directFallback(child,'TASKKILL_EXIT_RACE_UNVERIFIED');return;
   }
@@ -230,7 +232,7 @@ async function engine({root,suiteKey,signal,commands,childMs,globalMs,production
   if(remaining()<=0){directFallback(child,'TASKKILL_EXIT_RACE_DEADLINE');return;}
   child.cleanupProof={schema:'owned-child-exit-pid-absence-proof-v1',kind:'owned-exit-pid-absence',pid:child.pid,
    owned_process_identity:true,terminal_observed_at_tool_close:true,close_observed:true,
-   exit:child.exit,signal:child.signal,tool_close_observed:true,tool_exit:128,
+   exit:child.exit,signal:child.signal,tool_close_observed:true,tool_exit:child.cleanupTool.exit,
    tool_signal:null,tool_error:null,tool_deadline:false,within_deadline:true,
    pid_probe:probe,descendants_verified:false};
   child.cleanupVerified=true;child.cleanupBasis='owned-exit-pid-absence';child.cleanupError=null;
@@ -320,7 +322,7 @@ async function engine({root,suiteKey,signal,commands,childMs,globalMs,production
      child.cleanupTool={exit:code,signal:signalCode,error:toolError};
      child.cleanupVerified=!done&&!toolError&&code===0&&signalCode===null&&!child.cleanupToolDeadline&&remaining()>0;
      if(child.cleanupVerified){child.cleanupBasis='windows-taskkill-complete';}
-     else if(!done&&process.platform==='win32'&&!syntheticCleanupFailure&&code===128&&
+     else if(!done&&process.platform==='win32'&&!syntheticCleanupFailure&&[128,255].includes(code)&&
              signalCode===null&&!toolError&&!child.cleanupToolDeadline&&remaining()>0&&
              ownedProcess(child)&&child.exitObserved&&
              ((Number.isInteger(child.observedExit)&&child.observedSignal===null)||

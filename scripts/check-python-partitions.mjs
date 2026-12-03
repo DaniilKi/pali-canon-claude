@@ -152,7 +152,8 @@ function checkVerifiedCleanupBasis(child,result){
   assert.equal(result.platform,'win32');
   assert.equal(result.cleanup_strategy,'owned-windows-taskkill');
   assert.equal(child.cleanup_group_error,null);
-  same(child.cleanup_tool,{exit:128,signal:null,error:null},'actual not-found tool result must be retained');
+  assert.ok([128,255].includes(child.cleanup_tool?.exit),'only the two observed failed-tool codes have this proof path');
+  same(child.cleanup_tool,{exit:child.cleanup_tool.exit,signal:null,error:null},'actual failed-tool result must be retained');
   const proof=child.cleanup_proof;
   assert.ok(proof,'direct-child absence requires a complete composite proof');
   same(Object.keys(proof),['schema','kind','pid','owned_process_identity',
@@ -164,9 +165,9 @@ function checkVerifiedCleanupBasis(child,result){
   same(proof,{schema:'owned-child-exit-pid-absence-proof-v1',kind:'owned-exit-pid-absence',
    pid:child.pid,owned_process_identity:true,terminal_observed_at_tool_close:true,
    close_observed:true,exit:child.exit,signal:child.signal,tool_close_observed:true,
-   tool_exit:128,tool_signal:null,tool_error:null,tool_deadline:false,
+   tool_exit:child.cleanup_tool.exit,tool_signal:null,tool_error:null,tool_deadline:false,
    within_deadline:true,pid_probe:{signal:0,outcome:'absent',error_code:'ESRCH'},
-   descendants_verified:false},'tool128 is not success without the exact already-exited proof');
+   descendants_verified:false},'a failed tool code is not success without the exact already-exited proof');
  }else if(child.cleanup_basis==='owned-final-pid-group-absence'){
   assert.notEqual(result.platform,'win32');
   assert.equal(result.cleanup_strategy,'owned-posix-group');
@@ -209,6 +210,68 @@ function checkVerifiedCleanupBasis(child,result){
    'ordinary group absence cannot silently absorb EPERM or an unknown error');
   assert.equal(child.cleanup_tool,null);assert.equal(child.cleanup_proof,null);
  }
+}
+function checkOwnedExitProofMetadataControls(){
+ // Synthetic metadata exercises the independent evidence checker. It cannot
+ // supply a native ChildProcess observation or approve the production engine.
+ const result={platform:'win32',cleanup_strategy:'owned-windows-taskkill',status:'FAIL'};
+ const make=exit=>({pid:27183,exit:1,signal:null,cleanup_verified:true,
+  cleanup_error:null,terminal_observed:true,cleanup_basis:'owned-exit-pid-absence',
+  cleanup_group_error:null,cleanup_tool:{exit,signal:null,error:null},
+  cleanup_proof:{schema:'owned-child-exit-pid-absence-proof-v1',kind:'owned-exit-pid-absence',
+   pid:27183,owned_process_identity:true,terminal_observed_at_tool_close:true,
+   close_observed:true,exit:1,signal:null,tool_close_observed:true,tool_exit:exit,
+   tool_signal:null,tool_error:null,tool_deadline:false,within_deadline:true,
+   pid_probe:{signal:0,outcome:'absent',error_code:'ESRCH'},descendants_verified:false}});
+ const positives=[];
+ for(const code of [128,255]){
+  checkVerifiedCleanupBasis(make(code),result);
+  positives.push({tool_exit:code,accepted_metadata_only:true});
+ }
+ const refusals=[
+  ['unverified',c=>c.cleanup_verified=false],
+  ['unresolved-error',c=>c.cleanup_error='TASKKILL_FAILED'],
+  ['missing-terminal',c=>c.terminal_observed=false],
+  ['group-error',c=>c.cleanup_group_error='EPERM'],
+  ...[0,1,129,254,256].map(code=>['unsupported-tool-'+code,c=>{c.cleanup_tool.exit=code;c.cleanup_proof.tool_exit=code;}]),
+  ['tool-signal',c=>c.cleanup_tool.signal='SIGKILL'],
+  ['tool-error',c=>c.cleanup_tool.error='EACCES'],
+  ['missing-proof',c=>c.cleanup_proof=null],
+  ['extra-proof-field',c=>c.cleanup_proof.extra=true],
+  ['foreign-pid',c=>c.cleanup_proof.pid++],
+  ['unowned',c=>c.cleanup_proof.owned_process_identity=false],
+  ['no-terminal-at-tool-close',c=>c.cleanup_proof.terminal_observed_at_tool_close=false],
+  ['no-close',c=>c.cleanup_proof.close_observed=false],
+  ['terminal-drift',c=>c.cleanup_proof.exit=0],
+  ['tool-not-closed',c=>c.cleanup_proof.tool_close_observed=false],
+  ['tool-code-drift',c=>c.cleanup_proof.tool_exit=128],
+  ['proof-tool-signal',c=>c.cleanup_proof.tool_signal='SIGKILL'],
+  ['proof-tool-error',c=>c.cleanup_proof.tool_error='EPERM'],
+  ['tool-deadline',c=>c.cleanup_proof.tool_deadline=true],
+  ['elapsed-deadline',c=>c.cleanup_proof.within_deadline=false],
+  ['no-pid-probe',c=>c.cleanup_proof.pid_probe=null],
+  ['present-pid',c=>c.cleanup_proof.pid_probe={signal:0,outcome:'present',error_code:null}],
+  ['unknown-pid-permission',c=>c.cleanup_proof.pid_probe.error_code='EPERM'],
+  ['non-readonly-probe',c=>c.cleanup_proof.pid_probe.signal='SIGKILL'],
+  ['unproved-descendant-claim',c=>c.cleanup_proof.descendants_verified=true],
+ ];
+ const negatives=[];
+ for(const [name,mutate] of refusals){
+  const child=make(255);mutate(child);
+  assert.throws(()=>checkVerifiedCleanupBasis(child,result),assert.AssertionError,name);
+  negatives.push(name);
+ }
+ for(const [name,mutate] of [
+  ['wrong-platform',r=>r.platform='linux'],
+  ['wrong-cleanup-strategy',r=>r.cleanup_strategy='synthetic-missing-tool'],
+ ]){
+  const changed={...result};mutate(changed);
+  assert.throws(()=>checkVerifiedCleanupBasis(make(255),changed),assert.AssertionError,name);
+  negatives.push(name);
+ }
+ assert.equal(result.status,'FAIL','cleanup evidence must not approve the original protocol failure');
+ return {scope:'synthetic-evidence-metadata-only',native_process_observation:false,
+  positives,negative_count:negatives.length,negatives,original_failure_retained:true};
 }
 async function checkClosed(root,suiteKey,caseKey,result){
  const plan=PLANS[suiteKey];
@@ -500,8 +563,10 @@ async function main(){
   fixture_sha256:FIXTURE_SHA,fixture_bytes:Buffer.byteLength(FIXTURE_SOURCE),
   production_driver_sha256:PRODUCTION_DRIVER_SHA,
   helper_source_sha256:hash(await readFile(new URL('../tests/helpers/partitioned-python.mjs',import.meta.url))),
-  scope,runtime_case_count:82,prelaunch_case_count:26,results,preflight};
+  scope,runtime_case_count:82,prelaunch_case_count:26,results,preflight,
+  cleanup_proof_metadata_controls:null};
  try{
+  report.cleanup_proof_metadata_controls=checkOwnedExitProofMetadataControls();
   // Three genuine positives precede every negative category in BOTH suites.
   for(const suiteKey of Object.keys(PLANS)){
    for(const caseKey of CASES)results.push(await runtimeCase(suiteKey,caseKey));
