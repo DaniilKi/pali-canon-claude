@@ -8,7 +8,7 @@ permissions:
   contents: read
 env:
   CI_TEST_BASELINE_INDEX: docs/evidence/qa/english381-386/BASELINE_380_TEST_FILES.json
-  CI_TEST_BASELINE_SHA: 45cc4eacb84ebe8fa94b72b121295df6b4a66c485b89e55532a1ba79ea4e886d
+  CI_TEST_BASELINE_SHA: d2ee24df022bc6f4d96bb1d0fe057cadcf4423fca3f1367113eb754eae79be48
 jobs:
   hosted-memory:
     name: Hosted memory budget
@@ -2332,7 +2332,7 @@ jobs:
         timeout-minutes: 3
         run: node scripts/check-python-partitions.mjs
       - name: Run complete test inventory
-        if: matrix.os != 'ubuntu-latest'
+        if: matrix.os == 'macos-latest' && matrix.node == 22
         timeout-minutes: 30
         run: |
           if [ "${{ matrix.node }}" = "22" ]; then
@@ -2496,8 +2496,14 @@ jobs:
            except Exception:
             print('MACOS_COMPLETION:'+json.dumps({'kind':'observer_error','private_exception_text_or_stack':False}),file=sys.stderr);raise SystemExit(1)
           MACOS22_COMPLETION
-          elif [ "${{ matrix.node }}" = "20" ]; then
-            python3 - <<'MACOS20_COMPLETION'
+          else
+            npm test
+          fi
+      - name: Run complete Mac20 test inventory
+        if: matrix.os == 'macos-latest' && matrix.node == 20
+        timeout-minutes: 30
+        run: |
+          python3 - <<'MACOS20_COMPLETION'
           #!/usr/bin/env python3
           """Required Mac20 completion observer around unchanged npm test; no reporter/preload/concurrency flags."""
           import errno,hashlib,json,os,platform,re,selectors,signal,stat,subprocess,sys,time
@@ -2630,7 +2636,7 @@ jobs:
             compact={k:result[k]for k in ['elapsed_seconds','npm_returncode','npm_exit_observed_seconds','stdout_stderr_EOF','summary_received_seconds','summary_before_observer_signal','observed_summary','root_plans','case_count','case_trace_sha256','exact_pass_reference_case_status_trace','natural_completion','completion_observed_seconds','within_work_deadline','owned_group_absent','checkpoint_truncated','console_metadata_truncated']}
             compact['required_Mac20_full_inventory_leg_only']=True;compact['all75_or_release_approval']=False;self.console('final',compact)
             put('RESULT.json',result);return 0 if natural and within_work and complete and result['owned_group_absent']is True else 1
-          
+
           def main():
            started=time.monotonic()
            assert sys.platform=='darwin' and len(sys.argv)==1 and sys.version_info[:2]==(3,12)
@@ -2657,9 +2663,6 @@ jobs:
            except Exception:
             print('MACOS_COMPLETION:'+json.dumps({'kind':'observer_error','private_exception_text_or_stack':False}),file=sys.stderr);raise SystemExit(1)
           MACOS20_COMPLETION
-          else
-            npm test
-          fi
       - name: Run full Linux20 inventory reference
         if: matrix.os == 'ubuntu-latest' && matrix.node == 20
         timeout-minutes: 30

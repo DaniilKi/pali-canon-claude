@@ -68,7 +68,7 @@ change is used. [Official runner specifications](https://docs.github.com/en/acti
 were checked on 2026-12-03; do not generalize to private repositories.
 
 The current inverse authenticates the whole ARM host plus Mac20 observer
-policy: normalized `22102030` restores the exact discarded d986 `7ee863a1`
+policy: normalized `930d3e91` restores the exact discarded d986 `7ee863a1`
 Intel host and Mac22-only observer workflow. The existing historical Intel
 inverse restores `5ef`, and the unchanged Mac22 inverse restores `311b` and
 all historical predicates. `CURRENT_SEVEN421429_WORKFLOW_SHA` remains a
@@ -85,7 +85,13 @@ checks and native all75 acceptance remain separate evidence.
 
 ### Mac Node 20 full-test completion
 
-The explicit Node20 `elif` observes the unchanged public `npm test` command.
+The dedicated `Run complete Mac20 test inventory` step observes the unchanged
+public `npm test` command only for logical macos-latest/Node20. The existing
+`Run complete test inventory` step runs only for logical macos-latest/Node22.
+Their guards are mutually exclusive; Linux keeps its full references and
+Windows keeps its existing partition gates. Each Mac step retains 30 minutes,
+and the job retains 60 minutes. The exact pair and ARM host inverse restore
+`d986` with normalized `7ee`. The platform-invalid combined `221` layout is not a runtime authority.
 It authenticates all 359 test files and requires the same independently pinned
 2,123-case/status trace (`bdafdf2d`), natural exit zero, both pipe closures and
 completion within 1,780 seconds, and verified absence of its newly owned npm
@@ -108,6 +114,21 @@ a JavaScript handle cause. Instrumentation can affect scheduling and timing.
 No root cause, performance comparison or universal deadline-enforcement claim
 follows. Keep actual elapsed times, missing closure and failure evidence.
 Every required job must pass on the exact successor before dev advances.
+
+### GitHub run-size and native step evidence
+
+Keep each decoded run scalar within GitHub's documented 21,000-character limit.
+The finite QA scanner checks the current 331 run literals using conservative
+raw bounds and distinguishes defaults.run mappings from program steps. Only
+known literal styles are accepted; it is not a general YAML parser. Compare
+its membership with independently decoded YAML after workflow edits. Structural
+YAML parsing and actionlint alone did not detect the rejected 28,712-character
+combined step. Source, length, shell and platform validation have distinct roles.
+
+Each Mac full-inventory matrix job must report its own test step completed/success and the other
+Mac step skipped, followed by the strict full case/exit/EOF/group proof. A green
+job does not by itself establish that a conditionally skipped test executed.
+All 75 exact-candidate jobs remain required before dev promotion.
 
 ### Mac Node 22 full-test completion
 
