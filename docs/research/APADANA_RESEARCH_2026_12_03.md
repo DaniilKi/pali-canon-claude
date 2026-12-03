@@ -9,3 +9,5 @@ The archive contains reviewed preparation for seven and ten additional publisher
 The compressed reports retain their original bytes and hashes. The export manifest lists their exact inventory; decompress before inspecting or verifying. This is archival evidence, not a self-contained reproduction package or a claim of complete canonical translation coverage.
 
 A separate [bounded fixture profile](current333-profile-2026-12-03/README.md) records measured validation costs. It is engineering evidence from one Linux diagnostic, separate from the source reviews and native release acceptance.
+
+The [boundary integration blueprint](apadana-boundary-plan-2026-12-03/BLUEPRINT.md) maps the eligible 13-component repair to current code. It is a plan only; five commentary components remain held, and no canonical repair or source activation is included.

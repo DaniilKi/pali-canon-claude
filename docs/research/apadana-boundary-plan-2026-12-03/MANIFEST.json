@@ -1,0 +1,145 @@
+{
+  "schema": "unblocked-boundary-implementation-blueprint-manifest-v1",
+  "status": "PLAN_ONLY",
+  "inputs": {
+    "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/PLAN.json": {
+      "bytes": 8296,
+      "sha256": "b852e2e4c67b07bcef08cc0d057bcc284a822b106695391426a9fa9859d5b385"
+    },
+    "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/DECLARATIVE_COHORT_PROPOSAL.json": {
+      "bytes": 71721,
+      "sha256": "98699a4a9486f2e6267fb5e9d9d2b3bc9152ea8b6a8b3c0492b49b9ec5cbd807"
+    }
+  },
+  "checkout_source_references": {
+    "AGENTS.md": {
+      "bytes": 182182,
+      "sha256": "d9ab1c70dc1eca26c14cb945d170e5ec04c523ea638436091e0e0a9ebe8da27e"
+    },
+    "scripts/canon/build_canon.py": {
+      "bytes": 39820,
+      "sha256": "57d6717897e929c9794fb5fd01520c65b609aa8708e53c4cf3c49c53e003cc67"
+    },
+    "scripts/canon/apadana_thera_next10_spans.py": {
+      "bytes": 16642,
+      "sha256": "d5e0e2d15c0c0e439d4098b9fee52eda0ee0b268e9d6be1753481ef49b98c98f"
+    },
+    "scripts/canon/apadana_thera389390_spans.py": {
+      "bytes": 14082,
+      "sha256": "65ad6a9ba0a7f927422b472bfc2fb1986047d0e4738e16d345e09945e348e379"
+    },
+    "scripts/canon/repair_apadana_thera389390_spans.py": {
+      "bytes": 5980,
+      "sha256": "d8b37c845e4e662269a58101dacb885b79942dc36ffc728d143bdd449d843423"
+    },
+    "scripts/canon/README.md": {
+      "bytes": 45777,
+      "sha256": "327d17f0e381a255921b3dcb69b1360979b5d439d6029fedd13512652d0edd6e"
+    },
+    "src/locator-policy.mjs": {
+      "bytes": 5493,
+      "sha256": "c363c1633ce2092a39b5e5a86ccc5204e58fd77701c91f09780146e893ccf271"
+    },
+    "src/canon.mjs": {
+      "bytes": 47196,
+      "sha256": "b496860add5770a775023b28739c4821af459c96803af644a5ecd20fcc69883f"
+    },
+    "src/server.mjs": {
+      "bytes": 29590,
+      "sha256": "217e53a17b314b368b2a0ebe75007d066d5e8222a79644df7644ada3c4b6f526"
+    },
+    "src/citations.mjs": {
+      "bytes": 16864,
+      "sha256": "9eede9fd47f81ec4b7ef14f99004b07dc93b0c150b31e534e0ab786f1866c26a"
+    },
+    "src/analyse.mjs": {
+      "bytes": 23656,
+      "sha256": "5263431a352c2e6ef8120fc1183f134ce02083ccff6c14323ae4ad505027309e"
+    },
+    "src/chatgpt-widget.mjs": {
+      "bytes": 100570,
+      "sha256": "d3f839e8402c8a360137f2fdf78555118518cc37d88a31ccfe71a968cc77f6ba"
+    },
+    "web/reading-position.mjs": {
+      "bytes": 4016,
+      "sha256": "f27f2407e6e1f9f1c34d3d301de0a706be82d57933cd5543cde0da97dc71b7c0"
+    },
+    "web/bookmark-location.mjs": {
+      "bytes": 2014,
+      "sha256": "d67dd39adfa097f1ad50c5b698f11159641a2827222776a6d3f125c667da672a"
+    },
+    "web/note-draft-recovery.mjs": {
+      "bytes": 6632,
+      "sha256": "4e37817ec2f96f687d24bcdfec0281884165c1a24f08676efd2e7ca3702f8708"
+    },
+    "web/study-backup.mjs": {
+      "bytes": 6653,
+      "sha256": "7b62f3748d3749445dea821af4df1df855e6cdd8275000da3e1aece78e8ba3ad"
+    },
+    "web/backup-note-conflicts.mjs": {
+      "bytes": 4831,
+      "sha256": "a86072944425a919fcdffa939d1e3147ee06f425fbbe535519bd92fb878955e9"
+    },
+    "scripts/shard-data.mjs": {
+      "bytes": 3298,
+      "sha256": "9c97ac5a9810a0be4705aac6c514777cc8f2d5fd2ccffd9c68e1b52a8e15d132"
+    },
+    "scripts/build.mjs": {
+      "bytes": 3799,
+      "sha256": "709bdd937a4f7621e3d5870dcab820ad25211ec3f87a63d44206c49c529d491c"
+    },
+    "scripts/parallels/build.mjs": {
+      "bytes": 7122,
+      "sha256": "59a55e3f79206831028c31873fe5763cbdfed12a89a466d8b7dfa2c8949608e6"
+    },
+    "tests/helpers/current-apadana.mjs": {
+      "bytes": 36472,
+      "sha256": "6b28573ced049164c406734b8f40c6f2e6cffe8ab015812cd6db6754f6d2357b"
+    },
+    "scripts/web_reader_current_apadana.py": {
+      "bytes": 43123,
+      "sha256": "3eee03f94879790fd1d14f6c58becccca13fed76721f9ab457216fc3abb7bf08"
+    },
+    "tests/helpers/current389390-metadata.mjs": {
+      "bytes": 9675,
+      "sha256": "74e8b7daf92ccb377ae0ad10d8d0378adb07ac54e39bb599f19aed6d95d6c1e6"
+    },
+    "scripts/web_reader_boundary389390.py": {
+      "bytes": 14560,
+      "sha256": "2282bac62b38207769d459d8005cc308fc420b5ae13025eee6f3e1ded9f89957"
+    },
+    "tests/helpers/historical389390-source-canon.mjs": {
+      "bytes": 4882,
+      "sha256": "e8f48cbf383fa24122f8a22a75e7f2c77f9fe7acbdce929a9c29560823e67976"
+    },
+    "scripts/canon/historical389390_source_fixture.py": {
+      "bytes": 8606,
+      "sha256": "247e50395456e9902357b9fa456e8c8ecb3ed9b5870a7912a11dcdd4dbee715b"
+    },
+    "scripts/check-current-source-adapters.py": {
+      "bytes": 7518,
+      "sha256": "4db7efe5931cf7f53d0ccf850083e8e3b4d7077aa214273f029aebfb21328fb9"
+    },
+    "docs/qa/current-apadana-validation.md": {
+      "bytes": 5759,
+      "sha256": "61c0cf720b2d22bc81d6296bb22f60e087df5917530f718a14263b4ef49ba227"
+    }
+  },
+  "deliverables": {
+    "COHORT_SCOPE.json": {
+      "bytes": 12506,
+      "sha256": "13113b74137b063b9bae98fdafcd8b0d1e35eb5eb05fa97be3971e619ea175f4"
+    },
+    "BLUEPRINT.md": {
+      "bytes": 13530,
+      "sha256": "c01c344a3c273a8b5c62386a9d38bc3ab73aa329151ef7db4f225de118172ccd"
+    }
+  },
+  "project_commands_or_imports_executed": false,
+  "Builder_executed": false,
+  "tests_executed": false,
+  "Git_or_network_or_CI_executed": false,
+  "target_changes": false,
+  "source_cut_review_repeated": false,
+  "activation_or_runtime_or_current401_or_release_approval": false
+}

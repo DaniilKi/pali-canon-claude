@@ -1,0 +1,525 @@
+{
+  "schema": "unblocked-boundary-implementation-blueprint-metadata-v1",
+  "status": "PLAN_ONLY_NO_IMPLEMENTATION_OR_ACTIVATION_APPROVAL",
+  "canonical_source_frame": "883d62fbf6cbb7333f9968ee1a906a34ae337024ee1e0cab47e7fc69beb8350a",
+  "original_VRI_revision": "2d134ff9ef60f70a1eb03c9370580228811a3070",
+  "eligible_components": [
+    {
+      "book": 36,
+      "uids": [
+        "tha-ap160",
+        "tha-ap161"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap160",
+          "right": "tha-ap161",
+          "old": 6603,
+          "source": 6599
+        }
+      ],
+      "union": [
+        6576,
+        6616
+      ],
+      "union_tuple_count": 40,
+      "union_sha256": "2f3d1d8c2aadb27c026e23e6ba0531f0f91301af255c197c13b48f6dd65c74b3",
+      "source_policy_pts_changed_uids": [
+        "tha-ap160",
+        "tha-ap161"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 36,
+      "uids": [
+        "tha-ap381",
+        "tha-ap382"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap381",
+          "right": "tha-ap382",
+          "old": 10914,
+          "source": 10910
+        }
+      ],
+      "union": [
+        10895,
+        10933
+      ],
+      "union_tuple_count": 38,
+      "union_sha256": "9d3fbf32b3cfabe69b33ce4f3dc2a4ecc199aa8735f8de5a5b6fc658b7134046",
+      "source_policy_pts_changed_uids": [
+        "tha-ap381",
+        "tha-ap382"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap462",
+        "tha-ap463"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap462",
+          "right": "tha-ap463",
+          "old": 1302,
+          "source": 1297
+        }
+      ],
+      "union": [
+        1275,
+        1317
+      ],
+      "union_tuple_count": 42,
+      "union_sha256": "d534eec243cc41add195110f4ae438f87d4f9107b03990e2e426fe2d0d56baa8",
+      "source_policy_pts_changed_uids": [],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap467",
+        "tha-ap468"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap467",
+          "right": "tha-ap468",
+          "old": 1385,
+          "source": 1381
+        }
+      ],
+      "union": [
+        1365,
+        1400
+      ],
+      "union_tuple_count": 35,
+      "union_sha256": "df13301d7c3d5e4ef953044b99c2ab2ec64c9dc3bc52f0d3c66739dcd8c907fd",
+      "source_policy_pts_changed_uids": [
+        "tha-ap467",
+        "tha-ap468"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap484",
+        "tha-ap485"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap484",
+          "right": "tha-ap485",
+          "old": 1926,
+          "source": 1922
+        }
+      ],
+      "union": [
+        1867,
+        1980
+      ],
+      "union_tuple_count": 113,
+      "union_sha256": "3d952deee6c8b46959d86cb386338cffdd05778272518f8c17d0eea807f9ef15",
+      "source_policy_pts_changed_uids": [],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap494",
+        "tha-ap495"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap494",
+          "right": "tha-ap495",
+          "old": 2573,
+          "source": 2569
+        }
+      ],
+      "union": [
+        2547,
+        2600
+      ],
+      "union_tuple_count": 53,
+      "union_sha256": "75036fb6415a6ec3423de0bacbd8f70014b50025a76066ddd52c20a97a8cd3e2",
+      "source_policy_pts_changed_uids": [],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap500",
+        "tha-ap501"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap500",
+          "right": "tha-ap501",
+          "old": 2814,
+          "source": 2810
+        }
+      ],
+      "union": [
+        2700,
+        2844
+      ],
+      "union_tuple_count": 144,
+      "union_sha256": "44cf2f69a25c6f66d0848674a2225a112a4c2b6b3be782f39f25c14cd53e4e3d",
+      "source_policy_pts_changed_uids": [
+        "tha-ap500",
+        "tha-ap501"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap504",
+        "tha-ap505"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap504",
+          "right": "tha-ap505",
+          "old": 3038,
+          "source": 3034
+        }
+      ],
+      "union": [
+        2997,
+        3053
+      ],
+      "union_tuple_count": 56,
+      "union_sha256": "b5db3b911d34ea8534134bb45f17e14e3202211b120baee475cdce1d8dd17db0",
+      "source_policy_pts_changed_uids": [
+        "tha-ap504",
+        "tha-ap505"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap508",
+        "tha-ap509",
+        "tha-ap510",
+        "tha-ap511"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap508",
+          "right": "tha-ap509",
+          "old": 3111,
+          "source": 3107
+        },
+        {
+          "left": "tha-ap509",
+          "right": "tha-ap510",
+          "old": 3130,
+          "source": 3126
+        },
+        {
+          "left": "tha-ap510",
+          "right": "tha-ap511",
+          "old": 3146,
+          "source": 3142
+        }
+      ],
+      "union": [
+        3088,
+        3161
+      ],
+      "union_tuple_count": 73,
+      "union_sha256": "3ce403b4c3e415edd65e757aaf70404a86d2bc98546cbacace98bafa6924b6df",
+      "source_policy_pts_changed_uids": [
+        "tha-ap509",
+        "tha-ap510"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap521",
+        "tha-ap522"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap521",
+          "right": "tha-ap522",
+          "old": 3443,
+          "source": 3439
+        }
+      ],
+      "union": [
+        3357,
+        3464
+      ],
+      "union_tuple_count": 107,
+      "union_sha256": "d6f0887158930362fc587f669549cb046f7d3a03877a5a942565b8bcbe761425",
+      "source_policy_pts_changed_uids": [],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap531",
+        "tha-ap532"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap531",
+          "right": "tha-ap532",
+          "old": 3721,
+          "source": 3717
+        }
+      ],
+      "union": [
+        3695,
+        3862
+      ],
+      "union_tuple_count": 167,
+      "union_sha256": "20453b8b3dafc83cae9d914267b484fb1f21635459cf3361e308cc84a6b9bcb3",
+      "source_policy_pts_changed_uids": [],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap546",
+        "tha-ap547"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap546",
+          "right": "tha-ap547",
+          "old": 5409,
+          "source": 5405
+        }
+      ],
+      "union": [
+        5261,
+        5472
+      ],
+      "union_tuple_count": 211,
+      "union_sha256": "6dd71ddcfeec8aba0bca924febcc57fa8a58a19a0035f80bc3a917e02b13db24",
+      "source_policy_pts_changed_uids": [
+        "tha-ap546",
+        "tha-ap547"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap550",
+        "tha-ap551",
+        "tha-ap552"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap550",
+          "right": "tha-ap551",
+          "old": 5737,
+          "source": 5733
+        },
+        {
+          "left": "tha-ap551",
+          "right": "tha-ap552",
+          "old": 5801,
+          "source": 5797
+        }
+      ],
+      "union": [
+        5654,
+        5921
+      ],
+      "union_tuple_count": 267,
+      "union_sha256": "8f507b25b0b20a60107c0300f6e37dcd9c33c69613db061d82be4b7c712ea51f",
+      "source_policy_pts_changed_uids": [
+        "tha-ap551",
+        "tha-ap552"
+      ],
+      "status": "ELIGIBLE_FOR_LATER_DECLARATIVE_IMPLEMENTATION_PROPOSAL_UNDER_UNCHANGED_GUARDS"
+    }
+  ],
+  "held_components": [
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap535",
+        "tha-ap536"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap535",
+          "right": "tha-ap536",
+          "old": 4194,
+          "source": 4190
+        }
+      ],
+      "union": [
+        4063,
+        4317
+      ],
+      "union_tuple_count": 254,
+      "union_sha256": "7729dd51fd96236bb10cf3a3820dc2e94aaf505ed74b386d48d1cfa37ce73c19",
+      "source_policy_pts_changed_uids": [
+        "tha-ap535",
+        "tha-ap536"
+      ],
+      "status": "HOLD_COMMENTARY_ASSOCIATION_REVIEW"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap538",
+        "tha-ap539",
+        "tha-ap540",
+        "tha-ap541",
+        "tha-ap542"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap538",
+          "right": "tha-ap539",
+          "old": 4537,
+          "source": 4533
+        },
+        {
+          "left": "tha-ap539",
+          "right": "tha-ap540",
+          "old": 4628,
+          "source": 4624
+        },
+        {
+          "left": "tha-ap540",
+          "right": "tha-ap541",
+          "old": 4764,
+          "source": 4760
+        },
+        {
+          "left": "tha-ap541",
+          "right": "tha-ap542",
+          "old": 4858,
+          "source": 4854
+        }
+      ],
+      "union": [
+        4403,
+        4969
+      ],
+      "union_tuple_count": 566,
+      "union_sha256": "d59ad9ccbb7ef9b5568ed1f5cad34b8d9b17854378f8a2df0afa175826d9e848",
+      "source_policy_pts_changed_uids": [
+        "tha-ap538",
+        "tha-ap539",
+        "tha-ap540"
+      ],
+      "status": "HOLD_COMMENTARY_ASSOCIATION_REVIEW"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap556",
+        "tha-ap557"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap556",
+          "right": "tha-ap557",
+          "old": 6077,
+          "source": 6073
+        }
+      ],
+      "union": [
+        6051,
+        6092
+      ],
+      "union_tuple_count": 41,
+      "union_sha256": "db464525752012c44fcfc2d515f450cfafcdb0808d4829ab0ea4f0cb68cd89b4",
+      "source_policy_pts_changed_uids": [],
+      "status": "HOLD_COMMENTARY_ASSOCIATION_REVIEW"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap558",
+        "tha-ap559",
+        "tha-ap560"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap558",
+          "right": "tha-ap559",
+          "old": 6213,
+          "source": 6209
+        },
+        {
+          "left": "tha-ap559",
+          "right": "tha-ap560",
+          "old": 6229,
+          "source": 6225
+        }
+      ],
+      "union": [
+        6092,
+        6283
+      ],
+      "union_tuple_count": 191,
+      "union_sha256": "5e87b88f832c3ef7677b310a0ce2ae07411ec75849b6efbb34adf2638e1fcd87",
+      "source_policy_pts_changed_uids": [],
+      "status": "HOLD_COMMENTARY_ASSOCIATION_REVIEW"
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap561",
+        "tha-ap562",
+        "tha-ap563"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap561",
+          "right": "tha-ap562",
+          "old": 6303,
+          "source": 6299
+        },
+        {
+          "left": "tha-ap562",
+          "right": "tha-ap563",
+          "old": 6475,
+          "source": 6471
+        }
+      ],
+      "union": [
+        6283,
+        6532
+      ],
+      "union_tuple_count": 249,
+      "union_sha256": "b74ccbd5aeacb56e924b881154f602f39a33fc1880a64662217b1bd520637366",
+      "source_policy_pts_changed_uids": [],
+      "status": "HOLD_COMMENTARY_ASSOCIATION_REVIEW"
+    }
+  ],
+  "counts": {
+    "eligible_components": 13,
+    "eligible_uids": 29,
+    "eligible_cuts": 16,
+    "eligible_pts_record_deltas_source_policy_only": 16,
+    "held_components": 5,
+    "held_uids": 15,
+    "held_cuts": 10
+  },
+  "namespace_assigned": false,
+  "future_canonical_hash_assigned": false,
+  "Builder_or_PTS_execution_performed": false,
+  "source_cut_review_repeated": false,
+  "target_changes": false
+}
