@@ -7,3 +7,5 @@ Start with the [research index](apadana-2026-12-03/INDEX.md) and [rights notice]
 The archive contains reviewed preparation for seven and ten additional publisher-edition selections, later source leads, and a review of canonical boundary candidates. Source approval is separate from application integration and release acceptance. Some boundaries and sources remain on hold. No English source bodies, private study data or private-witness locators are included. Four entire reports were excluded for that reason.
 
 The compressed reports retain their original bytes and hashes. The export manifest lists their exact inventory; decompress before inspecting or verifying. This is archival evidence, not a self-contained reproduction package or a claim of complete canonical translation coverage.
+
+A separate [bounded fixture profile](current333-profile-2026-12-03/README.md) records measured validation costs. It is engineering evidence from one Linux diagnostic, separate from the source reviews and native release acceptance.

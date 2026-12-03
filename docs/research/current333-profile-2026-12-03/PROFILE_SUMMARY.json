@@ -1,0 +1,659 @@
+{
+  "schema": "sanitized-current333-one-Linux-profile-v1",
+  "scope": "One external profiled run of the complete immutable-H seven-method fixture, not an unchanged wrapper or native CI acceptance. No optimization applied.",
+  "candidate_declared_sha": "2236887de325a9e8947ad3d7f1154aae3b0d6b57",
+  "root_git_before_and_after_verified": true,
+  "driver_itself_git_verifies_sha": false,
+  "host": {
+    "node": "v24.22.1",
+    "os": "linux",
+    "architecture": "x64",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]"
+  },
+  "fixture_sha256": "a48c44797fe297f34d3460a31196674a2e42ce07e7c98facd5a194534974c8fa",
+  "methods": {
+    "test_01_exact_current333_catalogue_and_actual_runtime_positive": "ok",
+    "test_02_each_required333_runtime_proof_missing_after_valid_positive": "ok",
+    "test_03_each_required333_runtime_proof_tampered_after_valid_positive": "ok",
+    "test_04_each_new_identity_refuses_same_count_held_or_unknown_substitution": "ok",
+    "test_05_each_new_body_notes_title_and_rights_refuse_same_length_same_count_tamper": "ok",
+    "test_06_new_curation_and_independent_compact_tampering_after_full_positive": "ok",
+    "test_07_missing333_proof_cannot_fall_back_to_valid_historical325_inventory": "ok"
+  },
+  "natural_python_zero": true,
+  "both_EOF": true,
+  "owned_Python_and_provider_groups_verified_absent": true,
+  "phase_seconds": {
+    "overall": 71.30167585999999,
+    "provider_start_to_return": 3.358606915,
+    "Python_launch_to_exit_EOF_and_metadata": 67.77363703,
+    "unittest_summary_to_child_exit": 0.04921098699999857,
+    "H_close": 0.04152022000000579
+  },
+  "profile": {
+    "self_time_total_seconds": 67.6823462429999,
+    "total_calls": 82651295,
+    "primitive_calls": 74672033,
+    "top_self": [
+      {
+        "file": "decoder.py",
+        "line": 344,
+        "function": "raw_decode",
+        "primitive_calls": 37393,
+        "total_calls": 37393,
+        "self_seconds": 14.216928951000002,
+        "cumulative_seconds": 14.216928951000002
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method _hashlib.openssl_sha256>",
+        "primitive_calls": 247013,
+        "total_calls": 247013,
+        "self_seconds": 10.831138597,
+        "cumulative_seconds": 10.831138597
+      },
+      {
+        "file": "encoder.py",
+        "line": 205,
+        "function": "iterencode",
+        "primitive_calls": 177858,
+        "total_calls": 177858,
+        "self_seconds": 5.402971778,
+        "cumulative_seconds": 5.403583703000001
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<method 'read' of '_io.BufferedReader' objects>",
+        "primitive_calls": 140480,
+        "total_calls": 140480,
+        "self_seconds": 2.575886268,
+        "cumulative_seconds": 2.575886268
+      },
+      {
+        "file": "copy.py",
+        "line": 118,
+        "function": "deepcopy",
+        "primitive_calls": 102,
+        "total_calls": 3263934,
+        "self_seconds": 1.9551807190000001,
+        "cumulative_seconds": 4.086918068
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method posix.stat>",
+        "primitive_calls": 978558,
+        "total_calls": 978558,
+        "self_seconds": 1.731776859,
+        "cumulative_seconds": 9.217584669
+      },
+      {
+        "file": "pathlib.py",
+        "line": 387,
+        "function": "_parse_path",
+        "primitive_calls": 929210,
+        "total_calls": 929210,
+        "self_seconds": 1.589439285,
+        "cumulative_seconds": 3.1780462480000002
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<method 'decode' of 'bytes' objects>",
+        "primitive_calls": 36013,
+        "total_calls": 36013,
+        "self_seconds": 1.451695266,
+        "cumulative_seconds": 1.451695266
+      },
+      {
+        "file": "<frozen posixpath>",
+        "line": 71,
+        "function": "join",
+        "primitive_calls": 638338,
+        "total_calls": 638338,
+        "self_seconds": 1.145474671,
+        "cumulative_seconds": 1.925814539
+      },
+      {
+        "file": "pathlib.py",
+        "line": 358,
+        "function": "__init__",
+        "primitive_calls": 1111898,
+        "total_calls": 1111898,
+        "self_seconds": 1.031262276,
+        "cumulative_seconds": 2.013003916
+      },
+      {
+        "file": "pathlib.py",
+        "line": 437,
+        "function": "__str__",
+        "primitive_calls": 1167800,
+        "total_calls": 1167800,
+        "self_seconds": 0.994768897,
+        "cumulative_seconds": 7.5174100070000005
+      },
+      {
+        "file": "pathlib.py",
+        "line": 407,
+        "function": "_load_parts",
+        "primitive_calls": 929209,
+        "total_calls": 929209,
+        "self_seconds": 0.879613229,
+        "cumulative_seconds": 6.1498080040000005
+      },
+      {
+        "file": "encoder.py",
+        "line": 334,
+        "function": "_iterencode_dict",
+        "primitive_calls": 1585923,
+        "total_calls": 5001452,
+        "self_seconds": 0.8452719500000001,
+        "cumulative_seconds": 1.45263545
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method _io.open>",
+        "primitive_calls": 141636,
+        "total_calls": 141636,
+        "self_seconds": 0.745691258,
+        "cumulative_seconds": 1.067983726
+      },
+      {
+        "file": "web_reader_next_ten_boundary_history.py",
+        "line": 72,
+        "function": "regular",
+        "primitive_calls": 86837,
+        "total_calls": 86837,
+        "self_seconds": 0.7088173400000001,
+        "cumulative_seconds": 12.949237147000002
+      },
+      {
+        "file": "copy.py",
+        "line": 217,
+        "function": "_deepcopy_dict",
+        "primitive_calls": 102,
+        "total_calls": 220620,
+        "self_seconds": 0.6879667740000001,
+        "cumulative_seconds": 4.0866361200000005
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method builtins.isinstance>",
+        "primitive_calls": 6653683,
+        "total_calls": 6653683,
+        "self_seconds": 0.6803878,
+        "cumulative_seconds": 0.680539373
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<method 'get' of 'dict' objects>",
+        "primitive_calls": 7292774,
+        "total_calls": 7292774,
+        "self_seconds": 0.676455235,
+        "cumulative_seconds": 0.676455235
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method sys.intern>",
+        "primitive_calls": 3991699,
+        "total_calls": 3991699,
+        "self_seconds": 0.668185875,
+        "cumulative_seconds": 0.668185875
+      },
+      {
+        "file": "pathlib.py",
+        "line": 551,
+        "function": "drive",
+        "primitive_calls": 911642,
+        "total_calls": 911642,
+        "self_seconds": 0.612829552,
+        "cumulative_seconds": 6.679000274000001
+      }
+    ],
+    "selected_functions": [
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method _hashlib.openssl_sha256>",
+        "primitive_calls": 247013,
+        "total_calls": 247013,
+        "self_seconds": 10.831138597,
+        "cumulative_seconds": 10.831138597,
+        "top_callers": [
+          {
+            "file": "web_reader_four_boundary_history.py",
+            "line": 49,
+            "function": "digest",
+            "profile_values": [
+              4416,
+              4416,
+              3.906954375,
+              3.906954375
+            ]
+          },
+          {
+            "file": "web_reader_next_ten_boundary_history.py",
+            "line": 49,
+            "function": "digest",
+            "profile_values": [
+              11052,
+              11052,
+              1.61643428,
+              1.61643428
+            ]
+          },
+          {
+            "file": "web_reader_six_boundary_history.py",
+            "line": 36,
+            "function": "digest",
+            "profile_values": [
+              72650,
+              72650,
+              1.311119831,
+              1.311119831
+            ]
+          },
+          {
+            "file": "web_reader_apadana_intake.py",
+            "line": 51,
+            "function": "_sealed",
+            "profile_values": [
+              17006,
+              17006,
+              0.5533081390000001,
+              0.5533081390000001
+            ]
+          },
+          {
+            "file": "web_reader_approved_acceptance.py",
+            "line": 76,
+            "function": "approved308_catalogue",
+            "profile_values": [
+              442,
+              442,
+              0.397593847,
+              0.397593847
+            ]
+          },
+          {
+            "file": "web_reader_approved_acceptance.py",
+            "line": 122,
+            "function": "approved310_catalogue",
+            "profile_values": [
+              442,
+              442,
+              0.396869061,
+              0.396869061
+            ]
+          },
+          {
+            "file": "web_reader_approved_acceptance.py",
+            "line": 214,
+            "function": "approved325_catalogue",
+            "profile_values": [
+              442,
+              442,
+              0.394976981,
+              0.394976981
+            ]
+          },
+          {
+            "file": "web_reader_approved_acceptance.py",
+            "line": 168,
+            "function": "approved317_catalogue",
+            "profile_values": [
+              442,
+              442,
+              0.38916966000000003,
+              0.38916966000000003
+            ]
+          }
+        ]
+      },
+      {
+        "file": "encoder.py",
+        "line": 205,
+        "function": "iterencode",
+        "primitive_calls": 177858,
+        "total_calls": 177858,
+        "self_seconds": 5.402971778,
+        "cumulative_seconds": 5.403583703000001,
+        "top_callers": [
+          {
+            "file": "encoder.py",
+            "line": 183,
+            "function": "encode",
+            "profile_values": [
+              177858,
+              177858,
+              5.402971778,
+              5.403583703000001
+            ]
+          }
+        ]
+      },
+      {
+        "file": "copy.py",
+        "line": 118,
+        "function": "deepcopy",
+        "primitive_calls": 102,
+        "total_calls": 3263934,
+        "self_seconds": 1.9551807190000001,
+        "cumulative_seconds": 4.086918068,
+        "top_callers": [
+          {
+            "file": "copy.py",
+            "line": 217,
+            "function": "_deepcopy_dict",
+            "profile_values": [
+              2725504,
+              1388,
+              1.5640745010000001,
+              4.086227292
+            ]
+          },
+          {
+            "file": "copy.py",
+            "line": 191,
+            "function": "_deepcopy_list",
+            "profile_values": [
+              538328,
+              537992,
+              0.390938463,
+              2.49703499
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 168,
+            "function": "test_05_each_new_body_notes_title_and_rights_refuse_same_length_same_count_tamper",
+            "profile_values": [
+              32,
+              32,
+              5.9139000000000004e-05,
+              2.299637766
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 157,
+            "function": "test_04_each_new_identity_refuses_same_count_held_or_unknown_substitution",
+            "profile_values": [
+              24,
+              24,
+              4.8403000000000004e-05,
+              1.7857851340000002
+            ]
+          },
+          {
+            "file": "web_reader_next_ten_boundary_history.py",
+            "line": 161,
+            "function": "canon_before_next_ten",
+            "profile_values": [
+              30,
+              30,
+              4.0894000000000005e-05,
+              0.0009185640000000001
+            ]
+          },
+          {
+            "file": "web_reader_six_boundary_history.py",
+            "line": 108,
+            "function": "_historical_dd_canon_before_six",
+            "profile_values": [
+              12,
+              12,
+              1.5033000000000002e-05,
+              0.00045800800000000004
+            ]
+          },
+          {
+            "file": "web_reader_four_boundary_history.py",
+            "line": 97,
+            "function": "historical_c1_canon_before_four",
+            "profile_values": [
+              4,
+              4,
+              4.286e-06,
+              0.000118596
+            ]
+          }
+        ]
+      },
+      {
+        "file": "approved_current333_authority_negatives.py",
+        "line": 52,
+        "function": "setUpClass",
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "self_seconds": 0.004698972,
+        "cumulative_seconds": 12.950680752,
+        "top_callers": [
+          {
+            "file": "suite.py",
+            "line": 142,
+            "function": "_handleClassSetUp",
+            "profile_values": [
+              1,
+              1,
+              0.004698972,
+              12.950680752
+            ]
+          }
+        ]
+      },
+      {
+        "file": "web_reader_approved_acceptance.py",
+        "line": 637,
+        "function": "approved343_catalogue",
+        "primitive_calls": 17,
+        "total_calls": 17,
+        "self_seconds": 0.014698344,
+        "cumulative_seconds": 45.041228084000004,
+        "top_callers": [
+          {
+            "file": "web_reader_approved_acceptance.py",
+            "line": 709,
+            "function": "_approved_six_catalogue_body",
+            "profile_values": [
+              17,
+              17,
+              0.014698344,
+              45.041228084000004
+            ]
+          }
+        ]
+      },
+      {
+        "file": "web_reader_approved_acceptance.py",
+        "line": 769,
+        "function": "approved368_catalogue",
+        "primitive_calls": 17,
+        "total_calls": 17,
+        "self_seconds": 0.048340551,
+        "cumulative_seconds": 53.769880593,
+        "top_callers": [
+          {
+            "file": "web_reader_approved_acceptance.py",
+            "line": 719,
+            "function": "approved_catalogue",
+            "profile_values": [
+              17,
+              17,
+              0.048340551,
+              53.769880593
+            ]
+          }
+        ]
+      },
+      {
+        "file": "web_reader_approved_acceptance.py",
+        "line": 709,
+        "function": "_approved_six_catalogue_body",
+        "primitive_calls": 17,
+        "total_calls": 17,
+        "self_seconds": 0.0035719370000000003,
+        "cumulative_seconds": 45.497778778000004,
+        "top_callers": [
+          {
+            "file": "web_reader_approved_acceptance.py",
+            "line": 769,
+            "function": "approved368_catalogue",
+            "profile_values": [
+              17,
+              17,
+              0.0035719370000000003,
+              45.497778778000004
+            ]
+          }
+        ]
+      },
+      {
+        "file": "web_reader_approved_acceptance.py",
+        "line": 719,
+        "function": "approved_catalogue",
+        "primitive_calls": 17,
+        "total_calls": 17,
+        "self_seconds": 0.061591639000000004,
+        "cumulative_seconds": 53.831472232,
+        "top_callers": [
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 106,
+            "function": "current_positive",
+            "profile_values": [
+              13,
+              13,
+              0.053680487000000006,
+              40.948811895000006
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 52,
+            "function": "setUpClass",
+            "profile_values": [
+              2,
+              2,
+              0.007906035,
+              9.216407543
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 182,
+            "function": "test_06_new_curation_and_independent_compact_tampering_after_full_positive",
+            "profile_values": [
+              2,
+              2,
+              5.117e-06,
+              3.666252794
+            ]
+          }
+        ]
+      },
+      {
+        "file": "approved_current333_authority_negatives.py",
+        "line": 106,
+        "function": "current_positive",
+        "primitive_calls": 13,
+        "total_calls": 13,
+        "self_seconds": 0.040792230000000006,
+        "cumulative_seconds": 45.014382475000005,
+        "top_callers": [
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 114,
+            "function": "changed_proof",
+            "profile_values": [
+              8,
+              8,
+              0.027357489000000002,
+              27.92193825
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 196,
+            "function": "test_07_missing333_proof_cannot_fall_back_to_valid_historical325_inventory",
+            "profile_values": [
+              2,
+              2,
+              0.005296184000000001,
+              6.766458717000001
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 168,
+            "function": "test_05_each_new_body_notes_title_and_rights_refuse_same_length_same_count_tamper",
+            "profile_values": [
+              1,
+              1,
+              0.0028035350000000002,
+              3.508188101
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 157,
+            "function": "test_04_each_new_identity_refuses_same_count_held_or_unknown_substitution",
+            "profile_values": [
+              1,
+              1,
+              0.0024532,
+              3.4563861190000003
+            ]
+          },
+          {
+            "file": "approved_current333_authority_negatives.py",
+            "line": 131,
+            "function": "test_01_exact_current333_catalogue_and_actual_runtime_positive",
+            "profile_values": [
+              1,
+              1,
+              0.002881822,
+              3.361411288
+            ]
+          }
+        ]
+      },
+      {
+        "file": "decoder.py",
+        "line": 344,
+        "function": "raw_decode",
+        "primitive_calls": 37393,
+        "total_calls": 37393,
+        "self_seconds": 14.216928951000002,
+        "cumulative_seconds": 14.216928951000002,
+        "top_callers": [
+          {
+            "file": "decoder.py",
+            "line": 333,
+            "function": "decode",
+            "profile_values": [
+              37393,
+              37393,
+              14.216928951000002,
+              14.216928951000002
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "retained_diagnostic_bytes_before_receipt": 210570,
+  "interpretation_limits": [
+    "Profiling and parent/pipe observation change timing. One Linux run does not explain native Mac or Windows variation or establish a speedup.",
+    "Nested cumulative times overlap and must not be added as separate costs.",
+    "Repeated validation reads are observations, not permission to remove fresh reads, assertions, source checks, scenarios or ownership safeguards.",
+    "Existing 375 copy optimization is already present; this profiles the separate full current333 historical fixture.",
+    "Basenames and numeric function statistics only: no raw stack, private paths, bodies, notes, environment or personal study data."
+  ]
+}
