@@ -2,7 +2,7 @@
 // owned taskkill executable; never a release or original-source acceptance gate.
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {execFileSync} from 'node:child_process';
+import {execFileSync, spawnSync} from 'node:child_process';
 import {copyFile, lstat, mkdir, mkdtemp, readFile, readdir, realpath, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {basename, delimiter, join, resolve} from 'node:path';
@@ -20,6 +20,7 @@ const report={schema:'owned-taskkill255-controlled-diagnostic-v1',status:'RUNNIN
   original_python_tests_or_source_approval:false,release_or_all75_approval:false,
   target_signals_from_stub:false,descendant_tree_proof:false},results:[]};
 const started=performance.now();
+const initialCwd=process.cwd();
 let activeAbort=null,owned=null;
 const deadline=setTimeout(()=>activeAbort?.abort(),90000);
 const saved=new Map();
@@ -95,6 +96,24 @@ async function main(){
  setEnv(pathKeys[0],bin+delimiter+process.env[pathKeys[0]]);
  setEnv('NODE_OPTIONS','--require='+JSON.stringify(shim.replaceAll('\\','/')));
  setEnv('PALI_DIAG_STUB_EXE',await realpath(exe));setEnv('PALI_DIAG_STUB_SHA',executableSha);
+ // A PATH entry alone did not establish which bare executable Windows used.
+ // First launch ONLY the absolute owned executable; it never signals its PID.
+ const startup=join(owned,'startup');await mkdir(startup);
+ await writeFile(join(startup,'ci-fixture-heavy.json'),JSON.stringify({pid:process.pid,
+  part:'heavy',case:'selected-missing',platform:'win32'}),{flag:'wx'});
+ setEnv('PALI_DIAG_CASE_ROOT',startup);setEnv('PALI_DIAG_FIXTURE_CASE','selected-missing');setEnv('PALI_DIAG_STUB_CODE','255');
+ const probe=spawnSync(exe,['/PID',String(process.pid),'/T','/F'],
+  {cwd:bin,env:process.env,encoding:'utf8',timeout:3000,maxBuffer:4096,windowsHide:true});
+ report.absolute_owned_startup={status:probe.status,signal:probe.signal,error_code:probe.error?.code??null,
+  stdout_utf8:String(probe.stdout??'').slice(0,4096),stderr_utf8:String(probe.stderr??'').slice(0,4096)};
+ assert.equal(probe.error,undefined);assert.equal(probe.status,255);assert.equal(probe.signal,null);
+ const startupRecord=JSON.parse(await readFile(join(startup,'owned-tool-'+probe.pid+'.json'),'utf8'));
+ assert.equal(startupRecord.target_pid,process.pid);assert.equal(startupRecord.code,255);
+ assert.equal(startupRecord.target_signal_sent,false);assert.ok(absent(probe.pid));
+ report.absolute_owned_startup.stub_record=startupRecord;
+ // The engine keeps its exact bare taskkill command. This diagnostic-only cwd
+ // contains the owned executable; each Python fixture still has explicit cwd.
+ process.chdir(bin);assert.equal((await realpath(process.cwd())).toLowerCase(),(await realpath(bin)).toLowerCase());
  const specs=[['before',255,'selected-missing'],['after',128,'selected-missing'],
   ['after',255,'selected-missing'],['after',254,'selected-missing'],['after',255,'peer-failure']];
  let number=0;
@@ -165,7 +184,10 @@ async function main(){
 try{await main();}
 catch(error){report.status='FAIL';report.failure={name:error.name,code:error.code??null,message:String(error.message).slice(0,4000)};process.exitCode=1;}
 finally{
- clearTimeout(deadline);activeAbort?.abort();restoreEnv();report.seconds=(performance.now()-started)/1000;
+ clearTimeout(deadline);activeAbort?.abort();restoreEnv();
+ try{process.chdir(initialCwd);}catch(error){report.status='FAIL';process.exitCode=1;
+  report.cwd_restore_error={name:error.name,code:error.code??null};}
+ report.seconds=(performance.now()-started)/1000;
  if(owned){
   try{
    const probes=[];

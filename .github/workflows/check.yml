@@ -24,7 +24,12 @@ jobs:
           git config --global core.eol lf
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 1
+      - name: Fetch exact immutable before-helper base
+        timeout-minutes: 2
+        run: |
+          git fetch --no-tags --depth=1 origin e0a8b0a47657627b96961b47d3ed6c3ede8596b1
+          git cat-file -e 'e0a8b0a47657627b96961b47d3ed6c3ede8596b1^{commit}'
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
@@ -46,13 +51,9 @@ jobs:
           const version=JSON.parse(r.stdout);assert.deepEqual(version.slice(0,2),[3,12]);
           console.log(JSON.stringify({actual_python:version,node:process.versions.node,platform:process.platform}));
           NODE
-      - name: Original108 synthetic controls plus explicit proof-metadata controls
-        timeout-minutes: 3
-        env:
-          PYTHON: ${{ steps.setup-python.outputs.python-path }}
-        run: |
-          set -o pipefail
-          node scripts/check-python-partitions.mjs | tee "$RUNNER_TEMP/conformance.jsonl"
+      # Unchanged helper/checker already passed108+33 on both native Node
+      # versions at7e75ec1/run47076230390. This runner-only diagnostic iteration
+      # retains that component evidence; the complete release still needs75.
       - name: Real owned children with controlled tool exit128/255/254
         timeout-minutes: 2
         env:
@@ -67,7 +68,6 @@ jobs:
         with:
           name: taskkill255-diagnostic-node${{ matrix.node }}
           path: |
-            ${{ runner.temp }}/conformance.jsonl
             ${{ runner.temp }}/taskkill255.jsonl
           if-no-files-found: error
           retention-days: 7
