@@ -1,0 +1,1076 @@
+{
+  "schema": "public-only-apadana-research-export-v2",
+  "status": "LOCAL_ARCHIVAL_RESEARCH_PROPOSAL_ONLY_ROOT_REVIEW_REQUIRED_NOT_PUBLISHED",
+  "proposed_repository_root": "docs/research/apadana-2026-12-03",
+  "proposed_branch_base_commit": "f1e5c8114680fabe9083bde41d57c34730fd6bcd",
+  "original_frozen_export_manifest_sha256": "1a7e0c760098d1ab2f4865b35bb0c9ed56fa4d4524d90a05a65865b54e688a1f",
+  "files": [
+    {
+      "source_public_path": "NEW_PUBLIC_EXPORT_CONTROL_METADATA",
+      "source_public_bytes": 2903,
+      "source_public_sha256": "47abd7b9e0dc15bd3a760628157a654be8bdb133b63b981aa3157ae1f871c031",
+      "target": "docs/research/apadana-2026-12-03/EXPORT_EXCLUSIONS.json",
+      "bytes": 2903,
+      "sha256": "47abd7b9e0dc15bd3a760628157a654be8bdb133b63b981aa3157ae1f871c031",
+      "decoded_bytes": 2903,
+      "decoded_sha256": "47abd7b9e0dc15bd3a760628157a654be8bdb133b63b981aa3157ae1f871c031",
+      "encoding": "authored_public_export_control_metadata_UTF8",
+      "status_role": "Archival proposal navigation/separation only; no source or release approval."
+    },
+    {
+      "source_public_path": "NEW_PUBLIC_EXPORT_CONTROL_METADATA",
+      "source_public_bytes": 2899,
+      "source_public_sha256": "d333cf93919af54b77de122b7c93906db35bcc0a72465b18b50be892044f846d",
+      "target": "docs/research/apadana-2026-12-03/INDEX.md",
+      "bytes": 2899,
+      "sha256": "d333cf93919af54b77de122b7c93906db35bcc0a72465b18b50be892044f846d",
+      "decoded_bytes": 2899,
+      "decoded_sha256": "d333cf93919af54b77de122b7c93906db35bcc0a72465b18b50be892044f846d",
+      "encoding": "authored_public_export_control_metadata_UTF8",
+      "status_role": "Archival proposal navigation/separation only; no source or release approval."
+    },
+    {
+      "source_public_path": "NEW_PUBLIC_EXPORT_CONTROL_METADATA",
+      "source_public_bytes": 1379,
+      "source_public_sha256": "d9bd2a6e43a259a0dd225c2b72fcd90196a34bf65a87d56202eadb9e9f850929",
+      "target": "docs/research/apadana-2026-12-03/LEAK_CHECK.json",
+      "bytes": 1379,
+      "sha256": "d9bd2a6e43a259a0dd225c2b72fcd90196a34bf65a87d56202eadb9e9f850929",
+      "decoded_bytes": 1379,
+      "decoded_sha256": "d9bd2a6e43a259a0dd225c2b72fcd90196a34bf65a87d56202eadb9e9f850929",
+      "encoding": "authored_public_export_control_metadata_UTF8",
+      "status_role": "Archival proposal navigation/separation only; no source or release approval."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/RIGHTS.md",
+      "source_public_bytes": 2071,
+      "source_public_sha256": "15414826f7257295e23059ee65e78d012b34825d66768b0e9f71ff2d0a935fb0",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/RIGHTS.md",
+        "bytes": 2071,
+        "sha256": "15414826f7257295e23059ee65e78d012b34825d66768b0e9f71ff2d0a935fb0"
+      },
+      "target": "docs/research/apadana-2026-12-03/RIGHTS.md",
+      "bytes": 2071,
+      "sha256": "15414826f7257295e23059ee65e78d012b34825d66768b0e9f71ff2d0a935fb0",
+      "decoded_bytes": 2071,
+      "decoded_sha256": "15414826f7257295e23059ee65e78d012b34825d66768b0e9f71ff2d0a935fb0",
+      "encoding": "authored_metadata_notice_UTF8",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Export proposal navigation/source notices only."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/boundary26-peer/COMMENTARY_DEPENDENCY_HOLDS.json.gz",
+      "source_public_bytes": 5690,
+      "source_public_sha256": "996c8e27d3e054207b3cab668df9e163dc563fec169f00c514f714adee60b688",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/COMMENTARY_DEPENDENCY_HOLDS.json",
+        "bytes": 49040,
+        "sha256": "714a37cffecf98cc80ac2f2f2a94802c9db27532790395cd14e53fbc700b7089"
+      },
+      "target": "docs/research/apadana-2026-12-03/boundary26-peer/COMMENTARY_DEPENDENCY_HOLDS.json.gz",
+      "bytes": 5690,
+      "sha256": "996c8e27d3e054207b3cab668df9e163dc563fec169f00c514f714adee60b688",
+      "decoded_bytes": 49040,
+      "decoded_sha256": "714a37cffecf98cc80ac2f2f2a94802c9db27532790395cd14e53fbc700b7089",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/boundary26-peer/COMPARISON_AND_COLOPHONS.json.gz",
+      "source_public_bytes": 6052,
+      "source_public_sha256": "ebc55484d5372f13bb987d6bc756c93b9bb29519f69ff51d993add4334b6c10a",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/COMPARISON_AND_COLOPHONS.json",
+        "bytes": 46062,
+        "sha256": "b8c282f2727a70c24a5026a1065106c756cd4fcdfdd1f7ab8f7003f4c540131b"
+      },
+      "target": "docs/research/apadana-2026-12-03/boundary26-peer/COMPARISON_AND_COLOPHONS.json.gz",
+      "bytes": 6052,
+      "sha256": "ebc55484d5372f13bb987d6bc756c93b9bb29519f69ff51d993add4334b6c10a",
+      "decoded_bytes": 46062,
+      "decoded_sha256": "b8c282f2727a70c24a5026a1065106c756cd4fcdfdd1f7ab8f7003f4c540131b",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/boundary26-peer/DECLARATIVE_COHORT_PROPOSAL.json.gz",
+      "source_public_bytes": 6219,
+      "source_public_sha256": "b0c2d4545fe41757efedce531f2497d0e3a93abe66c98fb8fa746f0cb4d33807",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/DECLARATIVE_COHORT_PROPOSAL.json",
+        "bytes": 71721,
+        "sha256": "98699a4a9486f2e6267fb5e9d9d2b3bc9152ea8b6a8b3c0492b49b9ec5cbd807"
+      },
+      "target": "docs/research/apadana-2026-12-03/boundary26-peer/DECLARATIVE_COHORT_PROPOSAL.json.gz",
+      "bytes": 6219,
+      "sha256": "b0c2d4545fe41757efedce531f2497d0e3a93abe66c98fb8fa746f0cb4d33807",
+      "decoded_bytes": 71721,
+      "decoded_sha256": "98699a4a9486f2e6267fb5e9d9d2b3bc9152ea8b6a8b3c0492b49b9ec5cbd807",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/boundary26-peer/INDEPENDENT_REVIEW.json.gz",
+      "source_public_bytes": 2130,
+      "source_public_sha256": "d68ef293c5784e1a07287842cc3389e505b4bcbe3dfd548dd6f0c1e03a9b514a",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/INDEPENDENT_REVIEW.json",
+        "bytes": 5439,
+        "sha256": "7aa04ada3e6665d676bf7c4fbbd552d8f6071458c7ea4ad1798c8e4cd3a2604e"
+      },
+      "target": "docs/research/apadana-2026-12-03/boundary26-peer/INDEPENDENT_REVIEW.json.gz",
+      "bytes": 2130,
+      "sha256": "d68ef293c5784e1a07287842cc3389e505b4bcbe3dfd548dd6f0c1e03a9b514a",
+      "decoded_bytes": 5439,
+      "decoded_sha256": "7aa04ada3e6665d676bf7c4fbbd552d8f6071458c7ea4ad1798c8e4cd3a2604e",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/boundary26-peer/PLAN.json.gz",
+      "source_public_bytes": 3703,
+      "source_public_sha256": "a6ace5e0268d81246abb8b79bcf51e2f62d80733408ae35a9cdcd24a362af91b",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/PLAN.json",
+        "bytes": 8296,
+        "sha256": "b852e2e4c67b07bcef08cc0d057bcc284a822b106695391426a9fa9859d5b385"
+      },
+      "target": "docs/research/apadana-2026-12-03/boundary26-peer/PLAN.json.gz",
+      "bytes": 3703,
+      "sha256": "a6ace5e0268d81246abb8b79bcf51e2f62d80733408ae35a9cdcd24a362af91b",
+      "decoded_bytes": 8296,
+      "decoded_sha256": "b852e2e4c67b07bcef08cc0d057bcc284a822b106695391426a9fa9859d5b385",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/boundary26-peer/REVIEW.md",
+      "source_public_bytes": 4113,
+      "source_public_sha256": "aa2ccdf204bfc86f6d036bbfc7ebf581b09abd33d0611b09016c0daf4a65d739",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-whole-boundary-independent-v1/REVIEW.md",
+        "bytes": 4113,
+        "sha256": "aa2ccdf204bfc86f6d036bbfc7ebf581b09abd33d0611b09016c0daf4a65d739"
+      },
+      "target": "docs/research/apadana-2026-12-03/boundary26-peer/REVIEW.md",
+      "bytes": 4113,
+      "sha256": "aa2ccdf204bfc86f6d036bbfc7ebf581b09abd33d0611b09016c0daf4a65d739",
+      "decoded_bytes": 4113,
+      "decoded_sha256": "aa2ccdf204bfc86f6d036bbfc7ebf581b09abd33d0611b09016c0daf4a65d739",
+      "encoding": "byte_exact_UTF8_Markdown",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/PIPELINE_SOURCE_PARITY.json.gz",
+      "source_public_bytes": 644,
+      "source_public_sha256": "e05957be1c5d9ba4772e32dae9d53b8ea0298e42d98a33b99999f00973438d23",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization/v1/PIPELINE_SOURCE_PARITY.json",
+        "bytes": 1283,
+        "sha256": "c62acf30d3a8d89fd06a7c883eb057c07b85c02b930271f517da5c9c27f4a60a"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/PIPELINE_SOURCE_PARITY.json.gz",
+      "bytes": 644,
+      "sha256": "e05957be1c5d9ba4772e32dae9d53b8ea0298e42d98a33b99999f00973438d23",
+      "decoded_bytes": 1283,
+      "decoded_sha256": "c62acf30d3a8d89fd06a7c883eb057c07b85c02b930271f517da5c9c27f4a60a",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/PROVENANCE_HOLDS_COMPATIBILITY.json.gz",
+      "source_public_bytes": 5310,
+      "source_public_sha256": "1c15668df30b71d7842b37408989499e44e56bcd29eaa1da46c89f2d69609d3c",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization/v1/PROVENANCE_HOLDS_COMPATIBILITY.json",
+        "bytes": 16145,
+        "sha256": "c7f32d011f001aa98eeb8c3f4950290f52d379e587b09b712e69912176462b1e"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/PROVENANCE_HOLDS_COMPATIBILITY.json.gz",
+      "bytes": 5310,
+      "sha256": "1c15668df30b71d7842b37408989499e44e56bcd29eaa1da46c89f2d69609d3c",
+      "decoded_bytes": 16145,
+      "decoded_sha256": "c7f32d011f001aa98eeb8c3f4950290f52d379e587b09b712e69912176462b1e",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/PUBLIC_PRIVATE_SEPARATION_CHECK.json.gz",
+      "source_public_bytes": 262,
+      "source_public_sha256": "4fa07c7c328ecf09bf934cb47ff5da754cfdf7bd8de245ce852f74045a9bb3a4",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization/v1/PUBLIC_PRIVATE_SEPARATION_CHECK.json",
+        "bytes": 395,
+        "sha256": "0695915a3e17a22041acea1c7178ad5ce9c1fa61c2ad26e2418b687446db4ade"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/PUBLIC_PRIVATE_SEPARATION_CHECK.json.gz",
+      "bytes": 262,
+      "sha256": "4fa07c7c328ecf09bf934cb47ff5da754cfdf7bd8de245ce852f74045a9bb3a4",
+      "decoded_bytes": 395,
+      "decoded_sha256": "0695915a3e17a22041acea1c7178ad5ce9c1fa61c2ad26e2418b687446db4ade",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/derived/public/NORMALIZED_EXPECTATIONS.json.gz",
+      "source_public_bytes": 40332,
+      "source_public_sha256": "5ac87a4fcdf533a1a6007efb44cae5f19ae39064ad451891a159e727880b1715",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization/v1/derived/public/NORMALIZED_EXPECTATIONS.json",
+        "bytes": 258965,
+        "sha256": "49442038fbc0a7a6925768b53310af52ded52f131d27dc9d3c4cc5e67a105da9"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/derived/public/NORMALIZED_EXPECTATIONS.json.gz",
+      "bytes": 40332,
+      "sha256": "5ac87a4fcdf533a1a6007efb44cae5f19ae39064ad451891a159e727880b1715",
+      "decoded_bytes": 258965,
+      "decoded_sha256": "49442038fbc0a7a6925768b53310af52ded52f131d27dc9d3c4cc5e67a105da9",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/derived/public/ORIGINAL_XML_REPLAY.json.gz",
+      "source_public_bytes": 373,
+      "source_public_sha256": "7688211fc3bf56fc3d407d1c095739f9a466e498d27929d5d5e5f61d4570ba36",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization/v1/derived/public/ORIGINAL_XML_REPLAY.json",
+        "bytes": 531,
+        "sha256": "fd11cd7978c39eb10721bc4ded3beb60fb5f24a5cfd87482e00cbdf14955509b"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/derived/public/ORIGINAL_XML_REPLAY.json.gz",
+      "bytes": 373,
+      "sha256": "7688211fc3bf56fc3d407d1c095739f9a466e498d27929d5d5e5f61d4570ba36",
+      "decoded_bytes": 531,
+      "decoded_sha256": "fd11cd7978c39eb10721bc4ded3beb60fb5f24a5cfd87482e00cbdf14955509b",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/peer/INDEPENDENT_REVIEW.json.gz",
+      "source_public_bytes": 3620,
+      "source_public_sha256": "ede1ce9b7a85176080a481ae09778baec457d340ac49214c8ff93d82a4269aec",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization-independent/v1/INDEPENDENT_REVIEW.json",
+        "bytes": 8921,
+        "sha256": "4d1a5056933bc6ca670d58ed424a9d798b8ca19b8889464a4b21882960ddb118"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/peer/INDEPENDENT_REVIEW.json.gz",
+      "bytes": 3620,
+      "sha256": "ede1ce9b7a85176080a481ae09778baec457d340ac49214c8ff93d82a4269aec",
+      "decoded_bytes": 8921,
+      "decoded_sha256": "4d1a5056933bc6ca670d58ed424a9d798b8ca19b8889464a4b21882960ddb118",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/public/INPUT_CONTRACT.json.gz",
+      "source_public_bytes": 15561,
+      "source_public_sha256": "da8bc502df137d97164770905ecfb336e13e8a2c4bf94bef3aa1bfc9a6bd32ff",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization/v1/public/INPUT_CONTRACT.json",
+        "bytes": 72875,
+        "sha256": "fbc33ab788aeb6149ed9e6f6c9509a393da3abb2b91552d7329c722b78b54c4e"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/public/INPUT_CONTRACT.json.gz",
+      "bytes": 15561,
+      "sha256": "da8bc502df137d97164770905ecfb336e13e8a2c4bf94bef3aa1bfc9a6bd32ff",
+      "decoded_bytes": 72875,
+      "decoded_sha256": "fbc33ab788aeb6149ed9e6f6c9509a393da3abb2b91552d7329c722b78b54c4e",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-seven431439/public/RAW_SOURCE_REVIEW.json.gz",
+      "source_public_bytes": 1383,
+      "source_public_sha256": "f43b28e1655633f9a4098fc2c740f6b269c3f6bfb8619d4d7bc869955ee81e12",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/next-source-normalization/v1/public/RAW_SOURCE_REVIEW.json",
+        "bytes": 3030,
+        "sha256": "ac357636a883ab37ecc373639aa76aab10a8015ff2209e592dacdd82f621a676"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-seven431439/public/RAW_SOURCE_REVIEW.json.gz",
+      "bytes": 1383,
+      "sha256": "f43b28e1655633f9a4098fc2c740f6b269c3f6bfb8619d4d7bc869955ee81e12",
+      "decoded_bytes": 3030,
+      "decoded_sha256": "ac357636a883ab37ecc373639aa76aab10a8015ff2209e592dacdd82f621a676",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/PIPELINE_SOURCE_PARITY.json.gz",
+      "source_public_bytes": 789,
+      "source_public_sha256": "1f4c2cd40f14a3b20342eee9720558d3c01a230758e2334cdde4676e36271fc0",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/PIPELINE_SOURCE_PARITY.json",
+        "bytes": 1502,
+        "sha256": "60fa660792adbb353b705d6765e059953fdf2711f109b0a0e513b38e9053c5f8"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/PIPELINE_SOURCE_PARITY.json.gz",
+      "bytes": 789,
+      "sha256": "1f4c2cd40f14a3b20342eee9720558d3c01a230758e2334cdde4676e36271fc0",
+      "decoded_bytes": 1502,
+      "decoded_sha256": "60fa660792adbb353b705d6765e059953fdf2711f109b0a0e513b38e9053c5f8",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/PROVENANCE_HOLDS_COMPATIBILITY.json.gz",
+      "source_public_bytes": 4572,
+      "source_public_sha256": "b0632576fa09baf7ddbcf2269641617ee66323a965137278062f9180a9782d66",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/PROVENANCE_HOLDS_COMPATIBILITY.json",
+        "bytes": 15557,
+        "sha256": "f86708bf96b9da1ef46cfcf4e352fc9a138a2a80dc646561df02c223e622ca32"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/PROVENANCE_HOLDS_COMPATIBILITY.json.gz",
+      "bytes": 4572,
+      "sha256": "b0632576fa09baf7ddbcf2269641617ee66323a965137278062f9180a9782d66",
+      "decoded_bytes": 15557,
+      "decoded_sha256": "f86708bf96b9da1ef46cfcf4e352fc9a138a2a80dc646561df02c223e622ca32",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/PUBLIC_PRIVATE_SEPARATION_CHECK.json.gz",
+      "source_public_bytes": 261,
+      "source_public_sha256": "7a577732c2e56e77969a39531b7a40e1ff2c418ec283782640479c2d39fe27cc",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/PUBLIC_PRIVATE_SEPARATION_CHECK.json",
+        "bytes": 418,
+        "sha256": "a4a241bb6f491d2a1af7c1f3efe8df8c7af5128bf5d3f3e1b8a9dfb41e2ced08"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/PUBLIC_PRIVATE_SEPARATION_CHECK.json.gz",
+      "bytes": 261,
+      "sha256": "7a577732c2e56e77969a39531b7a40e1ff2c418ec283782640479c2d39fe27cc",
+      "decoded_bytes": 418,
+      "decoded_sha256": "a4a241bb6f491d2a1af7c1f3efe8df8c7af5128bf5d3f3e1b8a9dfb41e2ced08",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/derived/public/NORMALIZED_EXPECTATIONS.json.gz",
+      "source_public_bytes": 51437,
+      "source_public_sha256": "7079b17a11e183bf5ba1d6fe0a077868b277a2b519a40dfe340ef0e0f75c7e4b",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/derived/public/NORMALIZED_EXPECTATIONS.json",
+        "bytes": 326222,
+        "sha256": "3429f05268d55decba6b5b751aac4ef673544175fb291aa9628bd9217fcd6905"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/derived/public/NORMALIZED_EXPECTATIONS.json.gz",
+      "bytes": 51437,
+      "sha256": "7079b17a11e183bf5ba1d6fe0a077868b277a2b519a40dfe340ef0e0f75c7e4b",
+      "decoded_bytes": 326222,
+      "decoded_sha256": "3429f05268d55decba6b5b751aac4ef673544175fb291aa9628bd9217fcd6905",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/derived/public/ORIGINAL_XML_REPLAY.json.gz",
+      "source_public_bytes": 373,
+      "source_public_sha256": "2aacbb304083a94e43e70d10d5e36ea240c4377d939931981213fcf4377635b3",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/derived/public/ORIGINAL_XML_REPLAY.json",
+        "bytes": 531,
+        "sha256": "0b90a89530e46588e114782aa3647e9651bda515168928d64f19ff80c61dc1af"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/derived/public/ORIGINAL_XML_REPLAY.json.gz",
+      "bytes": 373,
+      "sha256": "2aacbb304083a94e43e70d10d5e36ea240c4377d939931981213fcf4377635b3",
+      "decoded_bytes": 531,
+      "decoded_sha256": "0b90a89530e46588e114782aa3647e9651bda515168928d64f19ff80c61dc1af",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/derived/public/PROPOSED_PROFILE_VALUES.json.gz",
+      "source_public_bytes": 3651,
+      "source_public_sha256": "129a2f97e27142e0d838c95ba7688d26ad19a82c3fb8bec668a203e08a78289a",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/derived/public/PROPOSED_PROFILE_VALUES.json",
+        "bytes": 17032,
+        "sha256": "c1278ddaa792a999454673d9533fb684e05dd8f3742e83cd56ba1bf5a9aabecc"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/derived/public/PROPOSED_PROFILE_VALUES.json.gz",
+      "bytes": 3651,
+      "sha256": "129a2f97e27142e0d838c95ba7688d26ad19a82c3fb8bec668a203e08a78289a",
+      "decoded_bytes": 17032,
+      "decoded_sha256": "c1278ddaa792a999454673d9533fb684e05dd8f3742e83cd56ba1bf5a9aabecc",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/peer/INDEPENDENT_REVIEW.json.gz",
+      "source_public_bytes": 2787,
+      "source_public_sha256": "d1f989ff25aaed5c0c161c0ac3a5e0f32a9e595e05372c496a786c3ee3e9b3fe",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-independent-v1/INDEPENDENT_REVIEW.json",
+        "bytes": 6404,
+        "sha256": "c6a3f4b6566edfd338532ccf4c969bcd0fa88f62890508f8a0e24d722753aaa2"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/peer/INDEPENDENT_REVIEW.json.gz",
+      "bytes": 2787,
+      "sha256": "d1f989ff25aaed5c0c161c0ac3a5e0f32a9e595e05372c496a786c3ee3e9b3fe",
+      "decoded_bytes": 6404,
+      "decoded_sha256": "c6a3f4b6566edfd338532ccf4c969bcd0fa88f62890508f8a0e24d722753aaa2",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/peer/PUBLIC_DOMAINS_ADDENDUM.json.gz",
+      "source_public_bytes": 314,
+      "source_public_sha256": "555fb3300b15a941656ada5b5865d803388d00ef68ad6b7a59bbbae53dcda762",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-independent-v1/PUBLIC_DOMAINS_ADDENDUM.json",
+        "bytes": 485,
+        "sha256": "4502015292c113414d44e8217cec999e0bc2e5b28104b309e257c8c215ff4d8c"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/peer/PUBLIC_DOMAINS_ADDENDUM.json.gz",
+      "bytes": 314,
+      "sha256": "555fb3300b15a941656ada5b5865d803388d00ef68ad6b7a59bbbae53dcda762",
+      "decoded_bytes": 485,
+      "decoded_sha256": "4502015292c113414d44e8217cec999e0bc2e5b28104b309e257c8c215ff4d8c",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/peer/REMAINING_OBJECTS_ADDENDUM.json.gz",
+      "source_public_bytes": 263,
+      "source_public_sha256": "e301edd0c2e1834d04655a771af16620c2116b30860c21252dec8065943308bc",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-independent-v1/REMAINING_OBJECTS_ADDENDUM.json",
+        "bytes": 378,
+        "sha256": "de415d651add94a032216c32caa86f90a382524417393e166fd59154957567b6"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/peer/REMAINING_OBJECTS_ADDENDUM.json.gz",
+      "bytes": 263,
+      "sha256": "e301edd0c2e1834d04655a771af16620c2116b30860c21252dec8065943308bc",
+      "decoded_bytes": 378,
+      "decoded_sha256": "de415d651add94a032216c32caa86f90a382524417393e166fd59154957567b6",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/public/INPUT_CONTRACT.json.gz",
+      "source_public_bytes": 31828,
+      "source_public_sha256": "73ae6e21d71f55f7c6e7fc8b7f88ea6c3c4db5174a3c7bdcfe02cef5dc155236",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/public/INPUT_CONTRACT.json",
+        "bytes": 226169,
+        "sha256": "263394603502a22eaa45a9bf0dbd8a72e28942c7a45c79ed48bdc600cbd107a5"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/public/INPUT_CONTRACT.json.gz",
+      "bytes": 31828,
+      "sha256": "73ae6e21d71f55f7c6e7fc8b7f88ea6c3c4db5174a3c7bdcfe02cef5dc155236",
+      "decoded_bytes": 226169,
+      "decoded_sha256": "263394603502a22eaa45a9bf0dbd8a72e28942c7a45c79ed48bdc600cbd107a5",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/prepared-ten471480/public/RAW_SOURCE_REVIEW.json.gz",
+      "source_public_bytes": 5344,
+      "source_public_sha256": "6fedd6f0ae8a98d350ca8cf78e9f7722309f1cfcc6647e976b7469623f0a0f7f",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future471480-normalization-v1/public/RAW_SOURCE_REVIEW.json",
+        "bytes": 18723,
+        "sha256": "60491deee8fe3967daf4bc83d202596f9635652554e94be0e7b539741160ad51"
+      },
+      "target": "docs/research/apadana-2026-12-03/prepared-ten471480/public/RAW_SOURCE_REVIEW.json.gz",
+      "bytes": 5344,
+      "sha256": "6fedd6f0ae8a98d350ca8cf78e9f7722309f1cfcc6647e976b7469623f0a0f7f",
+      "decoded_bytes": 18723,
+      "decoded_sha256": "60491deee8fe3967daf4bc83d202596f9635652554e94be0e7b539741160ad51",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads481500/BOUNDARY_HOLDS.json.gz",
+      "source_public_bytes": 2311,
+      "source_public_sha256": "f5b63af671ac8f5a958ce1178ebdc42073543427eb55b4b8a2171704246f46fa",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future481500-scout-v1/BOUNDARY_HOLDS.json",
+        "bytes": 9228,
+        "sha256": "d3ca285a32aa30ca0b4d50a447e30fcd0cbd46551443a4f499277d35679a1c52"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads481500/BOUNDARY_HOLDS.json.gz",
+      "bytes": 2311,
+      "sha256": "f5b63af671ac8f5a958ce1178ebdc42073543427eb55b4b8a2171704246f46fa",
+      "decoded_bytes": 9228,
+      "decoded_sha256": "d3ca285a32aa30ca0b4d50a447e30fcd0cbd46551443a4f499277d35679a1c52",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads481500/FINAL_SEPARATION_AND_PRESERVATION.json.gz",
+      "source_public_bytes": 865,
+      "source_public_sha256": "8075b824b1e86dddbd5dddb961c3b47074000cd26b64c5589a7d3397d94c5ed9",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future481500-scout-v1/FINAL_SEPARATION_AND_PRESERVATION.json",
+        "bytes": 2857,
+        "sha256": "49b19917fb6ad4c7128f7916eff9096bf1d1568c23f8ccc8b41ed02de80ff11e"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads481500/FINAL_SEPARATION_AND_PRESERVATION.json.gz",
+      "bytes": 865,
+      "sha256": "8075b824b1e86dddbd5dddb961c3b47074000cd26b64c5589a7d3397d94c5ed9",
+      "decoded_bytes": 2857,
+      "decoded_sha256": "49b19917fb6ad4c7128f7916eff9096bf1d1568c23f8ccc8b41ed02de80ff11e",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads481500/FINDINGS.md",
+      "source_public_bytes": 8730,
+      "source_public_sha256": "99c59a4359b024f079105f92181f80bf5581dda4467b8368f1843fa756156b58",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future481500-scout-v1/FINDINGS.md",
+        "bytes": 8730,
+        "sha256": "99c59a4359b024f079105f92181f80bf5581dda4467b8368f1843fa756156b58"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads481500/FINDINGS.md",
+      "bytes": 8730,
+      "sha256": "99c59a4359b024f079105f92181f80bf5581dda4467b8368f1843fa756156b58",
+      "decoded_bytes": 8730,
+      "decoded_sha256": "99c59a4359b024f079105f92181f80bf5581dda4467b8368f1843fa756156b58",
+      "encoding": "byte_exact_UTF8_Markdown",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads481500/LEADS_AND_HOLDS.json.gz",
+      "source_public_bytes": 6232,
+      "source_public_sha256": "893aadf8287f60028252226566d89098e14c6984ab4abcf10c0e15046e95a023",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future481500-scout-v1/LEADS_AND_HOLDS.json",
+        "bytes": 36841,
+        "sha256": "8273e2bef9cf7277ea4176d59403414cf162f203708ad7e0d62ca3456b85ad1f"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads481500/LEADS_AND_HOLDS.json.gz",
+      "bytes": 6232,
+      "sha256": "893aadf8287f60028252226566d89098e14c6984ab4abcf10c0e15046e95a023",
+      "decoded_bytes": 36841,
+      "decoded_sha256": "8273e2bef9cf7277ea4176d59403414cf162f203708ad7e0d62ca3456b85ad1f",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads481500/RIGHTS_EVIDENCE.json.gz",
+      "source_public_bytes": 1019,
+      "source_public_sha256": "204819918185c4b0f92f84d15f03c9ea65ad1cb14bbb197d6b570c381f19397e",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future481500-scout-v1/RIGHTS_EVIDENCE.json",
+        "bytes": 2265,
+        "sha256": "b1f4062c525209dd069304a85a90875acf081f0dee14b14e70e8cee495126116"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads481500/RIGHTS_EVIDENCE.json.gz",
+      "bytes": 1019,
+      "sha256": "204819918185c4b0f92f84d15f03c9ea65ad1cb14bbb197d6b570c381f19397e",
+      "decoded_bytes": 2265,
+      "decoded_sha256": "b1f4062c525209dd069304a85a90875acf081f0dee14b14e70e8cee495126116",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads481500/SCOUT.json.gz",
+      "source_public_bytes": 122826,
+      "source_public_sha256": "009097a12b613c4d8a92dea28d3a2c3e10732180267773550057bc1727dc093c",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future481500-scout-v1/SCOUT.json",
+        "bytes": 1023187,
+        "sha256": "102fb710ed586779c0fee3a9541bc458c09a6fabe5269f2aceeeba2056c1fa57"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads481500/SCOUT.json.gz",
+      "bytes": 122826,
+      "sha256": "009097a12b613c4d8a92dea28d3a2c3e10732180267773550057bc1727dc093c",
+      "decoded_bytes": 1023187,
+      "decoded_sha256": "102fb710ed586779c0fee3a9541bc458c09a6fabe5269f2aceeeba2056c1fa57",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads481500/SOURCE_FLAGS.json.gz",
+      "source_public_bytes": 3404,
+      "source_public_sha256": "cc9d38d86e759ed88abd12469ef1144c86d829407a57ed0197720d2a684d4ac0",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future481500-scout-v1/SOURCE_FLAGS.json",
+        "bytes": 35677,
+        "sha256": "f2e956ae9f6fc38d6cd3e547c45cc101194f63ee8b793661b257751c68879cc5"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads481500/SOURCE_FLAGS.json.gz",
+      "bytes": 3404,
+      "sha256": "cc9d38d86e759ed88abd12469ef1144c86d829407a57ed0197720d2a684d4ac0",
+      "decoded_bytes": 35677,
+      "decoded_sha256": "f2e956ae9f6fc38d6cd3e547c45cc101194f63ee8b793661b257751c68879cc5",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads501520/BOUNDARY_HOLDS.json.gz",
+      "source_public_bytes": 9083,
+      "source_public_sha256": "bc1fb7790e0fb84c5364a793e8c68fc3e45d386bbfa63fbb97246f9b95c26bba",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future501520-scout-v1/BOUNDARY_HOLDS.json",
+        "bytes": 34369,
+        "sha256": "c72711f7ba225c8d5d6b5143f724bb2811d4b3140a530094d55a89d569179238"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads501520/BOUNDARY_HOLDS.json.gz",
+      "bytes": 9083,
+      "sha256": "bc1fb7790e0fb84c5364a793e8c68fc3e45d386bbfa63fbb97246f9b95c26bba",
+      "decoded_bytes": 34369,
+      "decoded_sha256": "c72711f7ba225c8d5d6b5143f724bb2811d4b3140a530094d55a89d569179238",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads501520/FINAL_PUBLIC_SEPARATION.json.gz",
+      "source_public_bytes": 166,
+      "source_public_sha256": "fb504b62804417b5d41bf90d253aff09d20b8f07c25b7666bf187089db475489",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future501520-scout-v1/FINAL_PUBLIC_SEPARATION.json",
+        "bytes": 204,
+        "sha256": "8c8d3827912fb211af023ec18f6573de6ccdac784ee6cccb5a691986051922f0"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads501520/FINAL_PUBLIC_SEPARATION.json.gz",
+      "bytes": 166,
+      "sha256": "fb504b62804417b5d41bf90d253aff09d20b8f07c25b7666bf187089db475489",
+      "decoded_bytes": 204,
+      "decoded_sha256": "8c8d3827912fb211af023ec18f6573de6ccdac784ee6cccb5a691986051922f0",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads501520/FINDINGS.md",
+      "source_public_bytes": 5727,
+      "source_public_sha256": "6a5c995b94d0399ac5513ff4b2e960f2390f9b696e181f60a706a97b0aaba47a",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future501520-scout-v1/FINDINGS.md",
+        "bytes": 5727,
+        "sha256": "6a5c995b94d0399ac5513ff4b2e960f2390f9b696e181f60a706a97b0aaba47a"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads501520/FINDINGS.md",
+      "bytes": 5727,
+      "sha256": "6a5c995b94d0399ac5513ff4b2e960f2390f9b696e181f60a706a97b0aaba47a",
+      "decoded_bytes": 5727,
+      "decoded_sha256": "6a5c995b94d0399ac5513ff4b2e960f2390f9b696e181f60a706a97b0aaba47a",
+      "encoding": "byte_exact_UTF8_Markdown",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads501520/LEADS_AND_HOLDS.json.gz",
+      "source_public_bytes": 4495,
+      "source_public_sha256": "40e2ec43258e854d2a87e07cab185903ba1b61e9c1177279e2bd7100bc48f0d1",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future501520-scout-v1/LEADS_AND_HOLDS.json",
+        "bytes": 16842,
+        "sha256": "4c5c348a10181e3764e096e1477b466a87c980054e02aa9ba6942b26986f762d"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads501520/LEADS_AND_HOLDS.json.gz",
+      "bytes": 4495,
+      "sha256": "40e2ec43258e854d2a87e07cab185903ba1b61e9c1177279e2bd7100bc48f0d1",
+      "decoded_bytes": 16842,
+      "decoded_sha256": "4c5c348a10181e3764e096e1477b466a87c980054e02aa9ba6942b26986f762d",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads501520/RIGHTS_EVIDENCE.json.gz",
+      "source_public_bytes": 1233,
+      "source_public_sha256": "ef13d05bf29550c03789e5cb9438b9c176f15a263d0e01ab16c64e5af943ebff",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future501520-scout-v1/RIGHTS_EVIDENCE.json",
+        "bytes": 2769,
+        "sha256": "9da30ba29630e4bcc0a20e6286a195965ced749e573c2e9ca8021869c79e2053"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads501520/RIGHTS_EVIDENCE.json.gz",
+      "bytes": 1233,
+      "sha256": "ef13d05bf29550c03789e5cb9438b9c176f15a263d0e01ab16c64e5af943ebff",
+      "decoded_bytes": 2769,
+      "decoded_sha256": "9da30ba29630e4bcc0a20e6286a195965ced749e573c2e9ca8021869c79e2053",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads501520/SCOUT.json.gz",
+      "source_public_bytes": 114594,
+      "source_public_sha256": "55497f13ca1b2b73dc666634b59ae6085fe5a2ccdebeb0c3628f42499e1475fd",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future501520-scout-v1/SCOUT.json",
+        "bytes": 819721,
+        "sha256": "20cbdd08babbbca0045b175b65d46e3ecc524cb69ada31c2395f9f70a4a8f869"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads501520/SCOUT.json.gz",
+      "bytes": 114594,
+      "sha256": "55497f13ca1b2b73dc666634b59ae6085fe5a2ccdebeb0c3628f42499e1475fd",
+      "decoded_bytes": 819721,
+      "decoded_sha256": "20cbdd08babbbca0045b175b65d46e3ecc524cb69ada31c2395f9f70a4a8f869",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/raw-leads501520/SOURCE_FLAGS.json.gz",
+      "source_public_bytes": 3235,
+      "source_public_sha256": "259b1cb50aba621af98b468fbe3db84f0a4e33b1b7c12ffd330f3af6eb5822e8",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/future501520-scout-v1/SOURCE_FLAGS.json",
+        "bytes": 22682,
+        "sha256": "63c380cb064f530575d5300e2736038684973df1ea70915e2142f8f1b4ea165e"
+      },
+      "target": "docs/research/apadana-2026-12-03/raw-leads501520/SOURCE_FLAGS.json.gz",
+      "bytes": 3235,
+      "sha256": "259b1cb50aba621af98b468fbe3db84f0a4e33b1b7c12ffd330f3af6eb5822e8",
+      "decoded_bytes": 22682,
+      "decoded_sha256": "63c380cb064f530575d5300e2736038684973df1ea70915e2142f8f1b4ea165e",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/ALL_STORED_UNIT_SCREEN.json.gz",
+      "source_public_bytes": 81037,
+      "source_public_sha256": "cdd08a16291224b4330617b125a89bd233472782b7adb9dfbb8e6300b527b9a1",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/ALL_STORED_UNIT_SCREEN.json",
+        "bytes": 533762,
+        "sha256": "d108f3d416151386a9df382256dabbf1b6679ca0c2609e1c3e72fd855097a9fd"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/ALL_STORED_UNIT_SCREEN.json.gz",
+      "bytes": 81037,
+      "sha256": "cdd08a16291224b4330617b125a89bd233472782b7adb9dfbb8e6300b527b9a1",
+      "decoded_bytes": 533762,
+      "decoded_sha256": "d108f3d416151386a9df382256dabbf1b6679ca0c2609e1c3e72fd855097a9fd",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/ARCHITECTURE_ASSESSMENT.json.gz",
+      "source_public_bytes": 2079,
+      "source_public_sha256": "5bf8992e9e42813b103e1146df6a16aff813487100a66c996ff16e8c20f3e01f",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/ARCHITECTURE_ASSESSMENT.json",
+        "bytes": 4273,
+        "sha256": "c8aa579582dbe08944b8ffe0cfe64da4004d76eb8887fcae2ccfa2b23a9c9ad7"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/ARCHITECTURE_ASSESSMENT.json.gz",
+      "bytes": 2079,
+      "sha256": "5bf8992e9e42813b103e1146df6a16aff813487100a66c996ff16e8c20f3e01f",
+      "decoded_bytes": 4273,
+      "decoded_sha256": "c8aa579582dbe08944b8ffe0cfe64da4004d76eb8887fcae2ccfa2b23a9c9ad7",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/CANDIDATE_BOUNDARIES.json.gz",
+      "source_public_bytes": 2615,
+      "source_public_sha256": "caafce2d6d4a41f8537d6a9ec5b9a4f449a7bc7eca69d052ba306449d5eb4012",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/CANDIDATE_BOUNDARIES.json",
+        "bytes": 10067,
+        "sha256": "4d664403244acafd1b2285d57a7416530116804cc4446dfaf89c174f8f67c3e2"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/CANDIDATE_BOUNDARIES.json.gz",
+      "bytes": 2615,
+      "sha256": "caafce2d6d4a41f8537d6a9ec5b9a4f449a7bc7eca69d052ba306449d5eb4012",
+      "decoded_bytes": 10067,
+      "decoded_sha256": "4d664403244acafd1b2285d57a7416530116804cc4446dfaf89c174f8f67c3e2",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/COMPLETE_SCREEN_RECONCILIATION.json.gz",
+      "source_public_bytes": 8901,
+      "source_public_sha256": "8ccbace09de5372e45a365dedb48b0a00514c532433fb28023279e4440fd37f9",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/COMPLETE_SCREEN_RECONCILIATION.json",
+        "bytes": 158635,
+        "sha256": "5960288966f4f583433fd84ff8a35c767174374f21e50b46a65f21fe014872cb"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/COMPLETE_SCREEN_RECONCILIATION.json.gz",
+      "bytes": 8901,
+      "sha256": "8ccbace09de5372e45a365dedb48b0a00514c532433fb28023279e4440fd37f9",
+      "decoded_bytes": 158635,
+      "decoded_sha256": "5960288966f4f583433fd84ff8a35c767174374f21e50b46a65f21fe014872cb",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/CONFIG.json.gz",
+      "source_public_bytes": 910,
+      "source_public_sha256": "728c51be991c7fb6e81e02500a4bc176a129fcc4128681c88bafab27c909c4e6",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/CONFIG.json",
+        "bytes": 1607,
+        "sha256": "e58cb6467f7fc5f123e2a6a574b2f012fef26cc2981e516a521a5755d5cfa621"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/CONFIG.json.gz",
+      "bytes": 910,
+      "sha256": "728c51be991c7fb6e81e02500a4bc176a129fcc4128681c88bafab27c909c4e6",
+      "decoded_bytes": 1607,
+      "decoded_sha256": "e58cb6467f7fc5f123e2a6a574b2f012fef26cc2981e516a521a5755d5cfa621",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json.gz",
+      "source_public_bytes": 3859,
+      "source_public_sha256": "806784ebe8fba2f0152c5adfc3462d36914fb0e00c970e0f5cb78e149a0189bf",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json",
+        "bytes": 37311,
+        "sha256": "3fd50f63682eb33f1845fe9cb5a9620f0e27aeabb05a801629ca55077bae8b15"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json.gz",
+      "bytes": 3859,
+      "sha256": "806784ebe8fba2f0152c5adfc3462d36914fb0e00c970e0f5cb78e149a0189bf",
+      "decoded_bytes": 37311,
+      "decoded_sha256": "3fd50f63682eb33f1845fe9cb5a9620f0e27aeabb05a801629ca55077bae8b15",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/FINDINGS.md",
+      "source_public_bytes": 4081,
+      "source_public_sha256": "ba59b8ea70fa3b6a22a1d5e4005c1a68b547e89e697997ca9b17a6de03c6e05c",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/FINDINGS.md",
+        "bytes": 4081,
+        "sha256": "ba59b8ea70fa3b6a22a1d5e4005c1a68b547e89e697997ca9b17a6de03c6e05c"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/FINDINGS.md",
+      "bytes": 4081,
+      "sha256": "ba59b8ea70fa3b6a22a1d5e4005c1a68b547e89e697997ca9b17a6de03c6e05c",
+      "decoded_bytes": 4081,
+      "decoded_sha256": "ba59b8ea70fa3b6a22a1d5e4005c1a68b547e89e697997ca9b17a6de03c6e05c",
+      "encoding": "byte_exact_UTF8_Markdown",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/NOTE1130_EXISTING_SIDECAR_RECONCILIATION.json.gz",
+      "source_public_bytes": 2689,
+      "source_public_sha256": "f6d70c8893b8ef0113427404cab5fb00ae49a5fd3ddfdd5ffcee73f2a4c1e6bd",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/NOTE1130_EXISTING_SIDECAR_RECONCILIATION.json",
+        "bytes": 7202,
+        "sha256": "a9e48e5274b22054f60482ac851376b896e51bc4c6eb9e76ade5b6b932fc4ab8"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/NOTE1130_EXISTING_SIDECAR_RECONCILIATION.json.gz",
+      "bytes": 2689,
+      "sha256": "f6d70c8893b8ef0113427404cab5fb00ae49a5fd3ddfdd5ffcee73f2a4c1e6bd",
+      "decoded_bytes": 7202,
+      "decoded_sha256": "a9e48e5274b22054f60482ac851376b896e51bc4c6eb9e76ade5b6b932fc4ab8",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book36/UNIVERSE_AND_SOURCE_MEMBERSHIP.json.gz",
+      "source_public_bytes": 2015,
+      "source_public_sha256": "5a228e5b3161b0a22acfb49dc5d95a9dba410bde281b12becd5d5d27160fd6ef",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/UNIVERSE_AND_SOURCE_MEMBERSHIP.json",
+        "bytes": 18498,
+        "sha256": "c17bb6603485cba0270ff082677c8558cd32c3431ab23efa78df3c86a5ceddcc"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book36/UNIVERSE_AND_SOURCE_MEMBERSHIP.json.gz",
+      "bytes": 2015,
+      "sha256": "5a228e5b3161b0a22acfb49dc5d95a9dba410bde281b12becd5d5d27160fd6ef",
+      "decoded_bytes": 18498,
+      "decoded_sha256": "c17bb6603485cba0270ff082677c8558cd32c3431ab23efa78df3c86a5ceddcc",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/ALL_STORED_UNIT_SCREEN.json.gz",
+      "source_public_bytes": 37627,
+      "source_public_sha256": "bb1f2bddf43fc10675f2d3a1ecf396ea9d17eacdc600be4716eba8bf859f78c8",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/ALL_STORED_UNIT_SCREEN.json",
+        "bytes": 256920,
+        "sha256": "dfa25e694ddc5519c4f14a07489eed71aab16f2bfbbd38fc7cf0bb1606dd13f2"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/ALL_STORED_UNIT_SCREEN.json.gz",
+      "bytes": 37627,
+      "sha256": "bb1f2bddf43fc10675f2d3a1ecf396ea9d17eacdc600be4716eba8bf859f78c8",
+      "decoded_bytes": 256920,
+      "decoded_sha256": "dfa25e694ddc5519c4f14a07489eed71aab16f2bfbbd38fc7cf0bb1606dd13f2",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/ARCHITECTURE_ASSESSMENT.json.gz",
+      "source_public_bytes": 1871,
+      "source_public_sha256": "8cb66fdb787ba3d51ec3ff81fc9a6d579f68ac92bf5e0a0d39e02c602f537f4f",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/ARCHITECTURE_ASSESSMENT.json",
+        "bytes": 3999,
+        "sha256": "1d2162271a71e54500a2f6bd171c14194ee7f661943eb9d496de79241718d7d0"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/ARCHITECTURE_ASSESSMENT.json.gz",
+      "bytes": 1871,
+      "sha256": "8cb66fdb787ba3d51ec3ff81fc9a6d579f68ac92bf5e0a0d39e02c602f537f4f",
+      "decoded_bytes": 3999,
+      "decoded_sha256": "1d2162271a71e54500a2f6bd171c14194ee7f661943eb9d496de79241718d7d0",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/CANDIDATE_BOUNDARIES.json.gz",
+      "source_public_bytes": 17770,
+      "source_public_sha256": "4ba3c46a5324383c627554d723aa21ff3fb92b30d17aecedc0959b60be7f3617",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/CANDIDATE_BOUNDARIES.json",
+        "bytes": 113235,
+        "sha256": "755c7ab8a39dac9aa146c955d1ba1aa3e0e31ae50e42f3530b151f979eaa7f38"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/CANDIDATE_BOUNDARIES.json.gz",
+      "bytes": 17770,
+      "sha256": "4ba3c46a5324383c627554d723aa21ff3fb92b30d17aecedc0959b60be7f3617",
+      "decoded_bytes": 113235,
+      "decoded_sha256": "755c7ab8a39dac9aa146c955d1ba1aa3e0e31ae50e42f3530b151f979eaa7f38",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/COMPLETE_SCREEN_RECONCILIATION.json.gz",
+      "source_public_bytes": 4479,
+      "source_public_sha256": "d53cf368d4a766fe46d19c00ea425902ea8768fb25cd7b952232777fdcc43066",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/COMPLETE_SCREEN_RECONCILIATION.json",
+        "bytes": 69810,
+        "sha256": "8087f601f6efa4a652e4b3b786fa2cd611cccc66623ecc06c556d1bbd2029af4"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/COMPLETE_SCREEN_RECONCILIATION.json.gz",
+      "bytes": 4479,
+      "sha256": "d53cf368d4a766fe46d19c00ea425902ea8768fb25cd7b952232777fdcc43066",
+      "decoded_bytes": 69810,
+      "decoded_sha256": "8087f601f6efa4a652e4b3b786fa2cd611cccc66623ecc06c556d1bbd2029af4",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/CONFIG.json.gz",
+      "source_public_bytes": 603,
+      "source_public_sha256": "4d9bd23cb2b9346bc1447e5dbcd4dfb5a2849dc553accab5361191d930408dd6",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/CONFIG.json",
+        "bytes": 974,
+        "sha256": "8fbb2cab4d6a5e644c3dc6e1b1c493ec9af361651afea275f6197d8865f7586e"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/CONFIG.json.gz",
+      "bytes": 603,
+      "sha256": "4d9bd23cb2b9346bc1447e5dbcd4dfb5a2849dc553accab5361191d930408dd6",
+      "decoded_bytes": 974,
+      "decoded_sha256": "8fbb2cab4d6a5e644c3dc6e1b1c493ec9af361651afea275f6197d8865f7586e",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json.gz",
+      "source_public_bytes": 3301,
+      "source_public_sha256": "4537e0b0373806b7ea5948fe335077cd20d54976692377e38a28c079d4e784b0",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json",
+        "bytes": 28110,
+        "sha256": "aab97f423faaca95186c0799b3f4eb2494b2d20523ff7eca1456fac41208b3f8"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json.gz",
+      "bytes": 3301,
+      "sha256": "4537e0b0373806b7ea5948fe335077cd20d54976692377e38a28c079d4e784b0",
+      "decoded_bytes": 28110,
+      "decoded_sha256": "aab97f423faaca95186c0799b3f4eb2494b2d20523ff7eca1456fac41208b3f8",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/FINDINGS.md",
+      "source_public_bytes": 3818,
+      "source_public_sha256": "aab8e68d72e583ca3d863bd839612bb49fed7e853162b98d35b9b8e94a383122",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/FINDINGS.md",
+        "bytes": 3818,
+        "sha256": "aab8e68d72e583ca3d863bd839612bb49fed7e853162b98d35b9b8e94a383122"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/FINDINGS.md",
+      "bytes": 3818,
+      "sha256": "aab8e68d72e583ca3d863bd839612bb49fed7e853162b98d35b9b8e94a383122",
+      "decoded_bytes": 3818,
+      "decoded_sha256": "aab8e68d72e583ca3d863bd839612bb49fed7e853162b98d35b9b8e94a383122",
+      "encoding": "byte_exact_UTF8_Markdown",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    },
+    {
+      "source_public_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/structural-book37/UNIVERSE_AND_SOURCE_MEMBERSHIP.json.gz",
+      "source_public_bytes": 2015,
+      "source_public_sha256": "5a228e5b3161b0a22acfb49dc5d95a9dba410bde281b12becd5d5d27160fd6ef",
+      "original_research_source_descriptor": {
+        "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/UNIVERSE_AND_SOURCE_MEMBERSHIP.json",
+        "bytes": 18498,
+        "sha256": "c17bb6603485cba0270ff082677c8558cd32c3431ab23efa78df3c86a5ceddcc"
+      },
+      "target": "docs/research/apadana-2026-12-03/structural-book37/UNIVERSE_AND_SOURCE_MEMBERSHIP.json.gz",
+      "bytes": 2015,
+      "sha256": "5a228e5b3161b0a22acfb49dc5d95a9dba410bde281b12becd5d5d27160fd6ef",
+      "decoded_bytes": 18498,
+      "decoded_sha256": "c17bb6603485cba0270ff082677c8558cd32c3431ab23efa78df3c86a5ceddcc",
+      "encoding": "gzip_original_UTF8_JSON_bytes_mtime0_no_filename",
+      "copy_policy": "Exact whole public report; original compressed and decompressed bytes unchanged.",
+      "status_role": "Existing source research metadata only; original status fields preserved."
+    }
+  ],
+  "payload_files_excluding_this_manifest": 60,
+  "payload_bytes_excluding_this_manifest": 669853,
+  "scope_approval": "Inherited exact source/normalization GO and raw/source-cut/HOLD scopes only. No activation, namespace, API/runtime, installed/browser, CI/dev or completion approval.",
+  "whole_reports_omitted_not_internally_modified": 4,
+  "publication_git_project_test_parser_network_actions": false
+}

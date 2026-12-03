@@ -1,0 +1,58 @@
+{
+  "schema": "public-only-apadana-export-whole-report-exclusions-v2",
+  "original_frozen_public_manifest_sha256": "1a7e0c760098d1ab2f4865b35bb0c9ed56fa4d4524d90a05a65865b54e688a1f",
+  "original_frozen_public_manifest_bytes": 64189,
+  "whole_report_exclusions": [
+    {
+      "original_public_relative_path": "prepared-seven431439/derived/public/NORMALIZATION_BINDINGS.json.gz",
+      "bytes": 8692,
+      "sha256": "dbd7cbefa4c1e8f6734cebb774f1c13e027f472f13dbbae5b2c1882d35cafe7b",
+      "decoded_bytes": 62922,
+      "decoded_sha256": "6d042d71ece7f7fa554a444e5b95e494672aa56032255e9b517ae45e5b98f82d",
+      "private_locator_field_count": 21,
+      "reason": "Entire original report omitted because it contains explicit private-witness locator values. No internal edits or substituted hashes."
+    },
+    {
+      "original_public_relative_path": "prepared-seven431439/REPRODUCTION.json.gz",
+      "bytes": 888,
+      "sha256": "a957bbda0f8f654956ac8b212c1567b7893901b584b15abc09c9e8d8534f52c7",
+      "decoded_bytes": 2064,
+      "decoded_sha256": "c3decd6c27dc21a308978cb189ece5824db2a1fd1ca4c7e8459fc88d67f705e4",
+      "private_locator_field_count": 1,
+      "reason": "Entire original report omitted because it contains explicit private-witness locator values. No internal edits or substituted hashes."
+    },
+    {
+      "original_public_relative_path": "prepared-ten471480/derived/public/NORMALIZATION_BINDINGS.json.gz",
+      "bytes": 18620,
+      "sha256": "f2d18860f6b8ef03f2f91399c14ab71f9a5cffa1744541e36398b23cbaff8d2a",
+      "decoded_bytes": 126165,
+      "decoded_sha256": "2fc46b4f8df8102fbcaa246128a295db3a12c7c1c08c4f62ddbfd2971caa7a32",
+      "private_locator_field_count": 30,
+      "reason": "Entire original report omitted because it contains explicit private-witness locator values. No internal edits or substituted hashes."
+    },
+    {
+      "original_public_relative_path": "prepared-ten471480/REPRODUCTION.json.gz",
+      "bytes": 3149,
+      "sha256": "d956a2c001599fd02401f5dde26805dfb8d947edd0e578ba84e68e0f6ae6a377",
+      "decoded_bytes": 8749,
+      "decoded_sha256": "82cff3a568dcb6c117743c454db1867c94879eca0573a529c916858f8f912a4a",
+      "private_locator_field_count": 2,
+      "reason": "Entire original report omitted because it contains explicit private-witness locator values. No internal edits or substituted hashes."
+    }
+  ],
+  "replaced_export_control_documents": [
+    "INDEX.md",
+    "EXPORT_EXCLUSIONS.json",
+    "LEAK_CHECK.json",
+    "EXPORT_MANIFEST.json"
+  ],
+  "unchanged_source_research": "Original public/private research, original frozen export and seals remain untouched.",
+  "other_nonselected_categories": [
+    "English bodies and notes",
+    "Raw cached publisher sources",
+    "Private inverse witnesses",
+    "Full XML/corpus",
+    "Scripts/logs/screens/environment/account/user data"
+  ],
+  "no_publication_or_project_change": true
+}

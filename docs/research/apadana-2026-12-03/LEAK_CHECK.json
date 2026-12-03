@@ -1,0 +1,22 @@
+{
+  "schema": "public-only-apadana-export-preflight-v2",
+  "scope": "Public frozen reports only; no raw source, private witness, study store or credential store was opened.",
+  "whole_reports_omitted": 4,
+  "private_locator_fields_removed_by_whole_report_omission": 54,
+  "remaining_explicit_private_witness_path_hits": 0,
+  "credential_token_privatekey_JWT_email_or_credentialURL_hits": 0,
+  "payload_named_strings_only_Pali_heading_or_pinned_metadata_explanation": true,
+  "before_generated_manifest_scan": {
+    "files_scanned": 59,
+    "string_values_scanned": 34794,
+    "metadata_only_payload_named_strings": 615
+  },
+  "inherited_original_leak_check_descriptor": {
+    "public_source_path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/apadana-research-export-proposal-v1/PUBLIC/docs/research/apadana-2026-12-03/LEAK_CHECK.json",
+    "bytes": 1564,
+    "sha256": "f13c5337180321e4840dbb3381746d14c525b15709b304bd8bd44bc3062a36ef",
+    "scope": "Earlier author comparison covered57rawpoems/17normalizations/628unique note strings/1118body owners/15097eight-word source shingles. Not rerun here."
+  },
+  "limitations": "Public-only schema/string and pattern inspection is bounded; it does not establish live-source availability, new rights, semantic collation, runtime behavior or arbitrary-secret absence.",
+  "no_original_export_research_or_repository_change": true
+}
