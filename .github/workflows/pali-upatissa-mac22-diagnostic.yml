@@ -1,0 +1,75 @@
+name: Pali Upatissa bounded Mac22 diagnostic
+on:
+  push:
+    branches: [diagnostic/pali-upatissa-bounds-dec3]
+permissions:
+  contents: read
+jobs:
+  focused:
+    name: Bounded Upatissa / native Mac22
+    runs-on: macos-26
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact component and native host
+        timeout-minutes: 2
+        run: |
+          node --input-type=module <<'SOURCE'
+          import assert from 'node:assert/strict';
+          import {execFileSync} from 'node:child_process';
+          import {readFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          const git=(...args)=>execFileSync('git',args,{encoding:'utf8',timeout:5000}).trim();
+          assert.equal(git('rev-parse','HEAD^'),'d35cd9cc85da3b3b1128145d9a237700b27bfe5c');
+          assert.deepEqual(git('diff','--name-only','2236887de325a9e8947ad3d7f1154aae3b0d6b57','HEAD').split('\n'),['.github/workflows/pali-upatissa-mac22-diagnostic.yml','tests/upatissa-partial.test.mjs']);
+          assert.equal(git('status','--porcelain=v1'),'');
+          for(const [path,pin] of [['tests/upatissa-partial.test.mjs','6ca6661365eb841dcadcebc6d6de9a96534bfb980451edd3a51086148981218a'],['tests/helpers/bounded-python.mjs','2b9bf7a6f7dab87fd18fb3e2fe6e33ffbce931cd68a2eb1b1827cdc16e315334'],['tests/bounded-python.test.mjs','f4505a8e3544abb3bfe31296d0d899283de7f2e7ec25840276691d2ce2807470']])assert.equal(createHash('sha256').update(readFileSync(path)).digest('hex'),pin);
+          assert.equal(process.platform,'darwin');assert.equal(process.arch,'arm64');assert.equal(process.versions.node,'22.23.5');
+          const macos=execFileSync('sw_vers',['-productVersion'],{encoding:'utf8',timeout:5000}).trim();assert.equal(macos.split('.')[0],'26');
+          for(const key of ['PALI_UPATISSA_SOURCE_ROOT','PALI_VINAYA_PARTIALS_SOURCE_DIR'])assert.equal(process.env[key],undefined,'Synthetic diagnostic does not activate optional source fixtures');
+          console.log('UPATISSA_NATIVE_HOST',JSON.stringify({platform:process.platform,arch:process.arch,node:process.version,macos}));
+          SOURCE
+      - name: Install existing locked dependencies
+        timeout-minutes: 2
+        run: npm ci --no-audit --no-fund
+      - name: Run unchanged controls and bounded Upatissa consumer
+        timeout-minutes: 3
+        run: |
+          set -o pipefail
+          node --test --test-reporter=tap tests/bounded-python.test.mjs tests/upatissa-partial.test.mjs | tee "$RUNNER_TEMP/upatissa-diag.tap"
+      - name: Verify exact focused inventory and real Python stages
+        timeout-minutes: 1
+        run: |
+          node --input-type=module <<'RESULT'
+          import assert from 'node:assert/strict';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          const tap=readFileSync(process.env.RUNNER_TEMP+'/upatissa-diag.tap','utf8');
+          for(const [field,n]of [['tests',13],['suites',0],['pass',12],['fail',0],['cancelled',0],['skipped',1],['todo',0]])assert.match(tap,new RegExp('^# '+field+' '+n+'$','m'));
+          assert.match(tap,/^ok \d+ - Upatissa build reserves exact owner\/path\/author\/rights\/version and rejects raw, root, Pali, extracted-text or notice drift$/m);
+          assert.match(tap,/optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins # SKIP/m);
+          for(const marker of ['[python-fixture:Upatissa build:version] start','timeout_ms=10000','[python-fixture:Upatissa build:version] end status=0','[python-fixture:Upatissa build] start','timeout_ms=120000','[python-fixture:Upatissa build] end status=0'])assert.ok(tap.includes(marker),marker);
+          assert.match(tap,/interpreter=python3? version=Python 3\.12\./);
+          const result={status:'PASS_NATIVE_FOCUSED_ONLY',head:process.env.GITHUB_SHA,tests:13,pass:12,skip:1,full_inventory_or_release_approval:false,limits:'Existing synchronous direct-child helper; no new universal process-tree or wall-clock claim.'};
+          writeFileSync(process.env.RUNNER_TEMP+'/upatissa-diag.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
+          RESULT
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: upatissa-native-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/upatissa-diag.tap
+            ${{ runner.temp }}/upatissa-diag.json
+          if-no-files-found: warn
+          retention-days: 7
