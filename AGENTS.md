@@ -46,32 +46,68 @@ for physical-device, human screen-reader and signed-in-host checks. Browser
 downloads/PWA and account sync remain unsupported. Local Git preparation success
 is not a complete monthly upstream-refresh result.
 
-### Explicit standard Intel host for Mac Node 20
+### Explicit standard ARM host for Mac Node 20
 
-The logical `Node 20 / macos-latest` check now selects the standard
-`macos-26-intel` host. Its one-minute native assertion requires Darwin, x64,
-Node20, machine architecture x86_64 and macOS26 before fixture setup. Check names
-remain logical matrix roles; use the actual host assertion and runner metadata
-for architecture evidence. Mac Node22 retains the current ARM macos-latest host
-and unchanged completion observer. Every original test command, assertion,
-359-file/2,123-case inventory, deadline, matrix exclusion, artifact identity and
-all75 required checks remain mandatory on the exact candidate.
+The logical `Node 20 / macos-latest` check selects the standard `macos-26`
+ARM host. Its one-minute native assertion requires Darwin, arm64, Node20,
+machine architecture arm64 and macOS26 before fixture setup. Check names are
+logical matrix roles; use the native assertion and actual runner metadata for
+host evidence. Mac Node22 retains its ARM macos-latest host and unchanged
+completion observer. Every original command, assertion, 359-file/2,123-case
+inventory, deadline, matrix exclusion and artifact identity remains mandatory.
+All75 required jobs must pass on the exact successor before dev advances.
 
-This deliberately changes Node20 from ARM3CPU/7GB to Intel4CPU/14GB. It neither
-verifies Node20ARM for this policy nor promises capacity or equivalent timings.
-Both earlier unassigned ARM20 cancellations remain failures, not successful tests.
-Only this reviewed hosting scope supersedes older host assumptions below.
-GitHub lists this as a standard runner, free for public repositories; no paid
-larger runner or billing change is used. [Official runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
-were checked on 2026-12-03; do not generalize this statement to private repositories.
+This changes the discarded Node20 Intel4CPU/14GB experiment to the standard
+ARM3CPU/7GB host. Earlier unassigned ARM attempts did not execute tests. The
+Intel diagnostic recorded thirteen nested timeouts and an incomplete inventory
+at its work cutoff. These observations do not establish CPU cause, capacity,
+equivalent timing or a guarantee about a future runner. The Intel policy remains
+only an authenticated historical source role. GitHub lists macos-26 as a
+standard runner, free for public repositories; no larger runner or billing
+change is used. [Official runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
+were checked on 2026-12-03; do not generalize to private repositories.
 
-The current QA predicate first inverts only the exact host selector and native
-assertion to the preserved pre-Intel5ef workflow, then applies the existing
-Mac22 inverse to311b and all historical predicates. The current named workflow
-pin denotes the new normalized bytes. Keep six literal selector vectors and
-all host scope/bound/assertion/placement/refusal controls; an old workflow is
-never a current fallback. Source review and local checks are not native or
-all75 release acceptance. Dev may advance only after genuine exact-candidate CI.
+The current inverse authenticates the whole ARM host plus Mac20 observer
+policy: normalized `22102030` restores the exact discarded d986 `7ee863a1`
+Intel host and Mac22-only observer workflow. The existing historical Intel
+inverse restores `5ef`, and the unchanged Mac22 inverse restores `311b` and
+all historical predicates. `CURRENT_SEVEN421429_WORKFLOW_SHA` remains a
+compatibility name for actual current normalized bytes. Predecessor pins have
+separate historical roles. Run old Intel and Mac22 refusal controls on the
+computed authenticated `7ee` inverse with the explicit predecessor-only
+contract. Require its positive to pass before its mutants. The current
+contract must reject stale workflows. Preserve all eight callback bodies,
+names and options; record actual coordinate movement in the fresh case audit.
+The six current ARM selector vectors and exact scope, placement, one-minute
+bound and native guard refusal controls test the actual ARM policy; the six
+Intel vectors test only the computed historical role. Source review, local
+checks and native all75 acceptance remain separate evidence.
+
+### Mac Node 20 full-test completion
+
+The explicit Node20 `elif` observes the unchanged public `npm test` command.
+It authenticates all 359 test files and requires the same independently pinned
+2,123-case/status trace (`bdafdf2d`), natural exit zero, both pipe closures and
+completion within 1,780 seconds, and verified absence of its newly owned npm
+process group. Cleanup stops at 1,788 seconds within the existing 1,800-second
+test step. This work cutoff is stricter than the old outer-only Mac20 limit;
+no original test, fixture, request or cleanup deadline is increased or waived.
+The Mac22 observer core, reference, outputs and required scope stay unchanged.
+
+Mac20 has its own required-leg labels, output directory and bounded console
+metadata; this policy adds no artifact-upload step. Its reference is
+the genuine prior Mac20 successful case-array artifact, not the raw log or a
+claim of current ARM acceptance. Do not relabel a diagnostic or an earlier
+cancelled run as a required successor pass. Source review and local checks do
+not approve native completion, all75, dev promotion or manual device/host use.
+
+The observer changes the Python parent, stdin, stdout/stderr pipes, owned
+session and bounded process probes. Signals remain limited to that newly
+owned process group; snapshots do not prove absence of escaped descendants or
+a JavaScript handle cause. Instrumentation can affect scheduling and timing.
+No root cause, performance comparison or universal deadline-enforcement claim
+follows. Keep actual elapsed times, missing closure and failure evidence.
+Every required job must pass on the exact successor before dev advances.
 
 ### Mac Node 22 full-test completion
 
@@ -82,9 +118,11 @@ reviewed 2,123-case/status trace, natural exit zero, both pipe closures within
 at 1,788 seconds with final-observation headroom inside the 1,800-second step.
 The work cutoff is stricter than the earlier external-only limit. The observer
 changes the parent/session/pipes; no performance cause or universal timing
-guarantee follows from the successful diagnostic. The Mac Node20 test command and limits, public test
-runner, Linux references and Windows partition/aggregation policies stay intact;
-the explicit Mac20 hosting scope above is separate from the Mac22 observer.
+guarantee follows from the successful diagnostic. The public `npm test` command
+and runner, the 30-minute test steps, 60-minute jobs, Linux references and
+Windows partition/aggregation policies stay intact. Mac20 now has the separate
+observer parenting and stricter work cutoff above; its execution context is
+not the former direct-shell launch. Mac22's observer core stays unchanged.
 
 The current workflow predicate must reject a missing or altered observer.
 Historical predicates and refusal loops run on the authenticated finite inverse;

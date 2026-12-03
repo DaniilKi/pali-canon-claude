@@ -133,7 +133,7 @@
     },
     "tests/ci-test-partitions.test.mjs": {
       "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-      "after_sha256": "ca6100d8ef4790f69ba4700fb44f6e5c66ce1d623e9ac7aa8a547456174bc019"
+      "after_sha256": "6be04373663db8c82764b75c6b660ee8bdeba538d599668d6255ce2383e02725"
     },
     "tests/current333-uri-bindings.test.mjs": {
       "before_sha256": "9c63b6bed7aa68d7407fb089f91488b31a670619ae38faaf91667c8f59e2cac1",
@@ -3560,7 +3560,7 @@
       },
       "tests/ci-test-partitions.test.mjs": {
         "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-        "after_sha256": "ca6100d8ef4790f69ba4700fb44f6e5c66ce1d623e9ac7aa8a547456174bc019",
+        "after_sha256": "6be04373663db8c82764b75c6b660ee8bdeba538d599668d6255ce2383e02725",
         "before": [
           {
             "name": "complete sorted discovery and finite additions reject omissions substitution and nonregular files",

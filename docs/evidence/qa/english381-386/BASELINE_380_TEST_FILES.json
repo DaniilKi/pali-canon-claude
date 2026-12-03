@@ -149,7 +149,7 @@
     },
     "tests/ci-test-partitions.test.mjs": {
       "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-      "after_sha256": "ca6100d8ef4790f69ba4700fb44f6e5c66ce1d623e9ac7aa8a547456174bc019"
+      "after_sha256": "6be04373663db8c82764b75c6b660ee8bdeba538d599668d6255ce2383e02725"
     },
     "tests/current333-uri-bindings.test.mjs": {
       "before_sha256": "9c63b6bed7aa68d7407fb089f91488b31a670619ae38faaf91667c8f59e2cac1",
@@ -525,7 +525,7 @@
     "tests/cbeta-khp-assessment.test.mjs": "032baceafe209d89d2da2edc4e07fe42b2d8e9fc99fb2d2b7a14dacc7e42023b",
     "tests/chatgpt-widget.test.mjs": "b8c20ff21c8d10f3ef9e95891298afa923997b3c949098f2b7476b85ddcd3246",
     "tests/check-ci-stages.test.mjs": "216f7e198e5272bb16a2d6b841ca1bc9674033e9a9bfc965d7a6403b3f9f58c0",
-    "tests/ci-test-partitions.test.mjs": "ca6100d8ef4790f69ba4700fb44f6e5c66ce1d623e9ac7aa8a547456174bc019",
+    "tests/ci-test-partitions.test.mjs": "6be04373663db8c82764b75c6b660ee8bdeba538d599668d6255ce2383e02725",
     "tests/citation-id-coverage.test.mjs": "ac30a105e79ae69f8f1cf867ee713929380b153812368333d93dc45886459123",
     "tests/citation-pagination.test.mjs": "bbdbbabf73edd4ffe4aedf592f6e504c476811b652c1559129bae5454b6b4443",
     "tests/citation-range-validation.test.mjs": "65db48e84f79515b8764df6ed063fc849a6b271fecee8ef19e061117750e336d",
@@ -811,6 +811,6 @@
   },
   "case_inventory": {
     "path": "docs/evidence/qa/english381-386/CASE_SOURCE_REVIEW.json",
-    "sha256": "a49904d7eb33cd2ccfffb61db1977dac8b5e96a887178d4dbbb358d6ad981bb9"
+    "sha256": "8365e1c82e1ebf6b0e4ad0c94d3e93eed441791bce463c1d6ef0ebfbba6521c0"
   }
 }
