@@ -8,7 +8,7 @@ permissions:
   contents: read
 env:
   CI_TEST_BASELINE_INDEX: docs/evidence/qa/english381-386/BASELINE_380_TEST_FILES.json
-  CI_TEST_BASELINE_SHA: 8cac96ea9486d713b8310d0d2f94952181a0789fb6cd5bec07a7c77918363363
+  CI_TEST_BASELINE_SHA: 90b7f15f6fc0509f9e932c9ce806076cf1b987576eadf895dc379e960397bbc6
 jobs:
   hosted-memory:
     name: Hosted memory budget
@@ -2266,7 +2266,7 @@ jobs:
           if-no-files-found: warn
   check:
     name: Node ${{ matrix.node }} / ${{ matrix.os }}
-    runs-on: ${{ matrix.os }}
+    runs-on: ${{ matrix.os == 'macos-latest' && matrix.node == 20 && 'macos-26-intel' || matrix.os }}
     timeout-minutes: 60
     strategy:
       fail-fast: false
@@ -2293,6 +2293,15 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
           cache: npm
+      - name: Verify explicit Mac20 Intel host
+        if: matrix.os == 'macos-latest' && matrix.node == 20
+        timeout-minutes: 1
+        run: |
+          node -e 'const a = require("node:assert/strict"); a.equal(process.platform, "darwin"); a.equal(process.arch, "x64"); a.equal(Number(process.versions.node.split(".")[0]), 20); console.log("MAC20_INTEL_HOST", JSON.stringify({platform: process.platform, arch: process.arch, node: process.versions.node}));'
+          test "$(uname -m)" = x86_64
+          pali_mac20_version=$(sw_vers -productVersion)
+          test "${pali_mac20_version%%.*}" = 26
+          printf 'mac20-product-version %s\n' "$pali_mac20_version"
       - name: Set explicit Python for fixture validation
         uses: actions/setup-python@v5
         with:

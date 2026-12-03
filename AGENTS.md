@@ -46,6 +46,33 @@ for physical-device, human screen-reader and signed-in-host checks. Browser
 downloads/PWA and account sync remain unsupported. Local Git preparation success
 is not a complete monthly upstream-refresh result.
 
+### Explicit standard Intel host for Mac Node 20
+
+The logical `Node 20 / macos-latest` check now selects the standard
+`macos-26-intel` host. Its one-minute native assertion requires Darwin, x64,
+Node20, machine architecture x86_64 and macOS26 before fixture setup. Check names
+remain logical matrix roles; use the actual host assertion and runner metadata
+for architecture evidence. Mac Node22 retains the current ARM macos-latest host
+and unchanged completion observer. Every original test command, assertion,
+359-file/2,123-case inventory, deadline, matrix exclusion, artifact identity and
+all75 required checks remain mandatory on the exact candidate.
+
+This deliberately changes Node20 from ARM3CPU/7GB to Intel4CPU/14GB. It neither
+verifies Node20ARM for this policy nor promises capacity or equivalent timings.
+Both earlier unassigned ARM20 cancellations remain failures, not successful tests.
+Only this reviewed hosting scope supersedes older host assumptions below.
+GitHub lists this as a standard runner, free for public repositories; no paid
+larger runner or billing change is used. [Official runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
+were checked on 2026-12-03; do not generalize this statement to private repositories.
+
+The current QA predicate first inverts only the exact host selector and native
+assertion to the preserved pre-Intel5ef workflow, then applies the existing
+Mac22 inverse to311b and all historical predicates. The current named workflow
+pin denotes the new normalized bytes. Keep six literal selector vectors and
+all host scope/bound/assertion/placement/refusal controls; an old workflow is
+never a current fallback. Source review and local checks are not native or
+all75 release acceptance. Dev may advance only after genuine exact-candidate CI.
+
 ### Mac Node 22 full-test completion
 
 The existing Mac Node 22 CI step observes the unchanged public `npm test`
@@ -55,8 +82,9 @@ reviewed 2,123-case/status trace, natural exit zero, both pipe closures within
 at 1,788 seconds with final-observation headroom inside the 1,800-second step.
 The work cutoff is stricter than the earlier external-only limit. The observer
 changes the parent/session/pipes; no performance cause or universal timing
-guarantee follows from the successful diagnostic. Mac Node 20, the public test
-runner, Linux references and Windows partition/aggregation policies stay intact.
+guarantee follows from the successful diagnostic. The Mac Node20 test command and limits, public test
+runner, Linux references and Windows partition/aggregation policies stay intact;
+the explicit Mac20 hosting scope above is separate from the Mac22 observer.
 
 The current workflow predicate must reject a missing or altered observer.
 Historical predicates and refusal loops run on the authenticated finite inverse;
