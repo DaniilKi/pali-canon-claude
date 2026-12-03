@@ -1,10 +1,22 @@
-# Pali Canon for Claude
+# Pāli Library
 
-**The Theravāda Buddhist scriptures, word for word, with exact citations: for Claude and the age of AI.**
+**An open-source reader and reference engine for the Pāli Canon and related Theravāda texts.**
 
-Pali Canon for Claude gives Claude the complete Pāli Tipiṭaka, the scripture of Theravāda Buddhism. With it, Claude can read the actual text, quote it accurately, cite it precisely, and show published English translations side by side. It runs on your own computer and the Pāli text works without internet.
+Find a passage by name or citation, study the Pāli, and explore credited translations, traditional commentaries, and later works. The browser reader runs without an AI account. Claude and other compatible clients can connect to the same reference engine through MCP.
 
-> Version 2.1.0 · Free and open source (MIT) · An independent community project, not affiliated with Anthropic or any Buddhist publisher.
+- **Reader:** [Run the development reader locally](https://github.com/DaniilKi/pali-canon-claude/blob/dev/pali-reliability/docs/web-app.md#run-it). The reader is on the development branch; a hosted reader is planned, not live. Browser and AI integrations do not yet expose identical features.
+- **Languages and scripts:** [Guides in other languages](docs/i18n/README.md) include Sinhala, Thai, Burmese, Khmer, Lao, Vietnamese, Chinese, and Spanish. These are draft guides awaiting native review. Switching Pāli scripts is transliteration, not translation.
+- **AI tools:** [Install the MCP integration](#install). The project began as *Pali Canon for Claude*; the repository and package identifiers are unchanged.
+
+### How the reader accesses texts
+
+- **Bundled:** The server includes the VRI Pāli texts and selected Pāli commentaries and later works. Run the server locally to read these without internet.
+- **On demand:** When you select a supported translation, the server loads that credited edition over the internet. The translation text is not included in the install.
+- **Link only:** For some works, the catalogue points to the publisher’s site. A saved passage is a bookmark, not an offline copy.
+
+The software is MIT-licensed; texts retain their own terms. We respect [SuttaCentral’s request not to scrape or use its material for generative AI datasets](https://suttacentral.net/licensing?lang=en). See [third-party terms](THIRD_PARTY.md).
+
+> Published package: v2.1.0. Independent project, not affiliated with Anthropic or any Buddhist publisher.
 
 ---
 
@@ -31,7 +43,7 @@ Pali Canon for Claude gives Claude the complete Pāli Tipiṭaka, the scripture 
 
 Theravāda Buddhism is the living tradition of Sri Lanka, Myanmar, Thailand, Cambodia and Laos, with well over 100 million followers worldwide. Its scripture, the **Pāli Canon** (*Tipiṭaka*, "three baskets"), is one of the largest scriptures of any religion: about 2.8 million words of Pāli.
 
-**Our mission** is to bring the rigour of traditional and academic Buddhist scholarship together with the best openly available Pāli and Theravāda resources, in one modern tool built for AI. We started with Claude. The same tool now also works in Codex, Gemini CLI and code editors, with ChatGPT and a hosted web version next. All the while we are building a **proven, verifiable repository of knowledge**: every passage comes from a named source and every claim can be checked.
+**Our mission** is to make Pāli and Theravāda study resources easier to find, read, and verify. The standalone reader is one way in; Claude, Codex, Gemini CLI, and compatible editors are others. Exact references, credited sources, and edition differences belong to the shared library, not to any one app or model.
 
 When this project started, we found **no Theravāda tool in Claude's connector directory**. Meanwhile, AI models answering questions about the Buddha's teaching often:
 
@@ -42,9 +54,9 @@ When this project started, we found **no Theravāda tool in Claude's connector d
 
 ## What it does
 
-Once installed, you can ask Claude things like:
+With the optional MCP integration installed, you can ask a compatible AI client things like:
 
-| Ask Claude… | What happens |
+| Example question | What the connector can provide |
 |---|---|
 | "Read me the Satipaṭṭhāna Sutta, MN 10, with a translation." | Claude retrieves the exact Pāli and Ṭhānissaro Bhikkhu's English, and cites the paragraph and the PTS page. |
 | "What is on page S v 420 of the PTS edition?" | Claude finds the text that starts on that page (the Buddha's first discourse, SN 56.11). |
@@ -271,7 +283,7 @@ You do not need Pāli letters. Type the way your keyboard lets you, and every an
 - The commentaries (Aṭṭhakathā) and sub-commentaries (Ṭīkā) are not included yet.
 - Other scripts are transliterated by this server from the Roman edition, not taken from printed script editions. Lao and Lanna have not yet been checked against a printed edition or by native readers.
 - Translations and the dictionary need internet; the Pāli does not.
-- It runs on your own computer. A hosted version for Claude on the web and phone is built but not online yet.
+- The development reader runs on your own computer. A hosted browser reader and remote MCP remain separate release steps.
 
 ## Roadmap
 
