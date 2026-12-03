@@ -1,0 +1,182 @@
+{
+  "schema": "library-access-runtime-preservation-v1",
+  "baseline_commit": "f1e5c8114680fabe9083bde41d57c34730fd6bcd",
+  "changed_paths": [
+    "server/web/reader.css",
+    "server/web/reader.js"
+  ],
+  "all27_datafiles_unchanged": true,
+  "all3_MCP_bundles_unchanged": true,
+  "files": [
+    {
+      "path": "server/THIRD_PARTY_LICENSES.txt",
+      "sha256": "378d7454a776c1ef18accaa55f817cfb429ef713a8ec75e68ad83affb70ba015",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/anandajoti.json",
+      "sha256": "7ff6df1b2d91418aef2ceacca43dc652cbf1d8363b70fccfb4106e23fd0af669",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/apadana.json",
+      "sha256": "8cf5b7ca6476c90c813e47d3eafdf77a4837ae878ba1153288e71e4a6f2aa171",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/bmc.json",
+      "sha256": "01f68a8a0c4aa1a9c21f7743c5172beccd3cce9133037830f8ee7836c4810a63",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/canon.json.gz.part-0001",
+      "sha256": "526ba969d0fc3ce62fde7d11764313de43b91a2f71375d602cd647a43b601632",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/canon.json.gz.part-0002",
+      "sha256": "7b84f3d0e9d22582da1a06c838566bc6654f75ec260039c7aaf05a35176d325a",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/canon.json.gz.parts.json",
+      "sha256": "3635c4e7e4082e6816e4fa8670d478004a76aa8a2613f6c6e1fe51f0c6a7ed23",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/commentary.json.gz.part-0001",
+      "sha256": "581fb24ed95f5ba4a30f7ca02be4dced03f81315f34d3aa6e8a8601a97f2d946",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/commentary.json.gz.part-0002",
+      "sha256": "40d18b97cd9859a80eced012436e84cecad1654a78a33a98b7e3ed8f9700bf98",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/commentary.json.gz.part-0003",
+      "sha256": "905cc7de1186d860c0fd4902c11610cf38d2c3d05fe47ce987b3f22b7d68f06b",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/commentary.json.gz.parts.json",
+      "sha256": "763a8001662cb9666e549074959a023367fa56822e7293beebd45312846a7156",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/dhamma_lists.json",
+      "sha256": "6e14b77fd25d8b524da9ce9a3405220c3fbc9286c82d2096d8f0ca7cdd56b33c",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/dpd.json.gz.part-0001",
+      "sha256": "7f6790cfaca70ad2d5d9dc829420b491288a23d666b3a5ba2f9e0046cc165081",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/dpd.json.gz.part-0002",
+      "sha256": "25e831647c47c1f97b6d325cf285f2ec761ba1b2ee64f516d3c036c5b2b5af12",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/dpd.json.gz.parts.json",
+      "sha256": "5c530a5afef657ceac06a484bfea0e6ecc725c18a38a0f7e3bc687b6028b5854",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/dppn.json",
+      "sha256": "e3d1bb4af928e8cda64bfd92fe2254569043ee97d9d124583b48eca0201cf959",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/glossary.json.gz",
+      "sha256": "a47a735d7a376882609cd6cb56804403adbf10c21e136c36a4c277e09d746d64",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/parallels.json.gz",
+      "sha256": "63ad4a09e39030403d14c75f8edbc94fe1426a4d26cb26cd7bf7ded41b4a1111",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/postcanonical.json.gz.part-0001",
+      "sha256": "3b21aeb1467103dda9b7bdff1a8a06b134df11454003a623ae617d6c452efbd9",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/postcanonical.json.gz.part-0002",
+      "sha256": "7943baafd6927bdedd408058f75f5a28c7934dddef660932355692976c297147",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/postcanonical.json.gz.part-0003",
+      "sha256": "a67a0f4c851845de4d519f86f4f5aaae8a86ade22a4a0e7559160b8056073d2e",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/postcanonical.json.gz.part-0004",
+      "sha256": "13b966525a2d9b312c79c368ba43cfa9cda545124f5692097966aaf0c0d6c82b",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/postcanonical.json.gz.parts.json",
+      "sha256": "310a3db600ad23af025d6f62cfe6f37d56a7fb48f0cda7eaa55a7035bf2e0080",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/reviewed-ati-sections.json",
+      "sha256": "91fde828f07be060a616127e0920b41935a25e180757418036b145a9cfc5214a",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/reviewed-partial-pages.json",
+      "sha256": "55495a36fb429de09b3c7c07bae68da87cd76115df7342647babeeba31afbd76",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/source-notes.json",
+      "sha256": "1cf2b14b514180ae5fffafdf44c2c19bd4c0e5a70ee0f02f0c4585ca3fc7493e",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/topics.json",
+      "sha256": "b1d022643419d6b122138999eb6813db615654cb625a827ea64c256e74facbfb",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/data/translations.json",
+      "sha256": "5d97eaf26bd0bdd09fc08c5569da542d50a3096785142848ad3d9b73ab0748e6",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/http-worker.cjs",
+      "sha256": "47da9fb9f33936663bbe08e541389ce1b6ca7492e5fc9bad7532db03502729df",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/http.cjs",
+      "sha256": "4db62feb0d993a404423663bf3b9fecd79942240cfb7e5ebbdd679d3621c1d97",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/index.cjs",
+      "sha256": "7ad6b80af5498bbf9560ad05ad0ab36061d3310e880bb4dac85ee9ad971d6edd",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/web/index.html",
+      "sha256": "084bdf021db7d6229b5f8948b5ce5758cb112f0faf5fbffe2e9dadf8fa9ed0f9",
+      "matches_accepted_commit": true
+    },
+    {
+      "path": "server/web/reader.css",
+      "sha256": "4280dcad19fa9fced73f27b9e307024db4e193a3abae31ce0746dd8ff25d979e",
+      "matches_accepted_commit": false
+    },
+    {
+      "path": "server/web/reader.js",
+      "sha256": "1b392acbd4006b537ba342712eaf300169993b6eedc9ec2b21f94a9dfc68be6f",
+      "matches_accepted_commit": false
+    }
+  ]
+}

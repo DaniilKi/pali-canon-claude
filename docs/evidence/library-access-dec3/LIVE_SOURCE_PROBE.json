@@ -1,0 +1,8 @@
+{
+  "schema": "library-access-real-online-source-probe-v1",
+  "actual_upstream_call": true,
+  "selected_translation": "ati:/tipitaka/mn/mn.010.than",
+  "success": false,
+  "seconds": 11.943,
+  "error": "Could not retrieve the translation (All sources failed — accesstoinsight.org: accesstoinsight.org unreachable (EAI_AGAIN); raw.githubusercontent.com: raw.githubusercontent.com unreachable (EAI_AGAIN); cdn.jsdelivr.net: cdn.jsdelivr.net unreachable (EAI_AGAIN); raw.githubusercontent.com: raw.githubusercontent.com unreachable (EAI_AGAIN)). The Pāli text is still available offline with get_text; try again later or choose another translation_id."
+}

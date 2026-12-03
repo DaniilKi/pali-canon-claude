@@ -82,6 +82,17 @@
     return { inspect, stable: stable2 };
   }
 
+  // web/source-access.mjs
+  var labels = Object.freeze({
+    included: Object.freeze({ label: "Included", help: "P\u0101li text included with this reader\u2019s server. This does not download it into your browser." }),
+    online: Object.freeze({ label: "Loads online", help: "This published English source is requested only when you choose to read it. Internet and source availability are required." }),
+    publisher: Object.freeze({ label: "Open publisher site", help: "Opens the publisher\u2019s website. This link does not fetch the work into the reader." })
+  });
+  var unknown = Object.freeze({ label: "Access not verified", help: "No reading or fetching permission is inferred. Review the source information." });
+  function sourceAccessLabel(mode) {
+    return typeof mode === "string" && Object.hasOwn(labels, mode) ? labels[mode] : unknown;
+  }
+
   // web/content-sha256.mjs
   function contentSha256(text11) {
     if (typeof text11 !== "string" || text11.length > 1e5 || typeof TextEncoder !== "function") throw Error("Editorial content integrity checking is unavailable.");
@@ -46767,7 +46778,7 @@
     throw Error("The post-canonical search or surrounding context does not match this selection. No source or reading position was substituted.");
   };
   var searchLabel = "Post-canonical books (VRI \u1E6C\u012Bk\u0101 and A\xF1\xF1a sections), not the canon. Results are kept separate from canonical search results.";
-  var labels = {
+  var labels2 = {
     "\u1E6C\u012Bk\u0101": "Post-canonical, not the canon: a book from the VRI \u1E6C\u012Bk\u0101 section (sub-commentaries on the canon and its commentaries, and Abhidhamma and Vinaya manuals). Keep it distinct from the root text and from the commentary (A\u1E6D\u1E6Dhakath\u0101) when quoting.",
     "A\xF1\xF1a": 'Post-canonical, not the canon: a book from the VRI "A\xF1\xF1a" (other books) section, such as the Visuddhimagga, its Mah\u0101\u1E6D\u012Bk\u0101, chronicles, grammars and later P\u0101li works. Keep it distinct from the canonical texts when quoting.'
   };
@@ -46824,7 +46835,7 @@
     if (!keysOnly4(value, ["tool", "citation", "offset", "limit", "script"]) || value.tool !== "get_post_canonical" || value.citation !== citation2 || value.offset !== offset || value.limit !== limit || own11(value, "script") && value.script !== selected.script || selected.script !== "roman" && value.script !== selected.script) fail8();
   }
   function hit3(item, selected) {
-    if (!keysOnly4(item, ["canonical", "citation", "book_id", "book_title", "book_title_roman", "vri_section", "chapter", "match_vri_paragraph", "excerpt", "segment_ref", "read_with", "context_with"]) || item.canonical !== false || !own11(labels, item.vri_section) || !text9(item.excerpt, 4e3)) fail8();
+    if (!keysOnly4(item, ["canonical", "citation", "book_id", "book_title", "book_title_roman", "vri_section", "chapter", "match_vri_paragraph", "excerpt", "segment_ref", "read_with", "context_with"]) || item.canonical !== false || !own11(labels2, item.vri_section) || !text9(item.excerpt, 4e3)) fail8();
     const scope = citationScope(item.citation, item.book_id);
     if (scope.work && item.vri_section !== (scope.work === "Vism" ? "A\xF1\xF1a" : "\u1E6C\u012Bk\u0101")) fail8();
     nativeTitle(item, "book_title", selected.script);
@@ -46883,7 +46894,7 @@
     nativeTitle(book2, "title", selected.script);
     nativeTitle(response, "title", selected.script);
     if (found.book_id === "visuddhimagga-1" && book2.vri_file !== "e0101n.mul.xml" || found.book_id === "visuddhimagga-2" && book2.vri_file !== "e0102n.mul.xml" || found.book_id === "abhidhammatthasangaho" && book2.vri_file !== "abh07t.nrf.xml") fail8();
-    if (book2.title !== found.book_title || book2.title_roman !== found.book_title_roman || response.citation !== found.citation || response.kind !== scope.kind || response.label !== (scope.work === "Vism" ? 'Visuddhimagga ("The Path of Purification"), a post-canonical manual traditionally attributed to Buddhaghosa. Not the canon. ' : scope.work === "Abhidh-s" ? "Abhidhammatthasa\u1E45gaha, a post-canonical Abhidhamma manual traditionally attributed to \u0100cariya Anuruddha. Not the canon. " : "") + labels[found.vri_section] || response.edition !== "Cha\u1E6D\u1E6Dha Sa\u1E45g\u0101yana Tipi\u1E6Daka (VRI), P\u0101li" || response.attribution !== response.source.attribution) fail8();
+    if (book2.title !== found.book_title || book2.title_roman !== found.book_title_roman || response.citation !== found.citation || response.kind !== scope.kind || response.label !== (scope.work === "Vism" ? 'Visuddhimagga ("The Path of Purification"), a post-canonical manual traditionally attributed to Buddhaghosa. Not the canon. ' : scope.work === "Abhidh-s" ? "Abhidhammatthasa\u1E45gaha, a post-canonical Abhidhamma manual traditionally attributed to \u0100cariya Anuruddha. Not the canon. " : "") + labels2[found.vri_section] || response.edition !== "Cha\u1E6D\u1E6Dha Sa\u1E45g\u0101yana Tipi\u1E6Daka (VRI), P\u0101li" || response.attribution !== response.source.attribution) fail8();
     if (own11(response, "chapter") && !integer8(response.chapter, 1, 1e5) || scope.chapter !== null && response.chapter !== scope.chapter || own11(response, "vri_paragraph") && !text9(response.vri_paragraph, 100) || own11(response, "approximate") && typeof response.approximate !== "boolean" || !Array.isArray(response.notes) || response.notes.length > 100 || response.notes.some((note2) => !text9(note2))) fail8();
     if (scope.paragraph !== void 0 && scope.paragraph !== null) {
       const paragraph = /^([1-9][0-9]*)(?:\s*[-–]\s*[1-9][0-9]*)?$/.exec(response.vri_paragraph);
@@ -47702,6 +47713,39 @@
     view.append(el("p", eyebrow, "eyebrow"), el("h2", title));
     document.title = String(tabTitle).slice(0, 160) + " \xB7 P\u0101li Library";
   }
+  function accessBadge(mode) {
+    const info = sourceAccessLabel(mode), badge = el("span", info.label, "source-access");
+    badge.dataset.access = mode;
+    badge.title = info.help;
+    return badge;
+  }
+  function readingAccess(kind) {
+    const row = el("div", void 0, "reading-access");
+    row.setAttribute("aria-label", "Source type and reading access");
+    row.append(el("span", kind === "commentary" ? "Commentary \xB7 not canon" : kind === "post" ? "Later work \xB7 not canon" : "Canon", "source-kind"), el("span", "VRI P\u0101li", "source-language"), accessBadge("included"));
+    return row;
+  }
+  function librarySections(kind) {
+    const nav = el("nav", void 0, "library-sections");
+    nav.setAttribute("aria-label", "Library sections");
+    const canon = link("Canon", "#browse?node=canon", "library-section-link");
+    if (kind === "canon") canon.setAttribute("aria-current", "page");
+    const related2 = el("div", void 0, "related-library-sections");
+    related2.append(el("span", "Related sections \xB7 not canon", "library-section-caption"));
+    for (const [id5, name] of [["commentary", "Commentary"], ["post", "Later works"]]) {
+      const item = link(name, "#browse?node=" + id5, "library-section-link");
+      if (kind === id5) item.setAttribute("aria-current", "page");
+      related2.append(item);
+    }
+    nav.append(canon, related2);
+    return nav;
+  }
+  function focusSourceChoices(target) {
+    target.tabIndex = -1;
+    target.setAttribute("aria-label", "English source choices");
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: "start" });
+  }
   var narrowReading = window.matchMedia("(max-width: 760px)");
   function responsivePanels({ preserveFinder = false } = {}) {
     for (const panel of document.querySelectorAll(preserveFinder ? ".study-actions" : "#find-panel, .study-actions")) {
@@ -47861,6 +47905,7 @@
     const data = kind === "commentary" ? await tool("get_commentary", { uid: "commentary", offset, limit }) : kind === "post" ? await tool("get_post_canonical", { offset, limit }) : await tool("browse_canon", { node, offset, limit });
     if (token !== epoch) return;
     heading("EXPLORE THE LIBRARY", kind === "commentary" ? "Traditional commentary" : kind === "post" ? "Later P\u0101li works" : data.name || "The P\u0101li Canon");
+    view.append(librarySections(kind), readingAccess(kind));
     const nav = el("div", void 0, "toolbar");
     nav.append(link("All collections", route("browse", { node: "canon" }), "button"), link("Complete source books", route("browse", { node: "books" }), "button"), link("Find English sources", "#browse?node=english", "button"));
     if (node === "canon") nav.append(link("Study by topic", "#topics", "button"), link("Numbered teaching lists", "#lists", "button"));
@@ -48671,6 +48716,7 @@
     if (kind === "post" && data.canonical !== false || kind === "commentary" && !(data.canonical === false && data.content_type === "commentary") && !(typeof data.label === "string" && data.label.startsWith("Commentary") && data.label.includes("not the canon"))) throw new Error("This response lacks the expected non-canonical source label.");
     const selector = kind === "book" ? "book:" + book2 : kind === "post" ? "post:" + uid2 : kind === "canon" ? data.text_id || uid2 : uid2.startsWith("commentary:") ? uid2 : "commentary-ref:" + uid2;
     heading(kind === "book" ? "COMPLETE VRI SOURCE BOOK" : kind === "commentary" ? "TRADITIONAL COMMENTARY \xB7 NOT CANON" : kind === "post" ? "LATER P\u0100LI WORK \xB7 NOT CANON" : "CANONICAL P\u0100LI", (data.citation ? data.citation + " \xB7 " : "") + (data.title || data.book?.title || data.book_id || uid2));
+    view.append(readingAccess(kind));
     if (plan) {
       view.append(link("\u2190 Return to plan day " + plan.day, route("plans", { name: plan.name, day: plan.day }), "button"), el("p", plan.title + " \xB7 day " + plan.day + (window2.end === null ? " \xB7 complete selected text" : " \xB7 assigned segments " + (window2.start + 1) + "\u2013" + window2.end) + ". English sources and related material may cover more than this assignment; they are not aligned to this part.", "notice"));
     }
@@ -48881,16 +48927,21 @@
     target.append(details);
   }
   async function translations(data, uid2, token) {
+    if (token !== epoch) return;
     const pickerToken = ++studyEpoch;
     requests.cancelGroup("study");
     const target = $("study");
     target.replaceChildren(el("h3", "English sources"));
     if (!data.english_available?.length) {
       target.append(el("p", "No verified English source is linked to this text. No translation has been generated or substituted.", "notice"));
+      focusSourceChoices(target);
       return;
     }
+    const access = el("div", void 0, "reading-access");
+    access.append(accessBadge("online"), el("span", "English \xB7 Internet required", "source-language"));
+    target.append(access);
     const context = { uid: data.text_id || uid2, citation: data.citation || uid2, choices: JSON.parse(JSON.stringify(data.english_available)), accepted: null };
-    target.append(el("p", "Choose a publisher\u2019s source page. It can cover more than the current P\u0101li selection; paragraphs are not aligned. Shared and partial sources require a separate scope review before retrieval.", "muted"));
+    target.append(el("p", "Choose a credited edition. It may extend beyond the P\u0101li shown; paragraphs are not aligned.", "muted"));
     const selected = /* @__PURE__ */ new Set(), comparisonInputs = [];
     let ordinary = [];
     try {
@@ -48898,8 +48949,11 @@
     } catch (error) {
       target.append(el("p", error.message, "notice"));
     }
-    const comparison = el("section", void 0, "comparison-selection");
+    const comparison = el("details", void 0, "comparison-selection");
     comparison.setAttribute("aria-label", "Compare English source versions");
+    comparison.open = !narrowReading.matches;
+    const comparisonSummary = el("summary", "Compare 2\u20134 source versions");
+    comparison.append(comparisonSummary);
     const selectionStatus = el("p", "Select 2\u20134 ordinary source versions. No English is fetched until you press Compare.", "muted");
     selectionStatus.setAttribute("role", "status");
     const compare = button("Compare selected sources", () => {
@@ -48912,6 +48966,8 @@
     function updateComparison() {
       compare.disabled = selected.size < 2 || selected.size > 4;
       selectionStatus.textContent = selected.size + " of 4 source versions selected. Select 2\u20134 to compare; selections alone do not retrieve English.";
+      comparisonSummary.textContent = selected.size ? "Compare sources \xB7 " + selected.size + " selected" : "Compare 2\u20134 source versions";
+      if (selected.size) comparison.open = true;
       for (const input of comparisonInputs) input.disabled = !input.checked && selected.size >= 4;
     }
     for (const choice of context.choices) {
@@ -48920,11 +48976,13 @@
       try {
         if (typeof choice.translation_id !== "string" || !/^(dt|ati|aj|ap):.+/.test(choice.translation_id)) throw new Error("This source has no supported exact version identifier. No source was requested.");
         const descriptor = scopeDescriptor(choice, context.uid);
+        card.append(accessBadge("online"));
         if (!descriptor && ordinary.length >= 2 && ordinary.some((c) => c.translation_id === choice.translation_id)) {
           const label2 = el("label", void 0, "comparison-checkbox"), input = el("input");
           input.type = "checkbox";
           input.value = choice.translation_id;
-          label2.append(input, el("span", "Compare \xB7 " + [choice.translator, choice.source, choice.reference, choice.translation_id].filter(Boolean).join(" \xB7 ")));
+          input.setAttribute("aria-label", "Compare \xB7 " + [choice.translator, choice.source, choice.reference, choice.translation_id].filter(Boolean).join(" \xB7 "));
+          label2.append(input, el("span", "Compare this source"));
           input.addEventListener("change", () => {
             if (token !== epoch || pickerToken !== studyEpoch) return;
             if (input.checked) selected.add(choice.translation_id);
@@ -48936,12 +48994,17 @@
         }
         if (descriptor) {
           card.append(el("p", descriptor.label + " \xB7 not whole-unit coverage", "notice"), button("Review " + descriptor.label.toLowerCase(), () => reviewTranslationScope(choice, descriptor, context, token)));
-        } else card.append(button("Read source \xB7 " + [choice.translator, choice.source, choice.reference].filter(Boolean).join(" \xB7 "), () => englishPage({ uid: context.uid, translation: choice.translation_id, limit: 6e3, ...choice.translation_revision ? { translation_revision: choice.translation_revision } : {} }, token, context)));
+        } else {
+          const readSource = button("Read source", () => englishPage({ uid: context.uid, translation: choice.translation_id, limit: 6e3, ...choice.translation_revision ? { translation_revision: choice.translation_revision } : {} }, token, context));
+          readSource.setAttribute("aria-label", "Read source \xB7 " + [choice.translator, choice.source, choice.reference].filter(Boolean).join(" \xB7 "));
+          card.append(readSource);
+        }
       } catch (error) {
         card.append(el("p", error.message, "notice"));
       }
       target.append(card);
     }
+    focusSourceChoices(target);
   }
   function compareEnglishSources(selected, token, context) {
     if (token !== epoch) return;
@@ -48964,7 +49027,7 @@
       const choice = context.choices.find((c) => c.translation_id === id5), panel = el("article", void 0, "comparison-panel");
       panel.setAttribute("aria-label", "English comparison source \xB7 " + id5);
       panel.setAttribute("aria-busy", "false");
-      panel.append(el("h4", [choice.translator, choice.source, choice.reference].filter(Boolean).join(" \xB7 ")), el("p", "Source version: " + id5, "muted source-version"));
+      panel.append(el("h4", [choice.translator, choice.source, choice.reference].filter(Boolean).join(" \xB7 ")), accessBadge("online"), el("p", "Source version: " + id5, "muted source-version"));
       const message = el("p", "No English requested yet.", "comparison-panel-status");
       message.setAttribute("role", "status");
       message.setAttribute("aria-label", "Comparison status \xB7 " + id5);
@@ -49029,6 +49092,7 @@
     ++studyEpoch;
     const target = studyTarget("Review the source before retrieving it.");
     target.replaceChildren(el("h3", "Review English source scope"));
+    target.append(accessBadge("online"));
     target.append(el("p", "P\u0101li selection: " + context.citation), el("p", [choice.translator, choice.source, choice.reference].filter(Boolean).join(" \xB7 ")));
     scopeSummary(descriptor, target);
     if (typeof choice.mapping_note === "string" && choice.mapping_note.trim()) target.append(el("p", choice.mapping_note, "notice"));
@@ -49047,12 +49111,13 @@
   }
   async function englishPage(args, token, context) {
     const studyToken = ++studyEpoch;
-    const target = studyTarget("Retrieving the selected English source page\u2026");
+    const target = studyTarget("Retrieving the selected English source page\u2026"), focusTicket = focusOwner.capture();
     try {
       const data = await tool("get_translation", args, "study");
       if (token !== epoch || studyToken !== studyEpoch) return;
       const next = validateEnglishPage(data, args, context), actualChoice = context.choices.find((c) => c.translation_id === data.translation_id);
       target.replaceChildren(el("h3", (context.accepted?.kind === "shared_page" ? "Shared English source page \xB7 " : context.accepted ? "Partial English source \xB7 " : milindaSourceUnit(data.translation_id) ? "English question source \xB7 " : anTenSourceUnit(data.translation_id) ? "English paragraph selection source \xB7 " : numberedSourceUnit(data.translation_id) ? "English numbered treatment source \xB7 " : sectionSourceUnit(data.translation_id) ? "English discourse source \xB7 " : "English source page \xB7 ") + data.translator));
+      target.append(accessBadge("online"));
       target.append(el("p", "P\u0101li selection: " + context.citation + " \xB7 publisher reference: " + (actualChoice.reference || data.citation), "muted"), el("p", "Source version: " + data.translation_id, "muted source-version"));
       if (context.accepted) scopeSummary(context.accepted, target);
       if (data.translation_id !== args.translation) target.append(el("p", "The server returned a different listed source version. Read its source and fallback notes before quoting.", "notice"));
@@ -49072,8 +49137,13 @@
       provenance(data, target);
       if (next) target.append(button("Next English page \u2192", () => englishPage(next, token, context)));
       target.append(button("Reload passage and review sources", render));
+      if (focusOwner.owns(focusTicket)) target.scrollIntoView({ block: "start" });
     } catch (error) {
-      if (token === epoch && studyToken === studyEpoch) target.replaceChildren(el("p", error.message, "notice"), button("Retry selected source", () => englishPage(args, token, context)), button("Reload passage and review sources", render));
+      if (token === epoch && studyToken === studyEpoch) {
+        const choice = context.choices.find((c) => c.translation_id === args.translation);
+        target.replaceChildren(el("h3", "English source unavailable"), accessBadge("online"), el("p", [choice?.translator, choice?.source, choice?.reference].filter(Boolean).join(" \xB7 "), "muted"), el("p", error.message, "notice"), el("p", "The P\u0101li passage remains open.", "access-help"), button("Retry selected source", () => englishPage(args, token, context)), button("Reload passage and review sources", render));
+        if (focusOwner.owns(focusTicket)) target.scrollIntoView({ block: "start" });
+      }
     }
   }
   async function commentary(uid2, token, offset = 0) {
@@ -49084,6 +49154,7 @@
       if (token !== epoch || studyToken !== studyEpoch) return;
       target.replaceChildren(el("h3", "Traditional commentary \xB7 not canonical root text"));
       notes(data, target);
+      target.append(readingAccess("commentary"));
       for (const segment of data.segments || []) target.append(createSourcePassage(document, segment, 4));
       if (data.next_offset !== null && data.next_offset !== void 0) target.append(button("Next commentary page \u2192", () => commentary(uid2, token, data.next_offset)));
       if (data.available === false || !data.segments?.length) target.append(el("p", "No verified aligned commentary is available for this selection.", "notice"));
@@ -49182,7 +49253,10 @@
       if (data.next_offset !== null && data.next_offset !== void 0) pagination.append(button("Next related links \u2192", () => relatedTexts(uid2, token, data.next_offset)));
       target.append(pagination);
       if (data.suttacentral_parallels?.url) {
-        target.append(el("p", data.suttacentral_parallels.note, "muted"), external("Explore external parallels (link only)", data.suttacentral_parallels.url));
+        const publisher = el("section", void 0, "publisher-link");
+        publisher.setAttribute("aria-label", "Publisher-only related reading");
+        publisher.append(el("h4", "SuttaCentral parallels and translations"), accessBadge("publisher"), el("p", data.suttacentral_parallels.note, "muted"), external("Open publisher site \xB7 SuttaCentral", data.suttacentral_parallels.url));
+        target.append(publisher);
       }
       provenance(data, target);
     } catch (error) {
@@ -49733,10 +49807,10 @@
       }
     }
     if (data.further_reading?.length) {
-      view.append(el("h3", "External publisher links"));
+      view.append(el("h3", "Related reading \xB7 publisher links"));
       for (const item of data.further_reading) {
         const card = el("article", void 0, "entry");
-        card.append(external(item.title, item.url), el("p", item.kind, "muted"));
+        card.append(external(item.title, item.url), accessBadge("publisher"), el("p", item.kind, "muted"));
         view.append(card);
       }
     }
@@ -49903,8 +49977,8 @@
         const data = await tool("verify_quote", { text: quote, language: "pali", limit: 5 });
         if (token !== epoch || request2 !== generation) return;
         validatePaliQuote(data, quote);
-        const labels2 = { found: "Matching wording found", close_paraphrase: "Similar wording found", not_found_in_scope: "Not found in the searched scope" };
-        result.replaceChildren(el("h3", labels2[data.verdict]), el("p", "Submitted quotation", "muted"), el("p", quote, "translation"), el("p", data.explanation, "notice"), el("p", data.scope.searched), el("p", data.comparison.note), el("p", data.guidance, "muted"));
+        const labels3 = { found: "Matching wording found", close_paraphrase: "Similar wording found", not_found_in_scope: "Not found in the searched scope" };
+        result.replaceChildren(el("h3", labels3[data.verdict]), el("p", "Submitted quotation", "muted"), el("p", quote, "translation"), el("p", data.explanation, "notice"), el("p", data.scope.searched), el("p", data.comparison.note), el("p", data.guidance, "muted"));
         notes(data, result);
         if (data.citation_note) result.append(el("p", data.citation_note, "notice"));
         if (data.verdict === "not_found_in_scope" && data.matches.length) result.append(el("h4", "Lower-scoring candidates \xB7 not verified matches"));

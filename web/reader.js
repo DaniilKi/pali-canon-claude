@@ -1,4 +1,5 @@
 import { createSourceNotesPolicy } from './source-notes-policy.mjs';
+import { sourceAccessLabel } from './source-access.mjs';
 import { contentSha256 } from './content-sha256.mjs';
 import { SOURCE_NOTES_PROFILE } from '../src/source-notes-profiles.mjs';
 import { readingToolResult } from './tool-result.mjs';
@@ -302,6 +303,32 @@ function provenance(data, target = view) {
   target.append(box);
 }
 function heading(eyebrow, title, tabTitle = title) { view.append(el('p', eyebrow, 'eyebrow'), el('h2', title)); document.title = String(tabTitle).slice(0, 160) + ' · Pāli Library'; }
+function accessBadge(mode) {
+  const info = sourceAccessLabel(mode), badge = el('span', info.label, 'source-access');
+  badge.dataset.access = mode; badge.title = info.help; return badge;
+}
+function readingAccess(kind) {
+  const row = el('div', undefined, 'reading-access'); row.setAttribute('aria-label', 'Source type and reading access');
+  row.append(el('span', kind === 'commentary' ? 'Commentary · not canon' : kind === 'post' ? 'Later work · not canon' : 'Canon', 'source-kind'), el('span', 'VRI Pāli', 'source-language'), accessBadge('included'));
+  return row;
+}
+function librarySections(kind) {
+  const nav = el('nav', undefined, 'library-sections'); nav.setAttribute('aria-label', 'Library sections');
+  const canon = link('Canon', '#browse?node=canon', 'library-section-link');
+  if (kind === 'canon') canon.setAttribute('aria-current', 'page');
+  const related = el('div', undefined, 'related-library-sections');
+  related.append(el('span', 'Related sections · not canon', 'library-section-caption'));
+  for (const [id, name] of [['commentary', 'Commentary'], ['post', 'Later works']]) {
+    const item = link(name, '#browse?node=' + id, 'library-section-link');
+    if (kind === id) item.setAttribute('aria-current', 'page');
+    related.append(item);
+  }
+  nav.append(canon, related); return nav;
+}
+function focusSourceChoices(target) {
+  target.tabIndex = -1; target.setAttribute('aria-label', 'English source choices');
+  target.focus({ preventScroll: true }); target.scrollIntoView({ block: 'start' });
+}
 const narrowReading = window.matchMedia('(max-width: 760px)');
 function responsivePanels({ preserveFinder = false } = {}) {
   for (const panel of document.querySelectorAll(preserveFinder ? '.study-actions' : '#find-panel, .study-actions')) {
@@ -371,6 +398,7 @@ async function browse(args, token) {
   const kind = node === 'commentary' ? 'commentary' : node === 'post' ? 'post' : 'canon';
   const data = kind === 'commentary' ? await tool('get_commentary', { uid: 'commentary', offset, limit }) : kind === 'post' ? await tool('get_post_canonical', { offset, limit }) : await tool('browse_canon', { node, offset, limit }); if (token !== epoch) return;
   heading('EXPLORE THE LIBRARY', kind === 'commentary' ? 'Traditional commentary' : kind === 'post' ? 'Later Pāli works' : data.name || 'The Pāli Canon');
+  view.append(librarySections(kind), readingAccess(kind));
   const nav = el('div', undefined, 'toolbar'); nav.append(link('All collections', route('browse', { node: 'canon' }), 'button'), link('Complete source books', route('browse', { node: 'books' }), 'button'), link('Find English sources', '#browse?node=english', 'button')); if (node === 'canon') nav.append(link('Study by topic', '#topics', 'button'), link('Numbered teaching lists', '#lists', 'button')); view.append(nav);
   if (data.note) view.append(el('p', data.note, 'muted')); notes(data);
   const cards = el('div', undefined, 'cards');
@@ -831,6 +859,7 @@ async function read(args, token, { scriptRefresh = false, ownsFocus = () => fals
   if ((kind === 'post' && data.canonical !== false) || (kind === 'commentary' && !(data.canonical === false && data.content_type === 'commentary') && !(typeof data.label === 'string' && data.label.startsWith('Commentary') && data.label.includes('not the canon')))) throw new Error('This response lacks the expected non-canonical source label.');
   const selector = kind === 'book' ? 'book:' + book : kind === 'post' ? 'post:' + uid : kind === 'canon' ? data.text_id || uid : uid.startsWith('commentary:') ? uid : 'commentary-ref:' + uid;
   heading(kind === 'book' ? 'COMPLETE VRI SOURCE BOOK' : kind === 'commentary' ? 'TRADITIONAL COMMENTARY · NOT CANON' : kind === 'post' ? 'LATER PĀLI WORK · NOT CANON' : 'CANONICAL PĀLI', (data.citation ? data.citation + ' · ' : '') + (data.title || data.book?.title || data.book_id || uid));
+  view.append(readingAccess(kind));
   if (plan) { view.append(link('← Return to plan day ' + plan.day, route('plans', { name: plan.name, day: plan.day }), 'button'), el('p', plan.title + ' · day ' + plan.day + (window.end === null ? ' · complete selected text' : ' · assigned segments ' + (window.start + 1) + '–' + window.end) + '. English sources and related material may cover more than this assignment; they are not aligned to this part.', 'notice')); }
   let intro; try { intro = readingIntro(data, kind); } catch { intro = { critical: data, context: [], status: null }; }
   if (intro.status) view.append(el('p', intro.status, 'muted reading-context-status')); notes(intro.critical); view.append(el('p', `Segments ${offset + 1}–${offset + data.returned} of ${data.total_segments}`, 'muted'));
@@ -913,15 +942,18 @@ function scopeSummary(descriptor, target) {
   const details = el('details'); details.append(el('summary', 'Reviewed scope version')); details.append(el('p', 'Source revision: ' + scope.source_commit), el('p', 'Mapping SHA-256: ' + scope.scope_sha256)); target.append(details);
 }
 async function translations(data, uid, token) {
+  if (token !== epoch) return;
   const pickerToken = ++studyEpoch; requests.cancelGroup('study'); const target = $('study'); target.replaceChildren(el('h3', 'English sources'));
-  if (!data.english_available?.length) { target.append(el('p', 'No verified English source is linked to this text. No translation has been generated or substituted.', 'notice')); return; }
+  if (!data.english_available?.length) { target.append(el('p', 'No verified English source is linked to this text. No translation has been generated or substituted.', 'notice')); focusSourceChoices(target); return; }
+  const access = el('div', undefined, 'reading-access'); access.append(accessBadge('online'), el('span', 'English · Internet required', 'source-language')); target.append(access);
   const context = { uid: data.text_id || uid, citation: data.citation || uid, choices: JSON.parse(JSON.stringify(data.english_available)), accepted: null };
-  target.append(el('p', 'Choose a publisher’s source page. It can cover more than the current Pāli selection; paragraphs are not aligned. Shared and partial sources require a separate scope review before retrieval.', 'muted'));
+  target.append(el('p', 'Choose a credited edition. It may extend beyond the Pāli shown; paragraphs are not aligned.', 'muted'));
   const selected = new Set(), comparisonInputs = [];
   let ordinary = [];
   try { ordinary = comparisonChoices(context.choices, context.uid); }
   catch (error) { target.append(el('p', error.message, 'notice')); }
-  const comparison = el('section', undefined, 'comparison-selection'); comparison.setAttribute('aria-label', 'Compare English source versions');
+  const comparison = el('details', undefined, 'comparison-selection'); comparison.setAttribute('aria-label', 'Compare English source versions'); comparison.open = !narrowReading.matches;
+  const comparisonSummary = el('summary', 'Compare 2–4 source versions'); comparison.append(comparisonSummary);
   const selectionStatus = el('p', 'Select 2–4 ordinary source versions. No English is fetched until you press Compare.', 'muted'); selectionStatus.setAttribute('role', 'status');
   const compare = button('Compare selected sources', () => { if (token === epoch && pickerToken === studyEpoch) compareEnglishSources([...selected], token, context); }); compare.disabled = true;
   comparison.append(el('p', 'Shared and partial sources are excluded from comparison. Use their individual scope review and consent controls.', 'notice'), selectionStatus, compare);
@@ -930,6 +962,8 @@ async function translations(data, uid, token) {
   function updateComparison() {
     compare.disabled = selected.size < 2 || selected.size > 4;
     selectionStatus.textContent = selected.size + ' of 4 source versions selected. Select 2–4 to compare; selections alone do not retrieve English.';
+    comparisonSummary.textContent = selected.size ? 'Compare sources · ' + selected.size + ' selected' : 'Compare 2–4 source versions';
+    if (selected.size) comparison.open = true;
     for (const input of comparisonInputs) input.disabled = !input.checked && selected.size >= 4;
   }
   for (const choice of context.choices) {
@@ -937,17 +971,20 @@ async function translations(data, uid, token) {
     try {
       if (typeof choice.translation_id !== 'string' || !/^(dt|ati|aj|ap):.+/.test(choice.translation_id)) throw new Error('This source has no supported exact version identifier. No source was requested.');
       const descriptor = scopeDescriptor(choice, context.uid);
+      card.append(accessBadge('online'));
       if (!descriptor && ordinary.length >= 2 && ordinary.some(c => c.translation_id === choice.translation_id)) {
         const label = el('label', undefined, 'comparison-checkbox'), input = el('input'); input.type = 'checkbox'; input.value = choice.translation_id;
-        label.append(input, el('span', 'Compare · ' + [choice.translator, choice.source, choice.reference, choice.translation_id].filter(Boolean).join(' · ')));
+        input.setAttribute('aria-label', 'Compare · ' + [choice.translator, choice.source, choice.reference, choice.translation_id].filter(Boolean).join(' · '));
+        label.append(input, el('span', 'Compare this source'));
         input.addEventListener('change', () => { if (token !== epoch || pickerToken !== studyEpoch) return; if (input.checked) selected.add(choice.translation_id); else selected.delete(choice.translation_id); updateComparison(); });
         comparisonInputs.push(input); card.append(label);
       }
       if (descriptor) { card.append(el('p', descriptor.label + ' · not whole-unit coverage', 'notice'), button('Review ' + descriptor.label.toLowerCase(), () => reviewTranslationScope(choice, descriptor, context, token))); }
-      else card.append(button('Read source · ' + [choice.translator, choice.source, choice.reference].filter(Boolean).join(' · '), () => englishPage({ uid: context.uid, translation: choice.translation_id, limit: 6000, ...(choice.translation_revision ? { translation_revision: choice.translation_revision } : {}) }, token, context)));
+      else { const readSource = button('Read source', () => englishPage({ uid: context.uid, translation: choice.translation_id, limit: 6000, ...(choice.translation_revision ? { translation_revision: choice.translation_revision } : {}) }, token, context)); readSource.setAttribute('aria-label', 'Read source · ' + [choice.translator, choice.source, choice.reference].filter(Boolean).join(' · ')); card.append(readSource); }
     } catch (error) { card.append(el('p', error.message, 'notice')); }
     target.append(card);
   }
+  focusSourceChoices(target);
 }
 function compareEnglishSources(selected, token, context) {
   if (token !== epoch) return;
@@ -962,7 +999,7 @@ function compareEnglishSources(selected, token, context) {
   for (const id of ids) {
     const choice = context.choices.find(c => c.translation_id === id), panel = el('article', undefined, 'comparison-panel');
     panel.setAttribute('aria-label', 'English comparison source · ' + id); panel.setAttribute('aria-busy', 'false');
-    panel.append(el('h4', [choice.translator, choice.source, choice.reference].filter(Boolean).join(' · ')), el('p', 'Source version: ' + id, 'muted source-version'));
+    panel.append(el('h4', [choice.translator, choice.source, choice.reference].filter(Boolean).join(' · ')), accessBadge('online'), el('p', 'Source version: ' + id, 'muted source-version'));
     const message = el('p', 'No English requested yet.', 'comparison-panel-status'); message.setAttribute('role', 'status'); message.setAttribute('aria-label', 'Comparison status · ' + id);
     const progress = el('p', undefined, 'comparison-progress'), body = el('div', undefined, 'comparison-panel-body'), actions = el('div', undefined, 'toolbar comparison-actions');
     panel.append(message, progress, body, actions); grid.append(panel);
@@ -1000,6 +1037,7 @@ function compareEnglishSources(selected, token, context) {
 }
 function reviewTranslationScope(choice, descriptor, context, token) {
   ++studyEpoch; const target = studyTarget('Review the source before retrieving it.'); target.replaceChildren(el('h3', 'Review English source scope'));
+  target.append(accessBadge('online'));
   target.append(el('p', 'Pāli selection: ' + context.citation), el('p', [choice.translator, choice.source, choice.reference].filter(Boolean).join(' · ')));
   scopeSummary(descriptor, target);
   if(typeof choice.mapping_note==='string'&&choice.mapping_note.trim())target.append(el('p',choice.mapping_note,'notice'));
@@ -1009,11 +1047,12 @@ function reviewTranslationScope(choice, descriptor, context, token) {
   checkbox.addEventListener('change', () => { read.disabled = !checkbox.checked; }); target.append(label, read);
 }
 async function englishPage(args, token, context) {
-  const studyToken = ++studyEpoch; const target = studyTarget('Retrieving the selected English source page…');
+  const studyToken = ++studyEpoch; const target = studyTarget('Retrieving the selected English source page…'), focusTicket = focusOwner.capture();
   try {
     const data = await tool('get_translation', args, 'study'); if (token !== epoch || studyToken !== studyEpoch) return;
     const next = validateEnglishPage(data, args, context), actualChoice = context.choices.find(c => c.translation_id === data.translation_id);
     target.replaceChildren(el('h3', (context.accepted?.kind === 'shared_page' ? 'Shared English source page · ' : context.accepted ? 'Partial English source · ' : milindaSourceUnit(data.translation_id) ? 'English question source · ' : anTenSourceUnit(data.translation_id) ? 'English paragraph selection source · ' : numberedSourceUnit(data.translation_id) ? 'English numbered treatment source · ' : sectionSourceUnit(data.translation_id) ? 'English discourse source · ' : 'English source page · ') + data.translator));
+    target.append(accessBadge('online'));
     target.append(el('p', 'Pāli selection: ' + context.citation + ' · publisher reference: ' + (actualChoice.reference || data.citation), 'muted'), el('p', 'Source version: ' + data.translation_id, 'muted source-version'));
     if (context.accepted) scopeSummary(context.accepted, target);
     if (data.translation_id !== args.translation) target.append(el('p', 'The server returned a different listed source version. Read its source and fallback notes before quoting.', 'notice'));
@@ -1025,13 +1064,21 @@ async function englishPage(args, token, context) {
     notes(data, target); target.append(el('p', data.text, 'translation')); translatorNoteSection(data, target, 4); publisherParatext(data, target, 4); chapterSummary(data, target, 4); collectionSummary(data, target, 4); publisherDivisions(data, target, 4); editorialGap(data, target, 4); provenance(data, target);
     if (next) target.append(button('Next English page →', () => englishPage(next, token, context)));
     target.append(button('Reload passage and review sources', render));
-  } catch (error) { if (token === epoch && studyToken === studyEpoch) target.replaceChildren(el('p', error.message, 'notice'), button('Retry selected source', () => englishPage(args, token, context)), button('Reload passage and review sources', render)); }
+    if (focusOwner.owns(focusTicket)) target.scrollIntoView({ block: 'start' });
+  } catch (error) {
+    if (token === epoch && studyToken === studyEpoch) {
+      const choice = context.choices.find(c => c.translation_id === args.translation);
+      target.replaceChildren(el('h3', 'English source unavailable'), accessBadge('online'), el('p', [choice?.translator, choice?.source, choice?.reference].filter(Boolean).join(' · '), 'muted'), el('p', error.message, 'notice'), el('p', 'The Pāli passage remains open.', 'access-help'), button('Retry selected source', () => englishPage(args, token, context)), button('Reload passage and review sources', render));
+      if (focusOwner.owns(focusTicket)) target.scrollIntoView({ block: 'start' });
+    }
+  }
 }
 async function commentary(uid, token, offset = 0) {
   if (token !== epoch) return;
   const studyToken = ++studyEpoch, target = studyTarget('Opening commentary…'), focusTicket = focusOwner.capture();
   try { const data = await tool('get_commentary', { uid, offset, limit: 20, script: $('script').value }, 'study'); if (token !== epoch || studyToken !== studyEpoch) return;
     target.replaceChildren(el('h3', 'Traditional commentary · not canonical root text')); notes(data, target);
+    target.append(readingAccess('commentary'));
     for (const segment of data.segments || []) target.append(createSourcePassage(document, segment, 4));
     if (data.next_offset !== null && data.next_offset !== undefined) target.append(button('Next commentary page →', () => commentary(uid, token, data.next_offset)));
     if (data.available === false || !data.segments?.length) target.append(el('p', 'No verified aligned commentary is available for this selection.', 'notice'));
@@ -1101,7 +1148,10 @@ async function relatedTexts(uid, token, offset = 0) {
     if (offset > 0) pagination.append(button('← Previous related links', () => relatedTexts(uid, token, Math.max(0, offset - 10))));
     if (data.next_offset !== null && data.next_offset !== undefined) pagination.append(button('Next related links →', () => relatedTexts(uid, token, data.next_offset)));
     target.append(pagination);
-    if (data.suttacentral_parallels?.url) { target.append(el('p', data.suttacentral_parallels.note, 'muted'), external('Explore external parallels (link only)', data.suttacentral_parallels.url)); }
+    if (data.suttacentral_parallels?.url) {
+      const publisher = el('section', undefined, 'publisher-link'); publisher.setAttribute('aria-label', 'Publisher-only related reading');
+      publisher.append(el('h4', 'SuttaCentral parallels and translations'), accessBadge('publisher'), el('p', data.suttacentral_parallels.note, 'muted'), external('Open publisher site · SuttaCentral', data.suttacentral_parallels.url)); target.append(publisher);
+    }
     provenance(data, target);
   } catch (error) { if (token === epoch && studyToken === studyEpoch) target.replaceChildren(el('p', error.message, 'notice'), button('Retry related-text lookup', () => relatedTexts(uid, token, offset))); }
 }
@@ -1315,7 +1365,7 @@ async function topicPage(args, token) {
   if (data.dhamma_list) view.append(el('p', 'Related numbered list:', 'muted'), link(data.dhamma_list.name, route('lists', { name: data.dhamma_list.slug }), 'button'));
   view.append(el('h3', 'Mapped canonical readings')); if (!data.texts.length) view.append(el('p', 'No safely mapped canonical link is recorded for this entry. Read the original index; no text was inferred.')); studySourceCards(data.texts);
   if (data.see_also?.length) { view.append(el('h3', 'See also · index cross-references')); for (const item of data.see_also) { const p = el('p'); p.append(link(item.name, route('topic', { name: item.slug }))); view.append(p); } }
-  if (data.further_reading?.length) { view.append(el('h3', 'External publisher links')); for (const item of data.further_reading) { const card = el('article', undefined, 'entry'); card.append(external(item.title, item.url), el('p', item.kind, 'muted')); view.append(card); } }
+  if (data.further_reading?.length) { view.append(el('h3', 'Related reading · publisher links')); for (const item of data.further_reading) { const card = el('article', undefined, 'entry'); card.append(external(item.title, item.url), accessBadge('publisher'), el('p', item.kind, 'muted')); view.append(card); } }
   if (data.other_matches?.length) { const more = el('details'); more.append(el('summary', 'Other matching index entries')); for (const item of data.other_matches) { const p = el('p'); p.append(link(item.name, route('topic', { name: item.slug }))); more.append(p); } view.append(more); } topicProvenance(data);
 }
 async function teachingLists(args, token) {

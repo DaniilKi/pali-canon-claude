@@ -1,0 +1,25 @@
+{
+  "schema": "pali-library-first-phone-walkthrough-v1",
+  "baseline_commit": "f1e5c8114680fabe9083bde41d57c34730fd6bcd",
+  "viewport": [
+    390,
+    844
+  ],
+  "route": "Home→Find→MN10→Read Pāli→Study & sources→English sources",
+  "tools_requested": [
+    "browse_canon",
+    "resolve_reference",
+    "get_text"
+  ],
+  "English_fetched_before_explicit_Read_source": 0,
+  "horizontal_overflow": false,
+  "visible_Included_label": 0,
+  "visible_Loads_online_label": 0,
+  "observed_friction": [
+    "Commentary and Later works are inside the collapsed Find panel on phones; not visible as Library sections.",
+    "Opening English sources produces a long comparison explanation before the first source; none has a direct access-mode label.",
+    "The reading heading identifies Canonical Pāli, but no compact Included/server availability indicator appears near it."
+  ],
+  "timing_seconds_observed_only": 1.279,
+  "real_device_or_human_AT": false
+}

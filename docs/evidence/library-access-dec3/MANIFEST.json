@@ -1,0 +1,63 @@
+{
+  "schema": "pali-library-access-evidence-v1",
+  "baseline": "f1e5c8114680fabe9083bde41d57c34730fd6bcd",
+  "files": [
+    {
+      "path": "ACCESS_JOURNEY_RESULT.json",
+      "bytes": 2681,
+      "sha256": "bc6ee0fd814e34fff3e88f5f2e33c25a7f9b64269b36cd5fd8f7e153e7406388"
+    },
+    {
+      "path": "ACCESS_JOURNEY_WITH_LIVE.json",
+      "bytes": 3181,
+      "sha256": "869fb235213d6863807ae498b7b7f11b239d18806ab2944918798b06422b5055"
+    },
+    {
+      "path": "BEFORE_WALKTHROUGH.json",
+      "bytes": 959,
+      "sha256": "cf5b9e8950bdcab810567b2f780b9e2e25fbf7fbcf394a0e7104142cde8d532c"
+    },
+    {
+      "path": "INSTALLED_WIDGET_AUDIT.json",
+      "bytes": 789,
+      "sha256": "32512980f7e82a999f491a46613286a540e1e1cbdc796e9674e3895207805539"
+    },
+    {
+      "path": "LIVE_SOURCE_PROBE.json",
+      "bytes": 655,
+      "sha256": "c2b261b78efdad5239b21a8c447be91ef1a33f4a865457384b16e3d913b89f04"
+    },
+    {
+      "path": "PHONE_CHOICES_AFTER.png",
+      "bytes": 53108,
+      "sha256": "8ebfe51b9f87522e3157dc589ea5c52e55a2e07667145c90cf6bdbb33d31980c"
+    },
+    {
+      "path": "PHONE_CHOICES_BEFORE.png",
+      "bytes": 66710,
+      "sha256": "627f93c244de0b9d964032392c15b9ec41c63f3ed5fe49028a29532b78d8cd7e"
+    },
+    {
+      "path": "PHONE_HOME_AFTER.png",
+      "bytes": 47474,
+      "sha256": "4945fc70bc2629e397f48746691dfa8b7667047aa730245fc474b361d014919c"
+    },
+    {
+      "path": "PHONE_HOME_BEFORE.png",
+      "bytes": 42465,
+      "sha256": "094368c6d2b1d8985b42a82bb670e17d04cebef068690b1c433ac95febb4efd4"
+    },
+    {
+      "path": "REBUILD_PARITY.json",
+      "bytes": 212,
+      "sha256": "d86541aa36203b4e64281ecdba7db0c4d24d841ec8bbd0744960b1df29ab875e"
+    },
+    {
+      "path": "RUNTIME_PRESERVATION.json",
+      "bytes": 6565,
+      "sha256": "07651f05c3a77a4e51495998e92a978b4bbfe9446ddd0229df3b56c9e113699b"
+    }
+  ],
+  "no_private_user_profile_or_English_body_in_screenshots": true,
+  "not_release_acceptance": true
+}

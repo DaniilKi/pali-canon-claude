@@ -1,0 +1,82 @@
+{
+  "schema": "library-access-reader-journey-check-v1",
+  "status": "PASS",
+  "url": "http://127.0.0.1:3001",
+  "browser": "headless installed Chromium",
+  "phone_viewport": [
+    390,
+    844
+  ],
+  "checks": [
+    {
+      "check": "keyboard navigation separates Canon, commentary and later works",
+      "passed": true
+    },
+    {
+      "check": "phone source choice is labelled, focused and readable in first viewport",
+      "passed": true,
+      "first_read_button_bottom": 669.11,
+      "English_fetches_before_explicit_read": 0
+    },
+    {
+      "check": "optional comparison preserves exact choices without eager English retrieval",
+      "passed": true
+    },
+    {
+      "check": "real online-source outcome remains explicit and Pāli is retained",
+      "passed": true,
+      "live_source_loaded": false,
+      "provider_error": "Could not retrieve the translation (All sources failed — accesstoinsight.org: accesstoinsight.org unreachable (EAI_AGAIN); raw.githubusercontent.com: raw.githubusercontent.com unreachable (EAI_AGAIN); cdn.jsdelivr.net: cdn.jsdelivr.net unreachable (EAI_AGAIN); raw.githubusercontent.com: raw.githubusercontent.com unreachable (EAI_AGAIN)). The Pāli text is still available offline with get_text; try again later or choose another translation_id."
+    },
+    {
+      "check": "save and fresh-tab reopen retain exact reference, offset, revision and wording",
+      "passed": true,
+      "saved_href": "#read?uid=mn10&offset=0&ref=mn10%2F1&source=2d134ff9ef60f70a1eb03c9370580228811a3070"
+    },
+    {
+      "check": "copy action emits the exact pinned reading link",
+      "passed": true,
+      "clipboard": "test-local write capture, not physical OS clipboard acceptance"
+    },
+    {
+      "check": "existing publisher-only link opens externally without copying its body",
+      "passed": true,
+      "external_navigation": "intercepted and aborted",
+      "body_fetched": false
+    },
+    {
+      "check": "controlled delayed provider failure preserves draft input, focus and original Pāli",
+      "passed": true,
+      "synthetic": true
+    },
+    {
+      "check": "explicit retry keeps the exact selected edition; credited success UI renders",
+      "passed": true,
+      "synthetic_transport_fixture": true,
+      "actual_translation_proof": false
+    },
+    {
+      "check": "existing partial-source scope review and unchecked consent remain mandatory",
+      "passed": true
+    },
+    {
+      "check": "responsive reflow",
+      "passed": true,
+      "CSS_width": 320,
+      "actual_browser_zoom_test": false,
+      "note": "640 CSS px is the layout-width check for a1280px viewport at200%; it is not a physical browser zoom or device test."
+    },
+    {
+      "check": "responsive reflow",
+      "passed": true,
+      "CSS_width": 640,
+      "actual_browser_zoom_test": false,
+      "note": "640 CSS px is the layout-width check for a1280px viewport at200%; it is not a physical browser zoom or device test."
+    }
+  ],
+  "uncaught_page_errors": [],
+  "live_probe_requested": true,
+  "synthetic_source_response_tests_distinct": true,
+  "physical_device_human_screen_reader_or_native_OS_clipboard": false,
+  "seconds": 16.356
+}
