@@ -395,6 +395,10 @@
       "before_sha256": "b386cd017c9979d48151f56265ed0ff2d4c325a960e55ffbbf5ba5b996a1b235",
       "after_sha256": "4e66ff2269a5aa2e31cea0ec46136911a6d78377a58cbb2ee7879c3c36afcaa8"
     },
+    "tests/upatissa-partial.test.mjs": {
+      "before_sha256": "aaf70be2debbe979df3bb897f7e2e7ba3ba6716448cc4ed91e7da9f86d74edec",
+      "after_sha256": "6ca6661365eb841dcadcebc6d6de9a96534bfb980451edd3a51086148981218a"
+    },
     "tests/verse-scope-review.test.mjs": {
       "before_sha256": "4821500d404b852c2573b89d96f52cba79ea6706a14de577751cdabe51aa4186",
       "after_sha256": "695b2e51de464f1565fdd03233bbffe0b899ab7e65e068a084fdccae1e9ae2bb"
@@ -425,7 +429,7 @@
     "tests/verse-scope-python.test.mjs": "98e3fa0fee077e7e885a4ffd66b2c9baf0582823d69213927d73317bc2b37d19"
   },
   "additions": {
-    "scripts/ci-test-partitions.mjs": "2a75b1b89a78a1eb5cdde8b9638a440b2ea7958684f26c8d8341937e3d6721fc",
+    "scripts/ci-test-partitions.mjs": "908fec3d77ef9c75c397dd9dad80b678d1d7be996964999cc4a97df7bf99d009",
     "scripts/ci-test-reporter.mjs": "eeb87f9b07015eb9cf3cd220efb5aafb9a5e8cdb4cd62282ff89c45985f59515"
   },
   "supporting_sources": {
@@ -740,7 +744,7 @@
     "tests/translation-prefix.test.mjs": "0578b334f468c633517e1c12cf60a7da8cf353868c1778566b202de8a02456a1",
     "tests/translation-resolution-notes.test.mjs": "cafd261f709aa2d70d2cea6871f3ba46e1cb16ad993279c67f81d8b855d16d53",
     "tests/translation-selection.test.mjs": "03312f8945f5c75159a7c7d4624d4c887a88532438a47dfe4d3344a31ec69068",
-    "tests/upatissa-partial.test.mjs": "aaf70be2debbe979df3bb897f7e2e7ba3ba6716448cc4ed91e7da9f86d74edec",
+    "tests/upatissa-partial.test.mjs": "6ca6661365eb841dcadcebc6d6de9a96534bfb980451edd3a51086148981218a",
     "tests/variants.test.mjs": "12ff00b62c8e6badf9f74cefa257a204ebce8846f2a138d204eb52b9c421af90",
     "tests/verify-boundaries.test.mjs": "33d24e8d9feded80f663e42cce58d705f34f2ad520ca44041ee5262974d38bf0",
     "tests/verify-english-boundaries.test.mjs": "74b7b4911ab1e6741d63d3118801b11602a0f8dd91b759e4714eae9784deb37a",
@@ -811,6 +815,6 @@
   },
   "case_inventory": {
     "path": "docs/evidence/qa/english381-386/CASE_SOURCE_REVIEW.json",
-    "sha256": "df925a37bb4d069657b174f0f2aa14ba5132efa2d27f1d150c21f6fcd339b983"
+    "sha256": "f31caeae09dce4d2ac5901268c95b0dc977a77db3574ca43c01dbaf02bf1910a"
   }
 }

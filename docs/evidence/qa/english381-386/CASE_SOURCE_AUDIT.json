@@ -379,6 +379,10 @@
       "before_sha256": "b386cd017c9979d48151f56265ed0ff2d4c325a960e55ffbbf5ba5b996a1b235",
       "after_sha256": "4e66ff2269a5aa2e31cea0ec46136911a6d78377a58cbb2ee7879c3c36afcaa8"
     },
+    "tests/upatissa-partial.test.mjs": {
+      "before_sha256": "aaf70be2debbe979df3bb897f7e2e7ba3ba6716448cc4ed91e7da9f86d74edec",
+      "after_sha256": "6ca6661365eb841dcadcebc6d6de9a96534bfb980451edd3a51086148981218a"
+    },
     "tests/verse-scope-review.test.mjs": {
       "before_sha256": "4821500d404b852c2573b89d96f52cba79ea6706a14de577751cdabe51aa4186",
       "after_sha256": "695b2e51de464f1565fdd03233bbffe0b899ab7e65e068a084fdccae1e9ae2bb"
@@ -9187,6 +9191,122 @@
             "registration_ancestors": [],
             "argument_count": 3,
             "options_source": "{timeout:120000}"
+          }
+        ]
+      },
+      "tests/upatissa-partial.test.mjs": {
+        "before_sha256": "aaf70be2debbe979df3bb897f7e2e7ba3ba6716448cc4ed91e7da9f86d74edec",
+        "after_sha256": "6ca6661365eb841dcadcebc6d6de9a96534bfb980451edd3a51086148981218a",
+        "before": [
+          {
+            "name": "Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries",
+            "name_expression": "'Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries'",
+            "line": 41,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed extraction preserves every prose/verse boundary and stanza newline",
+            "name_expression": "'mixed extraction preserves every prose/verse boundary and stanza newline'",
+            "line": 61,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed source rejects missing, extra, reordered or nested children and all unreviewed markup",
+            "name_expression": "'mixed source rejects missing, extra, reordered or nested children and all unreviewed markup'",
+            "line": 73,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices",
+            "name_expression": "'mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices'",
+            "line": 94,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift",
+            "name_expression": "'Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift'",
+            "line": 108,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!python}"
+          },
+          {
+            "name": "optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins",
+            "name_expression": "'optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins'",
+            "line": 146,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!sourceDir}"
+          }
+        ],
+        "after": [
+          {
+            "name": "Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries",
+            "name_expression": "'Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries'",
+            "line": 41,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed extraction preserves every prose/verse boundary and stanza newline",
+            "name_expression": "'mixed extraction preserves every prose/verse boundary and stanza newline'",
+            "line": 61,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed source rejects missing, extra, reordered or nested children and all unreviewed markup",
+            "name_expression": "'mixed source rejects missing, extra, reordered or nested children and all unreviewed markup'",
+            "line": 73,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices",
+            "name_expression": "'mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices'",
+            "line": 94,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift",
+            "name_expression": "'Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift'",
+            "line": 108,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!python}"
+          },
+          {
+            "name": "optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins",
+            "name_expression": "'optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins'",
+            "line": 146,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!sourceDir}"
           }
         ]
       },

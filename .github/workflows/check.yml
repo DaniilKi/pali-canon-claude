@@ -8,7 +8,7 @@ permissions:
   contents: read
 env:
   CI_TEST_BASELINE_INDEX: docs/evidence/qa/english381-386/BASELINE_380_TEST_FILES.json
-  CI_TEST_BASELINE_SHA: d2ee24df022bc6f4d96bb1d0fe057cadcf4423fca3f1367113eb754eae79be48
+  CI_TEST_BASELINE_SHA: f567e0a4db9cebe7b905e57d11f98d5e128567fa3046066c6a8432664e106b9b
 jobs:
   hosted-memory:
     name: Hosted memory budget

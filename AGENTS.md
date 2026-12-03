@@ -83,6 +83,31 @@ bound and native guard refusal controls test the actual ARM policy; the six
 Intel vectors test only the computed historical role. Source review, local
 checks and native all75 acceptance remain separate evidence.
 
+### Bounded Upatissa QA subprocesses
+
+The optional Upatissa consumer reuses `tests/helpers/bounded-python.mjs`:
+10 seconds per interpreter probe and 120 seconds for its unchanged inline
+fixture, preserving the original 2 MiB output cap, inputs, assertions and six
+registered scenarios. Only genuine command absence permits a local skip;
+missing Python in CI, a timeout, signal or failed probe is fatal. Reuse the
+existing bounded QA helpers when adding or touching comparable subprocesses.
+This synchronous helper covers its direct child; it does not provide a new
+process-tree, escaped-descendant or universal wall-clock guarantee.
+
+The current finite V5 changed-from-H list includes Upatissa (98 paths).
+Its fresh source audit has 814 records and explicitly reports the one reviewed
+build-wrapper callback change. The Python fixture body, all six names/options,
+original eight CI QA callbacks, 359-file/2,123-case inventory, 14 support roles,
+269 AP source rows and 34-runtime/39-package domains remain unchanged.
+No arbitrary new support class or historical fixture rewrite follows.
+
+The rejected 2236887 Mac22 run emitted 1,696 cases without a summary; its
+bounded observer closed both pipes and its owned group. Low-CPU Python and
+TAP ordering identify a lead, not a proven Upatissa command or root cause.
+Focused helper/Upatissa checks and a short native probe are separate from
+ordinary sealed preflight and all 75 exact-candidate release gates. Never
+count a cancelled unassigned runner or a diagnostic as release acceptance.
+
 ### Mac Node 20 full-test completion
 
 The dedicated `Run complete Mac20 test inventory` step observes the unchanged

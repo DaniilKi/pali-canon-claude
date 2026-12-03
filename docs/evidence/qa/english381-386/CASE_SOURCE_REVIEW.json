@@ -394,6 +394,10 @@
       "before_sha256": "b386cd017c9979d48151f56265ed0ff2d4c325a960e55ffbbf5ba5b996a1b235",
       "after_sha256": "4e66ff2269a5aa2e31cea0ec46136911a6d78377a58cbb2ee7879c3c36afcaa8"
     },
+    "tests/upatissa-partial.test.mjs": {
+      "before_sha256": "aaf70be2debbe979df3bb897f7e2e7ba3ba6716448cc4ed91e7da9f86d74edec",
+      "after_sha256": "6ca6661365eb841dcadcebc6d6de9a96534bfb980451edd3a51086148981218a"
+    },
     "tests/verse-scope-review.test.mjs": {
       "before_sha256": "4821500d404b852c2573b89d96f52cba79ea6706a14de577751cdabe51aa4186",
       "after_sha256": "695b2e51de464f1565fdd03233bbffe0b899ab7e65e068a084fdccae1e9ae2bb"
@@ -424,7 +428,7 @@
     "tests/verse-scope-python.test.mjs": "98e3fa0fee077e7e885a4ffd66b2c9baf0582823d69213927d73317bc2b37d19"
   },
   "additions": {
-    "scripts/ci-test-partitions.mjs": "2a75b1b89a78a1eb5cdde8b9638a440b2ea7958684f26c8d8341937e3d6721fc",
+    "scripts/ci-test-partitions.mjs": "908fec3d77ef9c75c397dd9dad80b678d1d7be996964999cc4a97df7bf99d009",
     "scripts/ci-test-reporter.mjs": "eeb87f9b07015eb9cf3cd220efb5aafb9a5e8cdb4cd62282ff89c45985f59515"
   },
   "supporting_sources": {
@@ -447,7 +451,7 @@
     "tests/six_boundary_history_acceptance.py": "1d360d565fc9f534fe27bca1dee6388f8faad516ff0ae57803aee6a23162aa55",
     "tests/six_operation_scope_controls.py": "e4bc5488f629b6637a0adec4daf719134abe97ca123897f906da0ac8176ab570"
   },
-  "inventory_sha256": "ef82ccc34f13948cc280ad0afe0048c5b4aa78e974bcc57b1a8e2eed6f722116",
+  "inventory_sha256": "04d2afe2bcef0c58ab58febe2634de516f72b2760533ecb317bec2afb6214122",
   "counts": {
     "baseline_files": 345,
     "preserved_cases": 2092,
@@ -9238,6 +9242,122 @@
           }
         ]
       },
+      "tests/upatissa-partial.test.mjs": {
+        "before_sha256": "aaf70be2debbe979df3bb897f7e2e7ba3ba6716448cc4ed91e7da9f86d74edec",
+        "after_sha256": "6ca6661365eb841dcadcebc6d6de9a96534bfb980451edd3a51086148981218a",
+        "before": [
+          {
+            "name": "Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries",
+            "name_expression": "'Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries'",
+            "line": 41,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed extraction preserves every prose/verse boundary and stanza newline",
+            "name_expression": "'mixed extraction preserves every prose/verse boundary and stanza newline'",
+            "line": 61,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed source rejects missing, extra, reordered or nested children and all unreviewed markup",
+            "name_expression": "'mixed source rejects missing, extra, reordered or nested children and all unreviewed markup'",
+            "line": 73,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices",
+            "name_expression": "'mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices'",
+            "line": 94,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift",
+            "name_expression": "'Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift'",
+            "line": 108,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!python}"
+          },
+          {
+            "name": "optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins",
+            "name_expression": "'optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins'",
+            "line": 146,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!sourceDir}"
+          }
+        ],
+        "after": [
+          {
+            "name": "Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries",
+            "name_expression": "'Upatissa adds one exact partial while preserving all twenty previous descriptors and canonical boundaries'",
+            "line": 41,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed extraction preserves every prose/verse boundary and stanza newline",
+            "name_expression": "'mixed extraction preserves every prose/verse boundary and stanza newline'",
+            "line": 61,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed source rejects missing, extra, reordered or nested children and all unreviewed markup",
+            "name_expression": "'mixed source rejects missing, extra, reordered or nested children and all unreviewed markup'",
+            "line": 73,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices",
+            "name_expression": "'mixed retrieval requires exact consent and keeps finite continuation, source identity and complete notices'",
+            "line": 94,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 2,
+            "options_source": null
+          },
+          {
+            "name": "Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift",
+            "name_expression": "'Upatissa build reserves exact owner/path/author/rights/version and rejects raw, root, Pali, extracted-text or notice drift'",
+            "line": 108,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!python}"
+          },
+          {
+            "name": "optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins",
+            "name_expression": "'optional pinned official Upatissa artifact verifies all mixed body, full notice and root pins'",
+            "line": 146,
+            "column": 1,
+            "registration_ancestors": [],
+            "argument_count": 3,
+            "options_source": "{skip:!sourceDir}"
+          }
+        ]
+      },
       "tests/verse-scope-review.test.mjs": {
         "before_sha256": "4821500d404b852c2573b89d96f52cba79ea6706a14de577751cdabe51aa4186",
         "after_sha256": "695b2e51de464f1565fdd03233bbffe0b899ab7e65e068a084fdccae1e9ae2bb",
@@ -10426,7 +10546,7 @@
   "evidence": [
     {
       "path": "docs/evidence/qa/english381-386/CASE_SOURCE_AUDIT.json",
-      "sha256": "64896179056d4722bae6b780ceb2dacbaa6d7c4da4a3da4cc783d49069d0cd34"
+      "sha256": "08d5accc9639f1a9e847b1ab38b3aa7dda97dbf2ec349212ae25c18ebc2fff57"
     }
   ],
   "partition_suites": [
