@@ -148,7 +148,7 @@
     },
     "tests/ci-test-partitions.test.mjs": {
       "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-      "after_sha256": "82630c29a63cc4fc006027ef77cfaa45f4f5421599b4a598273f14083764d0b6"
+      "after_sha256": "8b61f5e12da044f7bd1dd55f0aa4409d5abd2a8df473537ff167c253fac39bfc"
     },
     "tests/current333-uri-bindings.test.mjs": {
       "before_sha256": "9c63b6bed7aa68d7407fb089f91488b31a670619ae38faaf91667c8f59e2cac1",
@@ -447,7 +447,7 @@
     "tests/six_boundary_history_acceptance.py": "1d360d565fc9f534fe27bca1dee6388f8faad516ff0ae57803aee6a23162aa55",
     "tests/six_operation_scope_controls.py": "e4bc5488f629b6637a0adec4daf719134abe97ca123897f906da0ac8176ab570"
   },
-  "inventory_sha256": "378a5d374808fbbd7d50f3e9b5a51efcdba0929f9ca270e7399ce443ca255200",
+  "inventory_sha256": "b7e85c8c187fb2876090279a4498ed7b86ff4e9234597d2fd6dee41f1efac286",
   "counts": {
     "baseline_files": 345,
     "preserved_cases": 2092,
@@ -3608,7 +3608,7 @@
       },
       "tests/ci-test-partitions.test.mjs": {
         "before_sha256": "394ce3381df59d5de0b4964e3b67e85cbfbfcfa0015fc9b7193c26b563c87b56",
-        "after_sha256": "82630c29a63cc4fc006027ef77cfaa45f4f5421599b4a598273f14083764d0b6",
+        "after_sha256": "8b61f5e12da044f7bd1dd55f0aa4409d5abd2a8df473537ff167c253fac39bfc",
         "before": [
           {
             "name": "complete sorted discovery and finite additions reject omissions substitution and nonregular files",
@@ -10426,7 +10426,7 @@
   "evidence": [
     {
       "path": "docs/evidence/qa/english381-386/CASE_SOURCE_AUDIT.json",
-      "sha256": "3d537cba4757e6e4f919fb67fae657c8e4f91ad665f967dc14afb852a256c357"
+      "sha256": "55a7e16501d42fe0f6bf9fd73a91ae3973e078271a6257032637c0ad4bf9de32"
     }
   ],
   "partition_suites": [

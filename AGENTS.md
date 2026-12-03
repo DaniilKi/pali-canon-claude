@@ -46,7 +46,29 @@ for physical-device, human screen-reader and signed-in-host checks. Browser
 downloads/PWA and account sync remain unsupported. Local Git preparation success
 is not a complete monthly upstream-refresh result.
 
-### Native conformance observation before the next promotion attempt
+### Mac Node 22 full-test completion
+
+The existing Mac Node 22 CI step observes the unchanged public `npm test`
+command. It authenticates all 359 test files and requires the independently
+reviewed 2,123-case/status trace, natural exit zero, both pipe closures within
+1,780 seconds, and verified absence of its owned process group. Cleanup stops
+at 1,788 seconds with final-observation headroom inside the 1,800-second step.
+The work cutoff is stricter than the earlier external-only limit. The observer
+changes the parent/session/pipes; no performance cause or universal timing
+guarantee follows from the successful diagnostic. Mac Node 20, the public test
+runner, Linux references and Windows partition/aggregation policies stay intact.
+
+The current workflow predicate must reject a missing or altered observer.
+Historical predicates and refusal loops run on the authenticated finite inverse;
+never use a stale-workflow fallback as current acceptance. Preserve all eight
+original callbacks. `CURRENT_SEVEN421429_WORKFLOW_SHA` is a compatibility name
+for the current normalized workflow; the earlier `311b` pin has a separate
+pre-observer role. Normalize only the global index digest. The inline observer
+reads that trusted workflow-global digest and verifies the fixed index path.
+Review the full Mac case oracle when the registered test inventory changes.
+One native-leg completion record never approves the whole 75-job release.
+
+### Historical native-conformance observation (November 28)
 
 Candidate `421f453` passed 74 of 75 required jobs: all eight Windows partitions and
 four full Linux/macOS references passed, but Windows22's first synthetic
