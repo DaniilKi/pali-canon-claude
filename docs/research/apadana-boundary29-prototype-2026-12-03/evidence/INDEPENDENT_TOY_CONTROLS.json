@@ -1,0 +1,134 @@
+{
+  "schema": "boundary29-independent-toy-control-results-v1",
+  "scope": "Only AST-extracted pure functions over tiny invented two-component/five-UID data; no production namespace binding or source/repair/Builder/project execution.",
+  "controls": [
+    {
+      "name": "positive_all_components_then_idempotent",
+      "result": "PASS"
+    },
+    {
+      "name": "strict_inverse_old_and_new_no_input_mutation",
+      "result": "PASS"
+    },
+    {
+      "name": "uniform_preannotation_pts_absence_preserved",
+      "result": "PASS"
+    },
+    {
+      "name": "mixed_partial_target_0",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "mixed_partial_target_1",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "mixed_partial_target_2",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "mixed_partial_target_3",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "mixed_partial_target_4",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "typed_or_extra_metadata_start_bool",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "typed_or_extra_metadata_start_float",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "typed_or_extra_metadata_extra_str",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "typed_or_extra_metadata_pts_dict",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "foreign_namespace_late_target",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "mixed_pts_target_presence",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "late_preserved_record_drift",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "late_second_book_text",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "late_second_book_notes",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "late_second_book_pages",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "missing_second_book",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "duplicate_source_book",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "missing_target",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "duplicate_target",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "outsider_overlap",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "nested_dependency_shares_passage_with",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "nested_dependency_members",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "nested_dependency_group",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "nested_dependency_parent",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "bad_second_union_declaration",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "unbound_revision_first",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "unbound_oracle_first",
+      "result": "PASS_REFUSED_BEFORE_ANY_MUTATION"
+    },
+    {
+      "name": "strict_inverse_unrelated_whole_canon_drift",
+      "result": "PASS_REFUSED"
+    }
+  ],
+  "count": 31,
+  "failures": 0,
+  "input_or_proposal_files_modified": false,
+  "author_tests_executed": false
+}

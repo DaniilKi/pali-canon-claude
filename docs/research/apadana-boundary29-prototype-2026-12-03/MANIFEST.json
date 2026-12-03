@@ -1,0 +1,130 @@
+{
+  "schema": "public-boundary29-prototype-export-v1",
+  "status": "DOCS_ONLY_PREPARED_PROTOTYPE_NOT_ACTIVATED",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6094,
+      "sha256": "e6de4a7c74cab1aab481065de1b621df9679e349fdf3696f91d5101b87be426b"
+    },
+    {
+      "path": "evidence/ACTUAL_REPAIR_SUMMARY.json",
+      "bytes": 5656,
+      "sha256": "f956a6965576251c4cf59f907d340641f3b6fc129888e9d5bc9819f0987fa823"
+    },
+    {
+      "path": "evidence/BUILDER_SUMMARY.json",
+      "bytes": 2792,
+      "sha256": "6eac2cf115c68d77c2a0c8366b1e44cbe093b4a573927373f6d82127633ed3c9"
+    },
+    {
+      "path": "evidence/IMPLEMENTATION_SYNTHETIC.json",
+      "bytes": 1495,
+      "sha256": "30962175cf989efe76fe53efce6bb003b483d3a72c0b49f18da175b5fd81bfb1"
+    },
+    {
+      "path": "evidence/INDEPENDENT_TOY_CONTROLS.json",
+      "bytes": 3628,
+      "sha256": "d878ae33ca31766969d852f81fba30e948db6b9fa8c9b4a1bb11b29745d49d04"
+    },
+    {
+      "path": "evidence/ORIGIN_RECEIPTS.json",
+      "bytes": 1320,
+      "sha256": "1d92643ea7b8f7e6e962cdabc47638725ed21d33ba6098441e248158034764a0"
+    },
+    {
+      "path": "evidence/PREANNOTATION_HOOK_PROOF.json",
+      "bytes": 1585,
+      "sha256": "d647e33a46d3fd869b7cc67a1e55196145d00e107dcd8fe6d3ead2fb893b1ff5"
+    },
+    {
+      "path": "oracle/EXPECTED_RECORDS.json",
+      "bytes": 60758,
+      "sha256": "07c3db24d8472416b68d1a1dc26f3785a5446aa6ef755dc9165404b04fae59c2"
+    },
+    {
+      "path": "policy-proposal/INPUTS.json",
+      "bytes": 7316,
+      "sha256": "120a0576cd0c7c0f6f61ee94906c58f31d07e723bcedfa099df1c96d0ba057a9"
+    },
+    {
+      "path": "policy-proposal/POLICY_TESTS.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "policy-proposal/POLICY_TESTS.txt",
+      "bytes": 4019,
+      "sha256": "f6ffddf3c0b2ea34362ca09189ea185930d35e1247ea1b2d5bc72fa10a8859ec"
+    },
+    {
+      "path": "policy-proposal/POLICY_TEST_RECEIPT.json",
+      "bytes": 851,
+      "sha256": "0071c1273da09c1ff20291d1e02209bff9a19569d97c4a48a5084c1c3170dceb"
+    },
+    {
+      "path": "policy-proposal/PRESERVED_TAGS.json",
+      "bytes": 5880,
+      "sha256": "2e80e5372c919146f55a5b077e135e4d208ca06e12ade34697a3a7d95e9e3e8a"
+    },
+    {
+      "path": "policy-proposal/README.md",
+      "bytes": 7074,
+      "sha256": "1607a2b89d8903a80c23073679d73ee67052e214dd116b92abbb40d71e2a3b1d"
+    },
+    {
+      "path": "policy-proposal/analyse-guard-order-separate.patch",
+      "bytes": 1489,
+      "sha256": "7717b9e1d40ed402903ddf1c976fc118c04f75a908488162e0310c4316fd254e"
+    },
+    {
+      "path": "policy-proposal/baseline-policy.mjs",
+      "bytes": 5493,
+      "sha256": "c363c1633ce2092a39b5e5a86ccc5204e58fd77701c91f09780146e893ccf271"
+    },
+    {
+      "path": "policy-proposal/locator-policy.patch",
+      "bytes": 2910,
+      "sha256": "47a70092d389020eead55140da1d72355b7f17167c5f753a3e9e70f90945d060"
+    },
+    {
+      "path": "policy-proposal/policy.test.mjs",
+      "bytes": 11548,
+      "sha256": "2a5d897865e29be14db965808020c3b79474c882144feeb61f2315af955c4854"
+    },
+    {
+      "path": "policy-proposal/proposed-policy.mjs",
+      "bytes": 7292,
+      "sha256": "a70c08f5a446007a9915aefe15596bb44dfa8d6e5f2584cabfd602502558503b"
+    },
+    {
+      "path": "targeted-validated/apadana_thera_boundary29_spans.py",
+      "bytes": 68552,
+      "sha256": "1db1a4e6a0ef8dbb66622ed55292b212ad6b01bafa5d91c6a8b9842c83ae2f4a"
+    },
+    {
+      "path": "targeted-validated/repair_apadana_thera_boundary29_spans.py",
+      "bytes": 10183,
+      "sha256": "7bc8ddcc35b0b47a6d3e34a6e20e86290bdf7bd2b4f0fd418345f2104f4a4ebf"
+    },
+    {
+      "path": "unbound-proposal/apadana_thera_boundary29_spans.py",
+      "bytes": 68465,
+      "sha256": "a5aea1fdba262d4275437e187f869c2db37f2d91b903e5b84f3a551d67cb77f7"
+    },
+    {
+      "path": "unbound-proposal/repair_apadana_thera_boundary29_spans.py",
+      "bytes": 10183,
+      "sha256": "7bc8ddcc35b0b47a6d3e34a6e20e86290bdf7bd2b4f0fd418345f2104f4a4ebf"
+    },
+    {
+      "path": "unbound-proposal/test_boundary29_synthetic.py",
+      "bytes": 13875,
+      "sha256": "0f498489ecaefd73b381dbd5e7ffc0f96aa6e3375f8e705d918d9050ed25c54a"
+    }
+  ],
+  "payload_bytes": 308458,
+  "contains_full_corpus": false,
+  "contains_English_source_bodies": false,
+  "contains_private_study_data": false
+}

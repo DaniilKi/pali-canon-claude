@@ -1,0 +1,2347 @@
+{
+  "schema": "boundary29-independent-closed-record-oracle-v1",
+  "status": "SOURCE_REFERENCE_COMPOSITION_ONLY_PENDING_GENUINE_BUILDER_PTS_PARITY",
+  "base_canonical_logical_sha256": "883d62fbf6cbb7333f9968ee1a906a34ae337024ee1e0cab47e7fc69beb8350a",
+  "index_revision": "apadana-thera-boundary29-v1",
+  "locator_revision": "2d134ff9ef60f70a1eb03c9370580228811a3070-apadana-thera-boundary29-v1",
+  "record_key_policy": "Retain exact existing record key order; append index_revision last, consistent with current annotated repair record serialization. No corpus body emitted.",
+  "components": [
+    {
+      "book": 36,
+      "uids": [
+        "tha-ap160",
+        "tha-ap161"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap160",
+          "right": "tha-ap161",
+          "old": 6603,
+          "source": 6599
+        }
+      ],
+      "union": [
+        6576,
+        6616
+      ],
+      "union_tuple_count": 40,
+      "union_sha256": "2f3d1d8c2aadb27c026e23e6ba0531f0f91301af255c197c13b48f6dd65c74b3",
+      "old_records": [
+        {
+          "id": "tha-ap160",
+          "book": 36,
+          "start": 6576,
+          "end": 6603,
+          "title": "Nāgapupphiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 160",
+          "vri": "39–46",
+          "pts": {
+            "volume": 1,
+            "page": 179,
+            "end_page": 180
+          }
+        },
+        {
+          "id": "tha-ap161",
+          "book": 36,
+          "start": 6603,
+          "end": 6616,
+          "title": "Punnāgapupphiyattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 161",
+          "vri": "47–50",
+          "pts": {
+            "volume": 1,
+            "page": 180,
+            "end_page": 180
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap160",
+          "book": 36,
+          "start": 6576,
+          "end": 6599,
+          "title": "Nāgapupphiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 160",
+          "vri": "39–45",
+          "pts": {
+            "volume": 1,
+            "page": 179,
+            "end_page": 179
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap161",
+          "book": 36,
+          "start": 6599,
+          "end": 6616,
+          "title": "Punnāgapupphiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 161",
+          "vri": "46–50",
+          "pts": {
+            "volume": 1,
+            "page": 179,
+            "end_page": 180
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap160",
+          "title_source_block": 6576,
+          "title_tuple_sha256": "d490017c5655e876578ce9ed8dc3418d8d9c2fb63a217e5cfd2b5d1579e6d35c",
+          "numbered_labels": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ],
+          "carried_P_at_start": "1.179",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "1.179",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 1,
+            "page": 179,
+            "end_page": 179
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap161",
+          "title_source_block": 6599,
+          "title_tuple_sha256": "2388ab6a54bc83bf6246d281e3a7661743a8865d4ee41173b58a4075c6314e4f",
+          "numbered_labels": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50"
+          ],
+          "carried_P_at_start": "1.179",
+          "first_P_inside": "1.180",
+          "last_P_inside_or_start": "1.180",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 1,
+            "page": 179,
+            "end_page": 180
+          },
+          "pts_changed": true
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 36,
+      "uids": [
+        "tha-ap381",
+        "tha-ap382"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap381",
+          "right": "tha-ap382",
+          "old": 10914,
+          "source": 10910
+        }
+      ],
+      "union": [
+        10895,
+        10933
+      ],
+      "union_tuple_count": 38,
+      "union_sha256": "9d3fbf32b3cfabe69b33ce4f3dc2a4ecc199aa8735f8de5a5b6fc658b7134046",
+      "old_records": [
+        {
+          "id": "tha-ap381",
+          "book": 36,
+          "start": 10895,
+          "end": 10914,
+          "title": "Sumanadāmiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 381",
+          "vri": "48–53",
+          "pts": {
+            "volume": 1,
+            "page": 293,
+            "end_page": 294
+          }
+        },
+        {
+          "id": "tha-ap382",
+          "book": 36,
+          "start": 10914,
+          "end": 10933,
+          "title": "Kāsumāriphaladāyakattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 382",
+          "vri": "54–58",
+          "pts": {
+            "volume": 1,
+            "page": 294,
+            "end_page": 294
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap381",
+          "book": 36,
+          "start": 10895,
+          "end": 10910,
+          "title": "Sumanadāmiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 381",
+          "vri": "48–52",
+          "pts": {
+            "volume": 1,
+            "page": 293,
+            "end_page": 293
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap382",
+          "book": 36,
+          "start": 10910,
+          "end": 10933,
+          "title": "Kāsumāriphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 382",
+          "vri": "53–58",
+          "pts": {
+            "volume": 1,
+            "page": 293,
+            "end_page": 294
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap381",
+          "title_source_block": 10895,
+          "title_tuple_sha256": "d353d8b4d509d735f68fec56eb38b7da808568c8c61ef1d9ddc23ea8122e8d90",
+          "numbered_labels": [
+            "48",
+            "49",
+            "50",
+            "51",
+            "52"
+          ],
+          "carried_P_at_start": "1.293",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "1.293",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 1,
+            "page": 293,
+            "end_page": 293
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap382",
+          "title_source_block": 10910,
+          "title_tuple_sha256": "10f0e24fa21ada7e2dec2165e1336c841cf1611703df9044b9d6492afd5140f1",
+          "numbered_labels": [
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58"
+          ],
+          "carried_P_at_start": "1.293",
+          "first_P_inside": "1.294",
+          "last_P_inside_or_start": "1.294",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 1,
+            "page": 293,
+            "end_page": 294
+          },
+          "pts_changed": true
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap462",
+        "tha-ap463"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap462",
+          "right": "tha-ap463",
+          "old": 1302,
+          "source": 1297
+        }
+      ],
+      "union": [
+        1275,
+        1317
+      ],
+      "union_tuple_count": 42,
+      "union_sha256": "d534eec243cc41add195110f4ae438f87d4f9107b03990e2e426fe2d0d56baa8",
+      "old_records": [
+        {
+          "id": "tha-ap462",
+          "book": 37,
+          "start": 1275,
+          "end": 1302,
+          "title": "Gandhapūjakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 462",
+          "vri": "63–1",
+          "pts": {
+            "volume": 2,
+            "page": 406,
+            "end_page": 407
+          }
+        },
+        {
+          "id": "tha-ap463",
+          "book": 37,
+          "start": 1302,
+          "end": 1317,
+          "title": "Sālakusumiyattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 463",
+          "vri": "2–5",
+          "pts": {
+            "volume": 2,
+            "page": 407,
+            "end_page": 407
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap462",
+          "book": 37,
+          "start": 1275,
+          "end": 1297,
+          "title": "Gandhapūjakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 462",
+          "vri": "63–67",
+          "pts": {
+            "volume": 2,
+            "page": 406,
+            "end_page": 407
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap463",
+          "book": 37,
+          "start": 1297,
+          "end": 1317,
+          "title": "Sālakusumiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 463",
+          "vri": "1–5",
+          "pts": {
+            "volume": 2,
+            "page": 407,
+            "end_page": 407
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap462",
+          "title_source_block": 1275,
+          "title_tuple_sha256": "a0081407bb66447f3d74ac761dcb51198014f8e64caaa7e7a21b7dfedce9599a",
+          "numbered_labels": [
+            "63",
+            "64",
+            "65",
+            "66",
+            "67"
+          ],
+          "carried_P_at_start": "2.406",
+          "first_P_inside": "2.407",
+          "last_P_inside_or_start": "2.407",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 406,
+            "end_page": 407
+          },
+          "pts_changed": false
+        },
+        {
+          "id": "tha-ap463",
+          "title_source_block": 1298,
+          "title_tuple_sha256": "c717c1426cd1da7cacda2a87ac9684c6e68b4b12172e73e6f4770c8abcef04be",
+          "numbered_labels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "carried_P_at_start": "2.407",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.407",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 407,
+            "end_page": 407
+          },
+          "pts_changed": false
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap467",
+        "tha-ap468"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap467",
+          "right": "tha-ap468",
+          "old": 1385,
+          "source": 1381
+        }
+      ],
+      "union": [
+        1365,
+        1400
+      ],
+      "union_tuple_count": 35,
+      "union_sha256": "df13301d7c3d5e4ef953044b99c2ab2ec64c9dc3bc52f0d3c66739dcd8c907fd",
+      "old_records": [
+        {
+          "id": "tha-ap467",
+          "book": 37,
+          "start": 1365,
+          "end": 1385,
+          "title": "Sumanatālavaṇṭiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 467",
+          "vri": "21–26",
+          "pts": {
+            "volume": 2,
+            "page": 408,
+            "end_page": 409
+          }
+        },
+        {
+          "id": "tha-ap468",
+          "book": 37,
+          "start": 1385,
+          "end": 1400,
+          "title": "Avaṭaphaliyattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 468",
+          "vri": "27–31",
+          "pts": {
+            "volume": 2,
+            "page": 409,
+            "end_page": 409
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap467",
+          "book": 37,
+          "start": 1365,
+          "end": 1381,
+          "title": "Sumanatālavaṇṭiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 467",
+          "vri": "21–25",
+          "pts": {
+            "volume": 2,
+            "page": 408,
+            "end_page": 408
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap468",
+          "book": 37,
+          "start": 1381,
+          "end": 1400,
+          "title": "Avaṭaphaliyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 468",
+          "vri": "26–31",
+          "pts": {
+            "volume": 2,
+            "page": 408,
+            "end_page": 409
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap467",
+          "title_source_block": 1365,
+          "title_tuple_sha256": "10727152590e0dfe22fd40c1e3d83afde78f9fe76a7ac5891fbf7f42543444cb",
+          "numbered_labels": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ],
+          "carried_P_at_start": "2.408",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.408",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 408,
+            "end_page": 408
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap468",
+          "title_source_block": 1381,
+          "title_tuple_sha256": "947257a5d37deef281d3191974e5b2e6d742e9127342617ced2e927423917782",
+          "numbered_labels": [
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31"
+          ],
+          "carried_P_at_start": "2.408",
+          "first_P_inside": "2.409",
+          "last_P_inside_or_start": "2.409",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 408,
+            "end_page": 409
+          },
+          "pts_changed": true
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap484",
+        "tha-ap485"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap484",
+          "right": "tha-ap485",
+          "old": 1926,
+          "source": 1922
+        }
+      ],
+      "union": [
+        1867,
+        1980
+      ],
+      "union_tuple_count": 113,
+      "union_sha256": "3d952deee6c8b46959d86cb386338cffdd05778272518f8c17d0eea807f9ef15",
+      "old_records": [
+        {
+          "id": "tha-ap484",
+          "book": 37,
+          "start": 1867,
+          "end": 1926,
+          "title": "Buddhasaññakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 484",
+          "vri": "9–27",
+          "pts": {
+            "volume": 2,
+            "page": 419,
+            "end_page": 420
+          }
+        },
+        {
+          "id": "tha-ap485",
+          "book": 37,
+          "start": 1926,
+          "end": 1980,
+          "title": "Bhisadāyakattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 485",
+          "vri": "28–45",
+          "pts": {
+            "volume": 2,
+            "page": 420,
+            "end_page": 421
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap484",
+          "book": 37,
+          "start": 1867,
+          "end": 1922,
+          "title": "Buddhasaññakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 484",
+          "vri": "9–26",
+          "pts": {
+            "volume": 2,
+            "page": 419,
+            "end_page": 420
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap485",
+          "book": 37,
+          "start": 1922,
+          "end": 1980,
+          "title": "Bhisadāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 485",
+          "vri": "27–45",
+          "pts": {
+            "volume": 2,
+            "page": 420,
+            "end_page": 421
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap484",
+          "title_source_block": 1867,
+          "title_tuple_sha256": "f7050936a014adcb51e93768daceee0e646db3bcb42d8eb73b6fed3aa62b4d63",
+          "numbered_labels": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+          ],
+          "carried_P_at_start": "2.419",
+          "first_P_inside": "2.420",
+          "last_P_inside_or_start": "2.420",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 419,
+            "end_page": 420
+          },
+          "pts_changed": false
+        },
+        {
+          "id": "tha-ap485",
+          "title_source_block": 1922,
+          "title_tuple_sha256": "325ec7f2a59d513b1fbafde7aec1e66cf366ff533c5ada5d9f813a9819c6febb",
+          "numbered_labels": [
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ],
+          "carried_P_at_start": "2.420",
+          "first_P_inside": "2.421",
+          "last_P_inside_or_start": "2.421",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 420,
+            "end_page": 421
+          },
+          "pts_changed": false
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap494",
+        "tha-ap495"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap494",
+          "right": "tha-ap495",
+          "old": 2573,
+          "source": 2569
+        }
+      ],
+      "union": [
+        2547,
+        2600
+      ],
+      "union_tuple_count": 53,
+      "union_sha256": "75036fb6415a6ec3423de0bacbd8f70014b50025a76066ddd52c20a97a8cd3e2",
+      "old_records": [
+        {
+          "id": "tha-ap494",
+          "book": 37,
+          "start": 2547,
+          "end": 2573,
+          "title": "Paṃsukūlapūjakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 494",
+          "vri": "8–15",
+          "pts": {
+            "volume": 2,
+            "page": 434,
+            "end_page": 434
+          }
+        },
+        {
+          "id": "tha-ap495",
+          "book": 37,
+          "start": 2573,
+          "end": 2600,
+          "title": "Koraṇḍapupphiyattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 495",
+          "vri": "16–24",
+          "pts": {
+            "volume": 2,
+            "page": 434,
+            "end_page": 435
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap494",
+          "book": 37,
+          "start": 2547,
+          "end": 2569,
+          "title": "Paṃsukūlapūjakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 494",
+          "vri": "8–14",
+          "pts": {
+            "volume": 2,
+            "page": 434,
+            "end_page": 434
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap495",
+          "book": 37,
+          "start": 2569,
+          "end": 2600,
+          "title": "Koraṇḍapupphiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 495",
+          "vri": "15–24",
+          "pts": {
+            "volume": 2,
+            "page": 434,
+            "end_page": 435
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap494",
+          "title_source_block": 2547,
+          "title_tuple_sha256": "77d63e2fffad445e8943f43724138684f2e3e3d24bc89dc9050589179952af19",
+          "numbered_labels": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "carried_P_at_start": "2.434",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.434",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 434,
+            "end_page": 434
+          },
+          "pts_changed": false
+        },
+        {
+          "id": "tha-ap495",
+          "title_source_block": 2569,
+          "title_tuple_sha256": "9881586ab4cce56448cfae6d5de00451b505edd12ba04865bdc313dee946d74d",
+          "numbered_labels": [
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "carried_P_at_start": "2.434",
+          "first_P_inside": "2.435",
+          "last_P_inside_or_start": "2.435",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 434,
+            "end_page": 435
+          },
+          "pts_changed": false
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap500",
+        "tha-ap501"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap500",
+          "right": "tha-ap501",
+          "old": 2814,
+          "source": 2810
+        }
+      ],
+      "union": [
+        2700,
+        2844
+      ],
+      "union_tuple_count": 144,
+      "union_sha256": "44cf2f69a25c6f66d0848674a2225a112a4c2b6b3be782f39f25c14cd53e4e3d",
+      "old_records": [
+        {
+          "id": "tha-ap500",
+          "book": 37,
+          "start": 2700,
+          "end": 2814,
+          "title": "Pulinathūpiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 500",
+          "vri": "57–93",
+          "pts": {
+            "volume": 2,
+            "page": 437,
+            "end_page": 440
+          }
+        },
+        {
+          "id": "tha-ap501",
+          "book": 37,
+          "start": 2814,
+          "end": 2844,
+          "title": "Naḷakuṭidāyakattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 501",
+          "vri": "94–103",
+          "pts": {
+            "volume": 2,
+            "page": 440,
+            "end_page": 440
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap500",
+          "book": 37,
+          "start": 2700,
+          "end": 2810,
+          "title": "Pulinathūpiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 500",
+          "vri": "57–92",
+          "pts": {
+            "volume": 2,
+            "page": 437,
+            "end_page": 439
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap501",
+          "book": 37,
+          "start": 2810,
+          "end": 2844,
+          "title": "Naḷakuṭidāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 501",
+          "vri": "93–103",
+          "pts": {
+            "volume": 2,
+            "page": 439,
+            "end_page": 440
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap500",
+          "title_source_block": 2700,
+          "title_tuple_sha256": "381e887af2541defb416590f2168b11c2e5c1814f65f0885ce5e4126f1b2b396",
+          "numbered_labels": [
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "86",
+            "87",
+            "88",
+            "89",
+            "90",
+            "91",
+            "92"
+          ],
+          "carried_P_at_start": "2.437",
+          "first_P_inside": "2.438",
+          "last_P_inside_or_start": "2.439",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 437,
+            "end_page": 439
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap501",
+          "title_source_block": 2810,
+          "title_tuple_sha256": "8a664e7fffbccf426425a8c7b61dbe96f4bfa3120adb4a39ee499e3ee0c34168",
+          "numbered_labels": [
+            "93",
+            "94",
+            "95",
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103"
+          ],
+          "carried_P_at_start": "2.439",
+          "first_P_inside": "2.440",
+          "last_P_inside_or_start": "2.440",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 439,
+            "end_page": 440
+          },
+          "pts_changed": true
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap504",
+        "tha-ap505"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap504",
+          "right": "tha-ap505",
+          "old": 3038,
+          "source": 3034
+        }
+      ],
+      "union": [
+        2997,
+        3053
+      ],
+      "union_tuple_count": 56,
+      "union_sha256": "b5db3b911d34ea8534134bb45f17e14e3202211b120baee475cdce1d8dd17db0",
+      "old_records": [
+        {
+          "id": "tha-ap504",
+          "book": 37,
+          "start": 2997,
+          "end": 3038,
+          "title": "Ekapattadāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 504",
+          "vri": "39–51",
+          "pts": {
+            "volume": 2,
+            "page": 444,
+            "end_page": 445
+          }
+        },
+        {
+          "id": "tha-ap505",
+          "book": 37,
+          "start": 3038,
+          "end": 3053,
+          "title": "Kāsumāraphaliyattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 505",
+          "vri": "52–56",
+          "pts": {
+            "volume": 2,
+            "page": 445,
+            "end_page": 445
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap504",
+          "book": 37,
+          "start": 2997,
+          "end": 3034,
+          "title": "Ekapattadāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 504",
+          "vri": "39–50",
+          "pts": {
+            "volume": 2,
+            "page": 444,
+            "end_page": 444
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap505",
+          "book": 37,
+          "start": 3034,
+          "end": 3053,
+          "title": "Kāsumāraphaliyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 505",
+          "vri": "51–56",
+          "pts": {
+            "volume": 2,
+            "page": 444,
+            "end_page": 445
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap504",
+          "title_source_block": 2997,
+          "title_tuple_sha256": "94e0566fedc15ecda228cbbbdde7115f78227119dd6b4abee81790df98ab03f0",
+          "numbered_labels": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50"
+          ],
+          "carried_P_at_start": "2.444",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.444",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 444,
+            "end_page": 444
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap505",
+          "title_source_block": 3034,
+          "title_tuple_sha256": "361717fc5529c126630c2ea6c61b0f7d7f41628289a1dc385643b0adaa771132",
+          "numbered_labels": [
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56"
+          ],
+          "carried_P_at_start": "2.444",
+          "first_P_inside": "2.445",
+          "last_P_inside_or_start": "2.445",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 444,
+            "end_page": 445
+          },
+          "pts_changed": true
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap508",
+        "tha-ap509",
+        "tha-ap510",
+        "tha-ap511"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap508",
+          "right": "tha-ap509",
+          "old": 3111,
+          "source": 3107
+        },
+        {
+          "left": "tha-ap509",
+          "right": "tha-ap510",
+          "old": 3130,
+          "source": 3126
+        },
+        {
+          "left": "tha-ap510",
+          "right": "tha-ap511",
+          "old": 3146,
+          "source": 3142
+        }
+      ],
+      "union": [
+        3088,
+        3161
+      ],
+      "union_tuple_count": 73,
+      "union_sha256": "3ce403b4c3e415edd65e757aaf70404a86d2bc98546cbacace98bafa6924b6df",
+      "old_records": [
+        {
+          "id": "tha-ap508",
+          "book": 37,
+          "start": 3088,
+          "end": 3111,
+          "title": "Mātuluṅgaphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 508",
+          "vri": "68–74",
+          "pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 446
+          }
+        },
+        {
+          "id": "tha-ap509",
+          "book": 37,
+          "start": 3111,
+          "end": 3130,
+          "title": "Ajeliphaladāyakattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 509",
+          "vri": "75–80",
+          "pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 447
+          }
+        },
+        {
+          "id": "tha-ap510",
+          "book": 37,
+          "start": 3130,
+          "end": 3146,
+          "title": "Amodaphaliyattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 510",
+          "vri": "81–85",
+          "pts": {
+            "volume": 2,
+            "page": 447,
+            "end_page": 447
+          }
+        },
+        {
+          "id": "tha-ap511",
+          "book": 37,
+          "start": 3146,
+          "end": 3161,
+          "title": "Tālaphaladāyakattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 511",
+          "vri": "86–90",
+          "pts": {
+            "volume": 2,
+            "page": 447,
+            "end_page": 447
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap508",
+          "book": 37,
+          "start": 3088,
+          "end": 3107,
+          "title": "Mātuluṅgaphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 508",
+          "vri": "68–73",
+          "pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 446
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap509",
+          "book": 37,
+          "start": 3107,
+          "end": 3126,
+          "title": "Ajeliphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 509",
+          "vri": "74–79",
+          "pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 446
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap510",
+          "book": 37,
+          "start": 3126,
+          "end": 3142,
+          "title": "Amodaphaliyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 510",
+          "vri": "80–84",
+          "pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 447
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap511",
+          "book": 37,
+          "start": 3142,
+          "end": 3161,
+          "title": "Tālaphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 511",
+          "vri": "85–90",
+          "pts": {
+            "volume": 2,
+            "page": 447,
+            "end_page": 447
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap508",
+          "title_source_block": 3088,
+          "title_tuple_sha256": "157dee085cc305a940da2accc58b007aa5f270d59fbbfbf02e5c706dba270e24",
+          "numbered_labels": [
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73"
+          ],
+          "carried_P_at_start": "2.446",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.446",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 446
+          },
+          "pts_changed": false
+        },
+        {
+          "id": "tha-ap509",
+          "title_source_block": 3107,
+          "title_tuple_sha256": "d355a7c7462fd0def7a862c9d7294057ce481f353d7b118dfbfb6d06147a59ac",
+          "numbered_labels": [
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79"
+          ],
+          "carried_P_at_start": "2.446",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.446",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 446
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap510",
+          "title_source_block": 3126,
+          "title_tuple_sha256": "1bf3cf6ab7b62baa7d7074fe42db25449161dcdf68bd50f36f4e6bf3d4f0e59c",
+          "numbered_labels": [
+            "80",
+            "81",
+            "82",
+            "83",
+            "84"
+          ],
+          "carried_P_at_start": "2.446",
+          "first_P_inside": "2.447",
+          "last_P_inside_or_start": "2.447",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 446,
+            "end_page": 447
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap511",
+          "title_source_block": 3142,
+          "title_tuple_sha256": "d2d43bc054961c18dd4cbc27961d87b38e2c044e5b797ccd8888d644fc65d8cf",
+          "numbered_labels": [
+            "85",
+            "86",
+            "87",
+            "88",
+            "89",
+            "90"
+          ],
+          "carried_P_at_start": "2.447",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.447",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 447,
+            "end_page": 447
+          },
+          "pts_changed": false
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap521",
+        "tha-ap522"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap521",
+          "right": "tha-ap522",
+          "old": 3443,
+          "source": 3439
+        }
+      ],
+      "union": [
+        3357,
+        3464
+      ],
+      "union_tuple_count": 107,
+      "union_sha256": "d6f0887158930362fc587f669549cb046f7d3a03877a5a942565b8bcbe761425",
+      "old_records": [
+        {
+          "id": "tha-ap521",
+          "book": 37,
+          "start": 3357,
+          "end": 3443,
+          "title": "Sabbaphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 521",
+          "vri": "51–78",
+          "pts": {
+            "volume": 2,
+            "page": 451,
+            "end_page": 453
+          }
+        },
+        {
+          "id": "tha-ap522",
+          "book": 37,
+          "start": 3443,
+          "end": 3464,
+          "title": "Padumadhārikattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 522",
+          "vri": "79–83",
+          "pts": {
+            "volume": 2,
+            "page": 453,
+            "end_page": 454
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap521",
+          "book": 37,
+          "start": 3357,
+          "end": 3439,
+          "title": "Sabbaphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 521",
+          "vri": "51–77",
+          "pts": {
+            "volume": 2,
+            "page": 451,
+            "end_page": 453
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap522",
+          "book": 37,
+          "start": 3439,
+          "end": 3464,
+          "title": "Padumadhārikattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 522",
+          "vri": "78–83",
+          "pts": {
+            "volume": 2,
+            "page": 453,
+            "end_page": 454
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap521",
+          "title_source_block": 3357,
+          "title_tuple_sha256": "f03dee3957b9e9f0e0ad8eb2dc9e85ca59715322680a37b06145a8b4c50e96c1",
+          "numbered_labels": [
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77"
+          ],
+          "carried_P_at_start": "2.451",
+          "first_P_inside": "2.452",
+          "last_P_inside_or_start": "2.453",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 451,
+            "end_page": 453
+          },
+          "pts_changed": false
+        },
+        {
+          "id": "tha-ap522",
+          "title_source_block": 3439,
+          "title_tuple_sha256": "aa0ca4d5ed7d5cdf3a36016705796cdfa929aa8cb9bf4ab8f4371f74071c3caf",
+          "numbered_labels": [
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83"
+          ],
+          "carried_P_at_start": "2.453",
+          "first_P_inside": "2.454",
+          "last_P_inside_or_start": "2.454",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 453,
+            "end_page": 454
+          },
+          "pts_changed": false
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap531",
+        "tha-ap532"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap531",
+          "right": "tha-ap532",
+          "old": 3721,
+          "source": 3717
+        }
+      ],
+      "union": [
+        3695,
+        3862
+      ],
+      "union_tuple_count": 167,
+      "union_sha256": "20453b8b3dafc83cae9d914267b484fb1f21635459cf3361e308cc84a6b9bcb3",
+      "old_records": [
+        {
+          "id": "tha-ap531",
+          "book": 37,
+          "start": 3695,
+          "end": 3721,
+          "title": "Āmaṇḍaphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 531",
+          "vri": "74–81",
+          "pts": {
+            "volume": 2,
+            "page": 459,
+            "end_page": 459
+          }
+        },
+        {
+          "id": "tha-ap532",
+          "book": 37,
+          "start": 3721,
+          "end": 3862,
+          "title": "Sugandhattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 532",
+          "vri": "82–126",
+          "pts": {
+            "volume": 2,
+            "page": 459,
+            "end_page": 463
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap531",
+          "book": 37,
+          "start": 3695,
+          "end": 3717,
+          "title": "Āmaṇḍaphaladāyakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 531",
+          "vri": "74–80",
+          "pts": {
+            "volume": 2,
+            "page": 459,
+            "end_page": 459
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap532",
+          "book": 37,
+          "start": 3717,
+          "end": 3862,
+          "title": "Sugandhattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 532",
+          "vri": "81–126",
+          "pts": {
+            "volume": 2,
+            "page": 459,
+            "end_page": 463
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap531",
+          "title_source_block": 3695,
+          "title_tuple_sha256": "865aef18d8a960f92fcb8bcd41d2b16d07b6b2c17f976fc34a9cf26a9143d022",
+          "numbered_labels": [
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80"
+          ],
+          "carried_P_at_start": "2.459",
+          "first_P_inside": null,
+          "last_P_inside_or_start": "2.459",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 459,
+            "end_page": 459
+          },
+          "pts_changed": false
+        },
+        {
+          "id": "tha-ap532",
+          "title_source_block": 3717,
+          "title_tuple_sha256": "0971cf35dff255582a2a7b815e41fdd0eb3019787e9bf7022119864ab8f9295c",
+          "numbered_labels": [
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "86",
+            "87",
+            "88",
+            "89",
+            "90",
+            "91",
+            "92",
+            "93",
+            "94",
+            "95",
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106",
+            "107",
+            "108",
+            "109",
+            "110",
+            "111",
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125",
+            "126"
+          ],
+          "carried_P_at_start": "2.459",
+          "first_P_inside": "2.460",
+          "last_P_inside_or_start": "2.463",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 459,
+            "end_page": 463
+          },
+          "pts_changed": false
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap546",
+        "tha-ap547"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap546",
+          "right": "tha-ap547",
+          "old": 5409,
+          "source": 5405
+        }
+      ],
+      "union": [
+        5261,
+        5472
+      ],
+      "union_tuple_count": 211,
+      "union_sha256": "6dd71ddcfeec8aba0bca924febcc57fa8a58a19a0035f80bc3a917e02b13db24",
+      "old_records": [
+        {
+          "id": "tha-ap546",
+          "book": 37,
+          "start": 5261,
+          "end": 5409,
+          "title": "Vaṅgīsattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 546",
+          "vri": "96–143",
+          "pts": {
+            "volume": 2,
+            "page": 495,
+            "end_page": 499
+          }
+        },
+        {
+          "id": "tha-ap547",
+          "book": 37,
+          "start": 5409,
+          "end": 5472,
+          "title": "Nandakattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 547",
+          "vri": "144–164",
+          "pts": {
+            "volume": 2,
+            "page": 499,
+            "end_page": 500
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap546",
+          "book": 37,
+          "start": 5261,
+          "end": 5405,
+          "title": "Vaṅgīsattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 546",
+          "vri": "96–142",
+          "pts": {
+            "volume": 2,
+            "page": 495,
+            "end_page": 498
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap547",
+          "book": 37,
+          "start": 5405,
+          "end": 5472,
+          "title": "Nandakattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 547",
+          "vri": "143–164",
+          "pts": {
+            "volume": 2,
+            "page": 498,
+            "end_page": 500
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap546",
+          "title_source_block": 5261,
+          "title_tuple_sha256": "2a6b4654e53c7832e98c11b442f4933894d84a14d86153a7f983682518835fac",
+          "numbered_labels": [
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106",
+            "107",
+            "108",
+            "109",
+            "110",
+            "111",
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "130",
+            "131",
+            "132",
+            "133",
+            "134",
+            "135",
+            "136",
+            "137",
+            "138",
+            "139",
+            "140",
+            "141",
+            "142"
+          ],
+          "carried_P_at_start": "2.495",
+          "first_P_inside": "2.496",
+          "last_P_inside_or_start": "2.498",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 495,
+            "end_page": 498
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap547",
+          "title_source_block": 5405,
+          "title_tuple_sha256": "befb17833cbe15fdfef499462c00e74bf3dd37046f1ff6ef94de1c1cc880f2b8",
+          "numbered_labels": [
+            "143",
+            "144",
+            "145",
+            "146",
+            "147",
+            "148",
+            "149",
+            "150",
+            "151",
+            "152",
+            "153",
+            "154",
+            "155",
+            "156",
+            "157",
+            "158",
+            "159",
+            "160",
+            "161",
+            "162",
+            "163",
+            "164"
+          ],
+          "carried_P_at_start": "2.498",
+          "first_P_inside": "2.499",
+          "last_P_inside_or_start": "2.500",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 498,
+            "end_page": 500
+          },
+          "pts_changed": true
+        }
+      ],
+      "outsider_union_overlap": []
+    },
+    {
+      "book": 37,
+      "uids": [
+        "tha-ap550",
+        "tha-ap551",
+        "tha-ap552"
+      ],
+      "cuts": [
+        {
+          "left": "tha-ap550",
+          "right": "tha-ap551",
+          "old": 5737,
+          "source": 5733
+        },
+        {
+          "left": "tha-ap551",
+          "right": "tha-ap552",
+          "old": 5801,
+          "source": 5797
+        }
+      ],
+      "union": [
+        5654,
+        5921
+      ],
+      "union_tuple_count": 267,
+      "union_sha256": "8f507b25b0b20a60107c0300f6e37dcd9c33c69613db061d82be4b7c712ea51f",
+      "old_records": [
+        {
+          "id": "tha-ap550",
+          "book": 37,
+          "start": 5654,
+          "end": 5737,
+          "title": "Lomasakaṅgiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 550",
+          "vri": "225–251",
+          "pts": {
+            "volume": 2,
+            "page": 504,
+            "end_page": 506
+          }
+        },
+        {
+          "id": "tha-ap551",
+          "book": 37,
+          "start": 5737,
+          "end": 5801,
+          "title": "Vanavacchattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 551",
+          "vri": "252–272",
+          "pts": {
+            "volume": 2,
+            "page": 506,
+            "end_page": 508
+          }
+        },
+        {
+          "id": "tha-ap552",
+          "book": 37,
+          "start": 5801,
+          "end": 5921,
+          "title": "Cūḷasugandhattheraapadāna",
+          "collection": "ap",
+          "acronym": "Tha Ap 552",
+          "vri": "273–308",
+          "pts": {
+            "volume": 2,
+            "page": 508,
+            "end_page": 511
+          }
+        }
+      ],
+      "new_records": [
+        {
+          "id": "tha-ap550",
+          "book": 37,
+          "start": 5654,
+          "end": 5733,
+          "title": "Lomasakaṅgiyattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 550",
+          "vri": "225–250",
+          "pts": {
+            "volume": 2,
+            "page": 504,
+            "end_page": 506
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap551",
+          "book": 37,
+          "start": 5733,
+          "end": 5797,
+          "title": "Vanavacchattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 551",
+          "vri": "251–271",
+          "pts": {
+            "volume": 2,
+            "page": 506,
+            "end_page": 507
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        },
+        {
+          "id": "tha-ap552",
+          "book": 37,
+          "start": 5797,
+          "end": 5921,
+          "title": "Cūḷasugandhattheraapadānaṃ",
+          "collection": "ap",
+          "acronym": "Tha Ap 552",
+          "vri": "272–308",
+          "pts": {
+            "volume": 2,
+            "page": 507,
+            "end_page": 511
+          },
+          "index_revision": "apadana-thera-boundary29-v1"
+        }
+      ],
+      "source_metadata_evidence": [
+        {
+          "id": "tha-ap550",
+          "title_source_block": 5654,
+          "title_tuple_sha256": "a8abeb8c45dd8aeb1a99be8056eb7e129545f79e3d9f38f5d64a8e1e42b49e0f",
+          "numbered_labels": [
+            "225",
+            "226",
+            "227",
+            "228",
+            "229",
+            "230",
+            "231",
+            "232",
+            "233",
+            "234",
+            "235",
+            "236",
+            "237",
+            "238",
+            "239",
+            "240",
+            "241",
+            "242",
+            "243",
+            "244",
+            "245",
+            "246",
+            "247",
+            "248",
+            "249",
+            "250"
+          ],
+          "carried_P_at_start": "2.504",
+          "first_P_inside": "2.505",
+          "last_P_inside_or_start": "2.506",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 504,
+            "end_page": 506
+          },
+          "pts_changed": false
+        },
+        {
+          "id": "tha-ap551",
+          "title_source_block": 5733,
+          "title_tuple_sha256": "cc0820e659a1918a458c9f1b5dd93b77670df03f855bd85de966f90df92cf046",
+          "numbered_labels": [
+            "251",
+            "252",
+            "253",
+            "254",
+            "255",
+            "256",
+            "257",
+            "258",
+            "259",
+            "260",
+            "261",
+            "262",
+            "263",
+            "264",
+            "265",
+            "266",
+            "267",
+            "268",
+            "269",
+            "270",
+            "271"
+          ],
+          "carried_P_at_start": "2.506",
+          "first_P_inside": "2.507",
+          "last_P_inside_or_start": "2.507",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 506,
+            "end_page": 507
+          },
+          "pts_changed": true
+        },
+        {
+          "id": "tha-ap552",
+          "title_source_block": 5797,
+          "title_tuple_sha256": "5b2995f2dd65c41e104297e39ffa5c067e9b19a83039b8ce4255186816073b90",
+          "numbered_labels": [
+            "272",
+            "273",
+            "274",
+            "275",
+            "276",
+            "277",
+            "278",
+            "279",
+            "280",
+            "281",
+            "282",
+            "283",
+            "284",
+            "285",
+            "286",
+            "287",
+            "288",
+            "289",
+            "290",
+            "291",
+            "292",
+            "293",
+            "294",
+            "295",
+            "296",
+            "297",
+            "298",
+            "299",
+            "300",
+            "301",
+            "302",
+            "303",
+            "304",
+            "305",
+            "306",
+            "307",
+            "308"
+          ],
+          "carried_P_at_start": "2.507",
+          "first_P_inside": "2.508",
+          "last_P_inside_or_start": "2.511",
+          "first_nonheading_kind": "hangnum",
+          "first_nonheading_has_P_marker": false,
+          "opening_page_offset_branch_used": false,
+          "page_offsets_fabricated": false,
+          "expected_pts": {
+            "volume": 2,
+            "page": 507,
+            "end_page": 511
+          },
+          "pts_changed": true
+        }
+      ],
+      "outsider_union_overlap": []
+    }
+  ],
+  "expected_record_count": 29,
+  "expected_components": 13,
+  "expected_cuts": 16,
+  "expected_pts_changed_uids": [
+    "tha-ap160",
+    "tha-ap161",
+    "tha-ap381",
+    "tha-ap382",
+    "tha-ap467",
+    "tha-ap468",
+    "tha-ap500",
+    "tha-ap501",
+    "tha-ap504",
+    "tha-ap505",
+    "tha-ap509",
+    "tha-ap510",
+    "tha-ap546",
+    "tha-ap547",
+    "tha-ap551",
+    "tha-ap552"
+  ],
+  "held_components_excluded": [
+    [
+      "tha-ap535",
+      "tha-ap536"
+    ],
+    [
+      "tha-ap538",
+      "tha-ap539",
+      "tha-ap540",
+      "tha-ap541",
+      "tha-ap542"
+    ],
+    [
+      "tha-ap556",
+      "tha-ap557"
+    ],
+    [
+      "tha-ap558",
+      "tha-ap559",
+      "tha-ap560"
+    ],
+    [
+      "tha-ap561",
+      "tha-ap562",
+      "tha-ap563"
+    ]
+  ]
+}

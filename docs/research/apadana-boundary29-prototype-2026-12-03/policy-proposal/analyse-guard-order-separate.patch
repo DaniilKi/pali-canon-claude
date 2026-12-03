@@ -1,0 +1,23 @@
+--- a/src/analyse.mjs
++++ b/src/analyse.mjs
+@@ -301,7 +301,7 @@
+       metadata: { ...metadata, content_type: 'post_canonical', text_source: source } };
+   }
+   const { unit, notes } = resolved;
+-  return { unit, notes, input, segs: canon.segments(unit), source: canon.positionalReadingPin(unit).source_commit ? canon.readingSource(unit) : canon.source(),
++  return { unit, notes, input, source: canon.positionalReadingPin(unit).source_commit ? canon.readingSource(unit) : canon.source(),
+     metadata: { text_id: unit.id, citation: unit.acronym, title: unit.title } };
+ }
+ 
+@@ -313,9 +313,10 @@
+ export function analysePassage({ uid, book, segment, paragraph, source_commit: sourceCommit, offset: requestedOffset, limit = 60 } = {}) {
+   const offset = requestedOffset ?? 0;
+   const selected = selection(uid, book);
+-  const { unit, notes, segs, source, input } = selected;
++  const { unit, notes, source, input } = selected;
+   const locator = selected.extended ? source.locator_revision || source.commit : canon.readingSource(unit).locator_revision || source.commit;
+   assertCanonicalLocator(unit.id, locator, { expected: sourceCommit, positional: segment !== undefined || paragraph !== undefined || requestedOffset !== undefined });
++  const segs = selected.extended ? selected.segs : canon.segments(unit);
+   if (!segs.length) throw new Error(`${unit.acronym} has no text to analyse.`);
+   const index = pickSegment(unit, segs, { segment, paragraph });
+   const seg = segs[index];

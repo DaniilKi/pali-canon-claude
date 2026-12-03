@@ -1,0 +1,150 @@
+{
+  "schema": "boundary29-external-locator-source-proposal-v1",
+  "status": "SOURCE_PROPOSAL_ONLY_NOT_ACTIVATION_OR_RUNTIME_ACCEPTANCE",
+  "original_policy": {
+    "path": "/tmp/pali-401402-integration-nov28/src/locator-policy.mjs",
+    "bytes": 5493,
+    "sha256": "c363c1633ce2092a39b5e5a86ccc5204e58fd77701c91f09780146e893ccf271"
+  },
+  "frozen_oracle": {
+    "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/boundary29-oracle-v1/EXPECTED_RECORDS.json",
+    "bytes": 60758,
+    "sha256": "07c3db24d8472416b68d1a1dc26f3785a5446aa6ef755dc9165404b04fae59c2"
+  },
+  "prior_root_Builder_proof": {
+    "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/boundary29-builder-proof-v1/BUILDER_PROOF.json",
+    "bytes": 26319,
+    "sha256": "56d4fb4136927757ec9239eda1de5d28964783a1ca041ff471b51977b3f0543b"
+  },
+  "new_UIDs": [
+    "tha-ap160",
+    "tha-ap161",
+    "tha-ap381",
+    "tha-ap382",
+    "tha-ap462",
+    "tha-ap463",
+    "tha-ap467",
+    "tha-ap468",
+    "tha-ap484",
+    "tha-ap485",
+    "tha-ap494",
+    "tha-ap495",
+    "tha-ap500",
+    "tha-ap501",
+    "tha-ap504",
+    "tha-ap505",
+    "tha-ap508",
+    "tha-ap509",
+    "tha-ap510",
+    "tha-ap511",
+    "tha-ap521",
+    "tha-ap522",
+    "tha-ap531",
+    "tha-ap532",
+    "tha-ap546",
+    "tha-ap547",
+    "tha-ap550",
+    "tha-ap551",
+    "tha-ap552"
+  ],
+  "index_revision": "apadana-thera-boundary29-v1",
+  "locator_revision": "2d134ff9ef60f70a1eb03c9370580228811a3070-apadana-thera-boundary29-v1",
+  "previous_registry_entries": 24,
+  "proposed_registry_entries": 53,
+  "policy_changes": "Only two constants and29 explicit registry entries. All original function bodies, prior bindings and invalid-ID behavior remain byte-identical.",
+  "inserted_constants": "/** Exact independently reviewed 29-owner cohort; no inferred neighbours or migration. */\nexport const APADANA_BOUNDARY29_INDEX_REVISION = 'apadana-thera-boundary29-v1';\nexport const APADANA_BOUNDARY29_LOCATOR_REVISION = APADANA_PAIR_SOURCE_COMMIT + '-' + APADANA_BOUNDARY29_INDEX_REVISION;\n",
+  "inserted_registration": "  'tha-ap160': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap161': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap381': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap382': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap462': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap463': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap467': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap468': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap484': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap485': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap494': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap495': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap500': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap501': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap504': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap505': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap508': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap509': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap510': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap511': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap521': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap522': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap531': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap532': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap546': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap547': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap550': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap551': APADANA_BOUNDARY29_LOCATOR_REVISION,\n  'tha-ap552': APADANA_BOUNDARY29_LOCATOR_REVISION,\n",
+  "proposed_policy": {
+    "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/boundary29-locator-proposal-v1/proposed-policy.mjs",
+    "bytes": 7292,
+    "sha256": "a70c08f5a446007a9915aefe15596bb44dfa8d6e5f2584cabfd602502558503b"
+  },
+  "source_inputs": [
+    {
+      "path": "/tmp/pali-401402-integration-nov28/src/locator-policy.mjs",
+      "bytes": 5493,
+      "sha256": "c363c1633ce2092a39b5e5a86ccc5204e58fd77701c91f09780146e893ccf271"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/src/canon.mjs",
+      "bytes": 47196,
+      "sha256": "b496860add5770a775023b28739c4821af459c96803af644a5ecd20fcc69883f"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/src/server.mjs",
+      "bytes": 29590,
+      "sha256": "217e53a17b314b368b2a0ebe75007d066d5e8222a79644df7644ada3c4b6f526"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/src/analyse.mjs",
+      "bytes": 23656,
+      "sha256": "5263431a352c2e6ef8120fc1183f134ce02083ccff6c14323ae4ad505027309e"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/src/chatgpt-widget.mjs",
+      "bytes": 100570,
+      "sha256": "d3f839e8402c8a360137f2fdf78555118518cc37d88a31ccfe71a968cc77f6ba"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/src/citations.mjs",
+      "bytes": 16864,
+      "sha256": "9eede9fd47f81ec4b7ef14f99004b07dc93b0c150b31e534e0ab786f1866c26a"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/web/reading-position.mjs",
+      "bytes": 4016,
+      "sha256": "f27f2407e6e1f9f1c34d3d301de0a706be82d57933cd5543cde0da97dc71b7c0"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/web/reader.js",
+      "bytes": 175448,
+      "sha256": "d2495dca01a5b5e3e3d794f58c4cea8422a61f8d002ad34fa1c6ee90812ace71"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/web/bookmark-location.mjs",
+      "bytes": 2014,
+      "sha256": "d67dd39adfa097f1ad50c5b698f11159641a2827222776a6d3f125c667da672a"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/web/canonical-search.mjs",
+      "bytes": 10876,
+      "sha256": "4e874080de9890f744fe6565949e873e7651dd21792a6eecaeee80f7fbb90624"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/web/quote-check.mjs",
+      "bytes": 2146,
+      "sha256": "e95d5456ba4037dc8e552522b4ad649f6d76bff174b66ae0aa60d0e859c25c8e"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/scripts/export-index.mjs",
+      "bytes": 14017,
+      "sha256": "fe0eb44f8093e0be7fa271f5f50d8b8c6414934b123feb8e91feefa461533e1a"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/tests/apadana-next-ten-locator-consumers.test.mjs",
+      "bytes": 21897,
+      "sha256": "2314164562cadde2bfd22e1f40bdc6192779bb677e953e0583e3135be26b69ed"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/tests/apadana-four-locator-consumers.test.mjs",
+      "bytes": 14030,
+      "sha256": "d576f8495fc7a27f1d83f34e843d73daaa25fa06ab1638d7714bdc4940e2e2b2"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/tests/apadana-thera389390-boundary.test.mjs",
+      "bytes": 16000,
+      "sha256": "94333529ae751ca4611465c4ce02f6fd54b0b1d852ec676bdb59e1297a89052e"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/tests/thag-sixteen-consumers.test.mjs",
+      "bytes": 17218,
+      "sha256": "1a128d2da64e01e6e02ae4a8a157b16424daeef8c03f8c530cdaa0c7e5f09f4d"
+    }
+  ],
+  "scope_limits": [
+    "No Builder/corpus/runtime/browser/network/Git executed",
+    "Pure own-module synthetic policy tests are separate from registered project tests",
+    "No note/bookmark/draft/export migration or built bundles",
+    "Optional analyse-order patch is separate and unintegrated"
+  ]
+}

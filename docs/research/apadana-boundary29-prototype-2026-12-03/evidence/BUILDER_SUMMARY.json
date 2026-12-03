@@ -1,0 +1,75 @@
+{
+  "schema": "boundary29-root-genuine-selected-builder-proof-v1",
+  "status": "PASS_TARGETED_TWO_BOOK_PARSE_AND_OLD_NEW_ANNOTATION",
+  "oracle_sha256": "07c3db24d8472416b68d1a1dc26f3785a5446aa6ef755dc9165404b04fae59c2",
+  "base_logical_sha256": "883d62fbf6cbb7333f9968ee1a906a34ae337024ee1e0cab47e7fc69beb8350a",
+  "script_sha256": "15911200e20b24ad354d913240a647f47f28f5b279c9124df82407ed41fa6d73",
+  "builder_source_sha256": "57d6717897e929c9794fb5fd01520c65b609aa8708e53c4cf3c49c53e003cc67",
+  "vri_parser_source_sha256": "e0213853f17fd6869aab6a0843d9a2a859296b990d7b8a6a23af885844b79f25",
+  "sources": [
+    {
+      "book": 36,
+      "file": "s0510m1.mul.xml",
+      "xml_bytes": 2464074,
+      "xml_sha256": "ad566fefab842ddcf02a84b1bda9b9dafcadba2cbb4e81fad1be58c98cc2bed1",
+      "xml_git_blob": "f37368072aece065d2668f93a74c24b423939f1f",
+      "retained_tuples": 14645,
+      "tuple_sha256": "bce212d970603cb0ef7fbebbc4b78de5538377f8fbf7e451b1a4487c97753d44",
+      "config_sha256": "e58cb6467f7fc5f123e2a6a574b2f012fef26cc2981e516a521a5755d5cfa621",
+      "raw_parser_page_offsets": true
+    },
+    {
+      "book": 37,
+      "file": "s0510m2.mul.xml",
+      "xml_bytes": 1779576,
+      "xml_sha256": "23e0721c8fe05a6105b56b627ac38291d10e0eab799a082c257466603f0839a1",
+      "xml_git_blob": "c2a96aed52fb5de3e7fe66442633e5f045cf5bdf",
+      "retained_tuples": 10672,
+      "tuple_sha256": "bd0177c2025298415abd2e90e1d576d2418127e08ce339699ad725960089f8cc",
+      "config_sha256": "8fbb2cab4d6a5e644c3dc6e1b1c493ec9af361651afea275f6197d8865f7586e",
+      "raw_parser_page_offsets": true
+    }
+  ],
+  "PTS_changed_count": 16,
+  "PTS_unchanged_count": 13,
+  "PTS_changed_uids": [
+    "tha-ap160",
+    "tha-ap161",
+    "tha-ap381",
+    "tha-ap382",
+    "tha-ap467",
+    "tha-ap468",
+    "tha-ap500",
+    "tha-ap501",
+    "tha-ap504",
+    "tha-ap505",
+    "tha-ap509",
+    "tha-ap510",
+    "tha-ap546",
+    "tha-ap547",
+    "tha-ap551",
+    "tha-ap552"
+  ],
+  "original_canon_unchanged": true,
+  "uses_original_page_offsets": true,
+  "computed_from_actual_Builder_annotate_pages": true,
+  "full_61_book_Builder_build_or_Bilara_alignment_run": false,
+  "repair_module_executed": false,
+  "namespace_activated": false,
+  "locator_runtime_or_saved_state_checked": false,
+  "release_acceptance": false,
+  "duration_seconds": 2.590916,
+  "original_full_receipt_sha256": "56d4fb4136927757ec9239eda1de5d28964783a1ca041ff471b51977b3f0543b",
+  "computed_record_sets": [
+    {
+      "state": "old",
+      "record_count": 29,
+      "records_sha256": "769ed663c41076c51e18679231299087654dda2f2c17ec2fa536982cb228dff0"
+    },
+    {
+      "state": "source_supported_new",
+      "record_count": 29,
+      "records_sha256": "7f1a40fd6843544b29591527e3f8a167afa771508975c8e3f7c111a71f96585f"
+    }
+  ]
+}

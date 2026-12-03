@@ -1,0 +1,24 @@
+{
+  "schema": "boundary29-external-pure-policy-test-receipt-v1",
+  "command": [
+    "node",
+    "/tmp/pali-seven401-evidence-nov28/recovery-dec3/boundary29-locator-proposal-v1/policy.test.mjs"
+  ],
+  "timeout_seconds": 20,
+  "elapsed_seconds": 0.237545,
+  "returncode": 0,
+  "stdout_bytes": 4019,
+  "stdout_sha256": "f6ffddf3c0b2ea34362ca09189ea185930d35e1247ea1b2d5bc72fa10a8859ec",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Own copied pure policy modules, builtin Node test runner and synthetic metadata only; no project/runtime/corpus/browser/Builder/network/Git imports or execution.",
+  "stdout_path": "POLICY_TESTS.txt",
+  "stderr_path": "POLICY_TESTS.stderr",
+  "results": {
+    "tests": 63,
+    "pass": 63,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  }
+}

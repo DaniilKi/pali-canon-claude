@@ -1,0 +1,30 @@
+{
+  "schema": "boundary29-prototype-origin-receipts-v1",
+  "note": "Hashes identify original local immutable packets; this public filtered archive is not a complete copy of those packets.",
+  "packets": {
+    "independent_oracle": {
+      "file": "boundary29-oracle-v1/MANIFEST.json",
+      "sha256": "f49f2adfb206a16857a5de9efcc2f6b9a01cdd3bd2cc39db512dc8b281f3a166"
+    },
+    "unbound_implementation": {
+      "file": "boundary29-implementation-v1/MANIFEST.json",
+      "sha256": "b49ae96dd8ea309d7e04fbd2b149911be272f2f9a7ae95439f750f2b15d05682"
+    },
+    "source_and_binding_peer": {
+      "file": "boundary29-implementation-peer-v1/INDEPENDENT_REVIEW.json",
+      "sha256": "61353736f9d11c47a90fcb12542106297aff85a682e6e99561c0f88f52db6420"
+    },
+    "root_validator_peer": {
+      "file": "boundary29-root-validator-peer-v1/INDEPENDENT_REVIEW.json",
+      "sha256": "1443e8c5c4458d58ffd0e9409a62fd8b9211ef34a935ea8831f63c0755d1e77a"
+    },
+    "locator_proposal": {
+      "file": "boundary29-locator-proposal-v1/MANIFEST.json",
+      "sha256": "edda49cfd5271ed62250b765b6d13daa0f398f2ee6f498eb92f255c2e6229edd"
+    },
+    "source_availability_map": {
+      "file": "boundary29-source-availability-v1/MANIFEST.json",
+      "sha256": "cc9179f9397db22b57a6344f309e3c342d66190213cbb815842186fc5c38d268"
+    }
+  }
+}

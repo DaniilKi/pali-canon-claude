@@ -11,3 +11,5 @@ The compressed reports retain their original bytes and hashes. The export manife
 A separate [bounded fixture profile](current333-profile-2026-12-03/README.md) records measured validation costs. It is engineering evidence from one Linux diagnostic, separate from the source reviews and native release acceptance.
 
 The [boundary integration blueprint](apadana-boundary-plan-2026-12-03/BLUEPRINT.md) maps the eligible 13-component repair to current code. It is a plan only; five commentary components remain held, and no canonical repair or source activation is included.
+
+A [concrete boundary29 prototype](apadana-boundary29-prototype-2026-12-03/README.md) now preserves repair code, independently frozen expected metadata and genuine targeted source/CLI/inverse evidence. It is an inert documentation archive: no canonical correction, translation choice, locator policy or study-data migration is activated. Its separate locator proposal has pure-policy evidence only; actual app and native release acceptance remain pending. The prototype also documents the full-Builder serialization and original-alignment limits.

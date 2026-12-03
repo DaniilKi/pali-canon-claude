@@ -1,0 +1,38 @@
+{
+  "schema": "boundary29-own-synthetic-test-receipt-v1",
+  "scope": "OWN_STDLIB_TOY_FIXTURES_ONLY_NOT_REAL_SOURCE_BUILDER_OR_RUNTIME",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -I /tmp/pali-seven401-evidence-nov28/recovery-dec3/boundary29-implementation-v1/test_boundary29_synthetic.py",
+  "python_for_own_synthetic_run": "3.12.14",
+  "exit_code": 0,
+  "tests": 24,
+  "unittest_reported_elapsed_seconds": 0.025,
+  "wall_time_seconds_tool_reported": 0.142605591,
+  "failures": 0,
+  "errors": 0,
+  "production_namespace_binding": null,
+  "production_future_canonical_binding": null,
+  "project_Builder_or_vri_imports": false,
+  "project_test_or_runtime_execution": false,
+  "native_CI_or_source_acceptance": false,
+  "exact_sources": {
+    "apadana_thera_boundary29_spans.py": {
+      "bytes": 68465,
+      "sha256": "a5aea1fdba262d4275437e187f869c2db37f2d91b903e5b84f3a551d67cb77f7"
+    },
+    "repair_apadana_thera_boundary29_spans.py": {
+      "bytes": 10183,
+      "sha256": "7bc8ddcc35b0b47a6d3e34a6e20e86290bdf7bd2b4f0fd418345f2104f4a4ebf"
+    },
+    "test_boundary29_synthetic.py": {
+      "bytes": 13875,
+      "sha256": "0f498489ecaefd73b381dbd5e7ffc0f96aa6e3375f8e705d918d9050ed25c54a"
+    }
+  },
+  "static_python_AST_parse": "PASS_ALL_THREE_OWN_FILES",
+  "prior_own_run": {
+    "tests": 22,
+    "failures": 0,
+    "unittest_reported_elapsed_seconds": 0.022,
+    "reason_for_24_test_run": "Changed exclusive-output failure handling and added two synthetic writer controls."
+  }
+}

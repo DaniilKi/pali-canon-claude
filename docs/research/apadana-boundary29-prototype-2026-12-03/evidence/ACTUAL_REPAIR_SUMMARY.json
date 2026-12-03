@@ -1,0 +1,150 @@
+{
+  "schema": "boundary29-genuine-root-CLI-validation-v1",
+  "status": "PASS_TARGETED_REPAIR_INVERSE_AND_GENUINE_SOURCE_PARITY_ONLY",
+  "binding_sha256": "ae12b8de687528f7739fac01787793c2ce6f43582dc825e962e647984d1cc15b",
+  "script_sha256": "b800c395a3da2f970a3e590fa1426fba0e40548b578c58f6494956ca8625976b",
+  "idempotent_changed_units": [],
+  "negative_cases": [
+    {
+      "case": "wrong_target_start_type",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Exact independently bound old/new whole canonical source input required"
+    },
+    {
+      "case": "foreign_namespace",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Exact independently bound old/new whole canonical source input required"
+    },
+    {
+      "case": "changed_target_title",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Exact independently bound old/new whole canonical source input required"
+    },
+    {
+      "case": "partial_new_old_mixture",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Exact independently bound old/new whole canonical source input required"
+    },
+    {
+      "case": "unrelated_record_drift",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Exact independently bound old/new whole canonical source input required"
+    },
+    {
+      "case": "commentary_drift",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Exact unchanged whole commentary input required"
+    },
+    {
+      "case": "wrong_original_XML",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Exact pinned original XML required for book36"
+    },
+    {
+      "case": "existing_output_refused",
+      "refused": true,
+      "input_unchanged": true,
+      "message": "Output must be new with an existing regular directory"
+    }
+  ],
+  "old_logical_sha256": "883d62fbf6cbb7333f9968ee1a906a34ae337024ee1e0cab47e7fc69beb8350a",
+  "new_logical_sha256": "7860d0e779902a633fb4deb2a54136228be83b2003b1ded52ede5acb87c9dc28",
+  "new_compressed_sha256": "9e61bd40a5724ddbb1788f0cfd764a6757590fb661483f124bd9cedf36fec074",
+  "new_compressed_bytes": 5562087,
+  "target_records_exact": 29,
+  "other_records_unchanged": 8515,
+  "original_books_unchanged": 61,
+  "prior_global_tags_unchanged": 51,
+  "strict_old389390_guard_unchanged": true,
+  "strict_bridge_then_old_inverse_sha256": "f3b3a608bac8d7e9f56323eb06fcc6fccdf2640561b7c2382d5c8cc34cc535de",
+  "canonical_translation_choices_or_rights_modified": false,
+  "full61_Builder_or_Bilara_rebuild": false,
+  "locator_registered_in_project": false,
+  "project_source_or_runtime_modified": false,
+  "installed_browser_or_native_CI_verified": false,
+  "dev_or_main_advanced": false,
+  "release_acceptance": false,
+  "duration_seconds": 26.92667,
+  "original_full_receipt_sha256": "0b39a2c9c29324b7abce46fb41977f6860c4e967b8f8b8c3f780e983f2964992",
+  "repair_report": {
+    "schema": "reviewed-boundary29-canonical-repair-v1",
+    "input_sha256": "883d62fbf6cbb7333f9968ee1a906a34ae337024ee1e0cab47e7fc69beb8350a",
+    "output_sha256": "7860d0e779902a633fb4deb2a54136228be83b2003b1ded52ede5acb87c9dc28",
+    "historical_inverse_sha256": "883d62fbf6cbb7333f9968ee1a906a34ae337024ee1e0cab47e7fc69beb8350a",
+    "source_commit": "2d134ff9ef60f70a1eb03c9370580228811a3070",
+    "index_revision": "apadana-thera-boundary29-v1",
+    "changed_units": [
+      "tha-ap160",
+      "tha-ap161",
+      "tha-ap381",
+      "tha-ap382",
+      "tha-ap462",
+      "tha-ap463",
+      "tha-ap467",
+      "tha-ap468",
+      "tha-ap484",
+      "tha-ap485",
+      "tha-ap494",
+      "tha-ap495",
+      "tha-ap500",
+      "tha-ap501",
+      "tha-ap504",
+      "tha-ap505",
+      "tha-ap508",
+      "tha-ap509",
+      "tha-ap510",
+      "tha-ap511",
+      "tha-ap521",
+      "tha-ap522",
+      "tha-ap531",
+      "tha-ap532",
+      "tha-ap546",
+      "tha-ap547",
+      "tha-ap550",
+      "tha-ap551",
+      "tha-ap552"
+    ],
+    "components": 13,
+    "targets": 29,
+    "cuts": 16,
+    "original_sources": {
+      "36": {
+        "file": "s0510m1.mul.xml",
+        "xml_sha256": "ad566fefab842ddcf02a84b1bda9b9dafcadba2cbb4e81fad1be58c98cc2bed1",
+        "xml_git_blob": "f37368072aece065d2668f93a74c24b423939f1f",
+        "source_blocks": 14645,
+        "source_tuple_sha256": "bce212d970603cb0ef7fbebbc4b78de5538377f8fbf7e451b1a4487c97753d44"
+      },
+      "37": {
+        "file": "s0510m2.mul.xml",
+        "xml_sha256": "23e0721c8fe05a6105b56b627ac38291d10e0eab799a082c257466603f0839a1",
+        "xml_git_blob": "c2a96aed52fb5de3e7fe66442633e5f045cf5bdf",
+        "source_blocks": 10672,
+        "source_tuple_sha256": "bd0177c2025298415abd2e90e1d576d2418127e08ce339699ad725960089f8cc"
+      }
+    },
+    "commentary_sha256": "8b9c055181913097bb37cbe0046e8c64efcabea884aad49d272a424cd1207461",
+    "commentary_changes": 0,
+    "target_commentary_associations": 0,
+    "preserved_source_books": 61,
+    "preserved_other_units": 8515,
+    "previous_AP_revision_records_checked": 44,
+    "all_prior_51_tagged_records_preserved_by_exact_full_inverse": true,
+    "held_components_unchanged": 5,
+    "english_activations": 0,
+    "rights_changes": 0,
+    "private_data_accessed": false,
+    "personal_data_migration": false,
+    "selected_original_source_PTS_annotation": true,
+    "fresh_full61_book_Builder_rebuild": false,
+    "runtime_API_installed_browser_or_release_approval": false
+  },
+  "export_omission": "The original full root receipt is retained separately. Its broad commentary interval enumeration is omitted; no private study records, witness locators or full corpus bodies are exported."
+}

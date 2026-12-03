@@ -1,0 +1,240 @@
+{
+  "scope": "Frozen prior source metadata only; no fresh corpus/API validation.44AP include24 registry rows and20 older tags outside this registry; seven other tagged records likewise remain outside.",
+  "Apadana44": [
+    {
+      "id": "tha-ap19",
+      "index_revision": "apadana-thera11-30-v1"
+    },
+    {
+      "id": "tha-ap20",
+      "index_revision": "apadana-thera11-30-v1"
+    },
+    {
+      "id": "tha-ap23",
+      "index_revision": "apadana-thera11-30-v1"
+    },
+    {
+      "id": "tha-ap24",
+      "index_revision": "apadana-thera11-30-v1"
+    },
+    {
+      "id": "tha-ap107",
+      "index_revision": "apadana-thera105-106-v1"
+    },
+    {
+      "id": "tha-ap108",
+      "index_revision": "apadana-thera105-106-v1"
+    },
+    {
+      "id": "tha-ap333",
+      "index_revision": "apadana-thera333-336-v1"
+    },
+    {
+      "id": "tha-ap334",
+      "index_revision": "apadana-thera333-336-v1"
+    },
+    {
+      "id": "tha-ap335",
+      "index_revision": "apadana-thera333-336-v1"
+    },
+    {
+      "id": "tha-ap336",
+      "index_revision": "apadana-thera333-336-v1"
+    },
+    {
+      "id": "tha-ap340",
+      "index_revision": "apadana-thera340-341-343-344-346-347-v1"
+    },
+    {
+      "id": "tha-ap341",
+      "index_revision": "apadana-thera340-341-343-344-346-347-v1"
+    },
+    {
+      "id": "tha-ap343",
+      "index_revision": "apadana-thera340-341-343-344-346-347-v1"
+    },
+    {
+      "id": "tha-ap344",
+      "index_revision": "apadana-thera340-341-343-344-346-347-v1"
+    },
+    {
+      "id": "tha-ap346",
+      "index_revision": "apadana-thera340-341-343-344-346-347-v1"
+    },
+    {
+      "id": "tha-ap347",
+      "index_revision": "apadana-thera340-341-343-344-346-347-v1"
+    },
+    {
+      "id": "tha-ap348",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap349",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap374",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap375",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap389",
+      "index_revision": "apadana-thera389-390-v1"
+    },
+    {
+      "id": "tha-ap390",
+      "index_revision": "apadana-thera389-390-v1"
+    },
+    {
+      "id": "tha-ap423",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap424",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap426",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap427",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap428",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "tha-ap429",
+      "index_revision": "apadana-thera-next10-v1"
+    },
+    {
+      "id": "thi-ap4",
+      "index_revision": "apadana-theri45-v1"
+    },
+    {
+      "id": "thi-ap5",
+      "index_revision": "apadana-theri45-v1"
+    },
+    {
+      "id": "thi-ap15",
+      "index_revision": "apadana-theri11-20-v1"
+    },
+    {
+      "id": "thi-ap16",
+      "index_revision": "apadana-theri11-20-v1"
+    },
+    {
+      "id": "thi-ap17",
+      "index_revision": "apadana-theri11-20-v1"
+    },
+    {
+      "id": "thi-ap18",
+      "index_revision": "apadana-theri11-20-v1"
+    },
+    {
+      "id": "thi-ap19",
+      "index_revision": "apadana-theri11-20-v1"
+    },
+    {
+      "id": "thi-ap20",
+      "index_revision": "apadana-theri11-20-v1"
+    },
+    {
+      "id": "thi-ap21",
+      "index_revision": "apadana-theri11-20-v1"
+    },
+    {
+      "id": "thi-ap23",
+      "index_revision": "apadana-theri21-30-v1"
+    },
+    {
+      "id": "thi-ap24",
+      "index_revision": "apadana-theri21-30-v1"
+    },
+    {
+      "id": "thi-ap33",
+      "index_revision": "apadana-theri31-40-v1"
+    },
+    {
+      "id": "thi-ap34",
+      "index_revision": "apadana-theri31-40-v1"
+    },
+    {
+      "id": "thi-ap35",
+      "index_revision": "apadana-theri31-40-v1"
+    },
+    {
+      "id": "thi-ap36",
+      "index_revision": "apadana-theri31-40-v1"
+    },
+    {
+      "id": "thi-ap37",
+      "index_revision": "apadana-theri31-40-v1"
+    }
+  ],
+  "other7": [
+    {
+      "id": "sn12.21",
+      "index_revision": "sn-dasabala-v1"
+    },
+    {
+      "id": "sn12.22",
+      "index_revision": "sn-dasabala-v1"
+    },
+    {
+      "id": "thag2.13",
+      "index_revision": "thag-pair-v1"
+    },
+    {
+      "id": "thag2.14",
+      "index_revision": "thag-pair-v1"
+    },
+    {
+      "id": "thag16.3",
+      "index_revision": "thag16-3-5-v1"
+    },
+    {
+      "id": "thag16.4",
+      "index_revision": "thag16-3-5-v1"
+    },
+    {
+      "id": "thag16.5",
+      "index_revision": "thag16-3-5-v1"
+    }
+  ],
+  "source_metadata_pins": [
+    {
+      "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book36-structural-boundary-screen-v1/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json",
+      "bytes": 37311,
+      "sha256": "3fd50f63682eb33f1845fe9cb5a9620f0e27aeabb05a801629ca55077bae8b15"
+    },
+    {
+      "path": "/tmp/pali-seven401-evidence-nov28/recovery-dec3/book37-structural-boundary-screen-v1/CURRENT_FRAME_AND_HISTORICAL_WITNESSES.json",
+      "bytes": 28110,
+      "sha256": "aab97f423faaca95186c0799b3f4eb2494b2d20523ff7eca1456fac41208b3f8"
+    }
+  ],
+  "global7_static_code_pins": [
+    {
+      "path": "/tmp/pali-401402-integration-nov28/scripts/canon/story_spans.py",
+      "bytes": 5876,
+      "sha256": "b79e21650a13193fe287022c63e9156166cee548700665d3b327877249c370c8"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/scripts/canon/dasabala_spans.py",
+      "bytes": 3711,
+      "sha256": "20d29f4d7c49f2375969c397bef231fa1dec3de62989c2389059572bc957a394"
+    },
+    {
+      "path": "/tmp/pali-401402-integration-nov28/scripts/canon/thag_sixteen_spans.py",
+      "bytes": 4880,
+      "sha256": "ec27517426cad43bd43ec0787d4e963e90bc476d23bb6bc4fae1e8381b91b503"
+    }
+  ]
+}
