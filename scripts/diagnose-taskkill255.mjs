@@ -33,11 +33,15 @@ const sha=x=>require('node:crypto').createHash('sha256').update(x).digest('hex')
 // This preload is inherited only by owned diagnostic descendants. It must
 // synchronously exit before Node tries to load its /PID "script" argument.
 assert.equal(process.platform,'win32');
-const exe=fs.realpathSync(process.execPath),expected=fs.realpathSync(process.env.PALI_DIAG_STUB_EXE);
+// Native canonicalization handles the runner's RUNNER~1 versus RunnerAdmin
+// spelling consistently; exact owned-path and physical-file checks still apply.
+const exe=fs.realpathSync.native(process.execPath),expected=fs.realpathSync.native(process.env.PALI_DIAG_STUB_EXE);
 assert.equal(exe.toLowerCase(),expected.toLowerCase());
+const actualFile=fs.statSync(exe,{bigint:true}),expectedFile=fs.statSync(expected,{bigint:true});
+assert.equal(actualFile.dev,expectedFile.dev);assert.equal(actualFile.ino,expectedFile.ino);
 assert.equal(path.basename(exe).toLowerCase(),'taskkill.exe');
 assert.equal(sha(fs.readFileSync(exe)),process.env.PALI_DIAG_STUB_SHA);
-const root=fs.realpathSync(process.env.PALI_DIAG_CASE_ROOT);
+const root=fs.realpathSync.native(process.env.PALI_DIAG_CASE_ROOT);
 const stat=fs.lstatSync(root);assert.ok(stat.isDirectory()&&!stat.isSymbolicLink());
 const args=process.argv.slice(1);
 fs.writeFileSync(path.join(root,'owned-tool-'+process.pid+'-probe.json'),JSON.stringify({
