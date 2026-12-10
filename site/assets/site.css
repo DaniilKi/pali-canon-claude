@@ -24,3 +24,7 @@ table { border-collapse: collapse; display: block; overflow-x: auto; margin: 1re
 th, td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; vertical-align: top; }
 blockquote { margin: 1rem 0; padding: .2rem 1rem; border-left: 4px solid var(--line); color: var(--muted); }
 img { max-width: 100%; }
+.ai-disclaimer { max-width: 52rem; margin: 1rem auto 0; padding: .9rem 1.1rem; border: 2px solid #b4231a; border-left-width: 8px; border-radius: 6px; background: #fdecea; color: #3d0d09; font-size: 1rem; }
+.ai-disclaimer p { margin: 0; }
+@media (prefers-color-scheme: dark) { .ai-disclaimer { background: #3a1512; color: #fbe3e0; border-color: #e0574c; } }
+@media (max-width: 54rem) { .ai-disclaimer { margin: 1rem 16px 0; } }
