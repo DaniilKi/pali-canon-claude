@@ -1,6 +1,6 @@
 # Localised guidance (machine-drafted)
 
-> **Machine-drafted, awaiting native review.** Nothing in this folder has been checked by a native speaker yet. The English originals stay authoritative until a reviewer signs a language off.
+> **Machine-drafted, awaiting native review.** See the language status table below for native review progress. The English originals stay authoritative until a reviewer signs a language off.
 
 Most Theravāda Buddhists do not read English. This folder holds drafts of the project's **guidance** (not scripture) in eight languages, so an assistant can answer in the user's language while keeping the Pāli and every citation exact. Tracking issue: [#19](https://github.com/DaniilKi/pali-canon-claude/issues/19).
 
@@ -18,7 +18,7 @@ Each language folder has four files:
 | Code | Language | Status | Native reviewer |
 |---|---|---|---|
 | [`si`](si/) | Sinhala (සිංහල) | Machine-drafted, awaiting native review | wanted |
-| [`th`](th/) | Thai (ไทย) | Machine-drafted, awaiting native review | wanted |
+| [`th`](th/) | Thai (ไทย) | Native-reviewed (AI-assisted) | Thakonkert, 2026-12-31 |
 | [`my`](my/) | Burmese (မြန်မာ) | Machine-drafted, awaiting native review | wanted |
 | [`km`](km/) | Khmer (ខ្មែរ) | Machine-drafted, awaiting native review | wanted |
 | [`lo`](lo/) | Lao (ລາວ) | Machine-drafted, awaiting native review | wanted |
